@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict fc3HexF1iu0695F0YurwpZSP0sng7KepvMfsmsbEbB1jqBN0REAJqsDGpnAC3Wd
+\restrict 5kGXbkcPDd4onyVClml4SkRAd18OrG4ODr2uDgimAjC6AHUpGNj8snJYpdIVrU1
 
 -- Dumped from database version 16.15
 -- Dumped by pg_dump version 16.15
@@ -1126,5 +1126,5 @@ ALTER TABLE ONLY public.shifts
 -- PostgreSQL database dump complete
 --
 
-\unrestrict fc3HexF1iu0695F0YurwpZSP0sng7KepvMfsmsbEbB1jqBN0REAJqsDGpnAC3Wd
+\unrestrict 5kGXbkcPDd4onyVClml4SkRAd18OrG4ODr2uDgimAjC6AHUpGNj8snJYpdIVrU1
 
