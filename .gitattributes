@@ -1,0 +1,7 @@
+* text=auto
+
+# El dump lo escribe Postgres adentro del contenedor, en Linux: se guarda y se
+# restaura con saltos de línea LF, sin que Windows lo toque en el medio.
+*.sql text eol=lf
+
+*.txt text eol=crlf

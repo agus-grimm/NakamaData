@@ -1,0 +1,54 @@
+NAKAMA - respaldos de la base
+=============================
+
+Este repo tiene UN archivo que importa: nakama.sql, el dump completo de la
+base. Lo pisa una tarea de Windows cada hora ("Nakama - respaldo", que corre
+respaldar.ps1 desde C:\nakama-para-la-caja).
+
+El historial lo guarda git: cada commit es una foto de la base en ese momento.
+Si en una hora no entro ningun pedido, el dump sale identico y no hay commit.
+
+IMPORTANTE: adentro de este dump estan los hashes de las contrasenas y todas
+las ventas. El repo tiene que quedar PRIVADO siempre.
+
+
+Ver que respaldos hay
+---------------------
+
+    git log --oneline
+
+Cada linea es un respaldo, con su fecha, hora y cuanto pesaba.
+
+
+Sacar el dump de un momento anterior
+------------------------------------
+
+    git log --oneline                     (copia el codigo del commit)
+    git show <codigo>:nakama.sql > viejo.sql
+
+
+Restaurar la base
+-----------------
+
+Esto BORRA la base actual y la reemplaza por la del dump. Pensalo dos veces.
+
+    cd C:\nakama-para-la-caja
+    docker compose stop api
+    $db = (docker compose ps -q db).Trim()
+    docker cp C:\nakama-respaldos\nakama.sql "${db}:/tmp/restaurar.sql"
+    docker exec $db psql -U nakama -d postgres -c "DROP DATABASE nakama;"
+    docker exec $db psql -U nakama -d postgres -c "CREATE DATABASE nakama;"
+    docker exec $db psql -U nakama -d nakama -f /tmp/restaurar.sql
+    docker compose start api
+
+El archivo se copia adentro del contenedor en vez de mandarselo por la
+entrada estandar a proposito: PowerShell le cambia la codificacion a los
+textos que pasan por un pipe, y ahi se arruinan los nombres con acento.
+
+
+Probar que el respaldo sirve
+----------------------------
+
+Un respaldo que nunca se restauro no es un respaldo. Una vez cada tanto:
+levantar los contenedores aparte (docker compose -p prueba up -d db),
+restaurar ahi el dump y mirar que esten los pedidos del ultimo dia.
