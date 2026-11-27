@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict 5kGXbkcPDd4onyVClml4SkRAd18OrG4ODr2uDgimAjC6AHUpGNj8snJYpdIVrU1
+\restrict nakama
 
 -- Dumped from database version 16.15
 -- Dumped by pg_dump version 16.15
@@ -1126,5 +1126,5 @@ ALTER TABLE ONLY public.shifts
 -- PostgreSQL database dump complete
 --
 
-\unrestrict 5kGXbkcPDd4onyVClml4SkRAd18OrG4ODr2uDgimAjC6AHUpGNj8snJYpdIVrU1
+\unrestrict nakama
 
