@@ -476,6 +476,10 @@ COPY public.achievements (shift_id, achievement_id, unlocked_at) FROM stdin;
 --
 
 COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after, reason) FROM stdin;
+1	2026-11-26 22:04:17.048318-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	457b8ddb-252c-4cfa-9844-f2d1bbd00cc6	abrir	\N	{"businessDay": "2026-11-26", "openingCash": 0}	\N
+2	2026-11-26 22:04:26.76163-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	457b8ddb-252c-4cfa-9844-f2d1bbd00cc6	cerrar	\N	{"diff": 0, "status": "none", "counted": 0, "expected": 0}	\N
+3	2026-11-26 22:05:29.956808-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	f566a69d-adcf-4e29-b35b-8793fc15ff79	abrir	\N	{"businessDay": "2026-11-26", "openingCash": 0}	\N
+4	2026-11-26 22:05:37.110323-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	f566a69d-adcf-4e29-b35b-8793fc15ff79	cerrar	\N	{"diff": 0, "status": "none", "counted": 0, "expected": 0}	\N
 \.
 
 
@@ -648,6 +652,8 @@ COPY public.shift_verifications (shift_id, method, at, by_user) FROM stdin;
 --
 
 COPY public.shifts (id, business_day, opened_by, opened_at, opening_cash, closed_by, closed_at, counted_cash, expected_cash, diff, diff_status, close_note) FROM stdin;
+457b8ddb-252c-4cfa-9844-f2d1bbd00cc6	2026-11-26	3e48deac-9672-4089-8718-47eedb8b61fb	2026-11-26 22:04:17.048318-03	0	3e48deac-9672-4089-8718-47eedb8b61fb	2026-11-26 22:04:26.76163-03	0	0	0	exacto	\N
+f566a69d-adcf-4e29-b35b-8793fc15ff79	2026-11-26	3e48deac-9672-4089-8718-47eedb8b61fb	2026-11-26 22:05:29.956808-03	0	3e48deac-9672-4089-8718-47eedb8b61fb	2026-11-26 22:05:37.110323-03	0	0	0	exacto	\N
 \.
 
 
@@ -665,7 +671,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 1, false);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 4, true);
 
 
 --
