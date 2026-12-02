@@ -514,6 +514,11 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 36	2026-11-30 20:55:03.098085-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	22222222-2222-4222-8222-000000000005	borrar	\N	\N	\N
 37	2026-11-30 20:55:05.206676-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	514f194d-e1cb-4040-bff7-626239e1bde9	borrar	\N	\N	\N
 38	2026-11-30 20:55:07.143151-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	66d61671-bada-4fbb-a492-a82d2e39d917	borrar	\N	\N	\N
+39	2026-12-02 19:51:09.004854-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	a1613c39-3a4a-4cde-9dbc-f224fc425172	crear	\N	{"id": "a1613c39-3a4a-4cde-9dbc-f224fc425172", "min": 0.5, "cost": 6389, "name": "ketchup natura", "unit": "kg", "stock": 3}	\N
+40	2026-12-02 19:52:18.253985-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	939ac18c-28bc-4c00-9894-6985739f55ab	crear	\N	{"id": "939ac18c-28bc-4c00-9894-6985739f55ab", "min": 0.5, "cost": 3073, "name": "Mostaza natura", "unit": "kg", "stock": 3}	\N
+41	2026-12-02 20:09:34.544774-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	9f32fcc8-f1e1-4e22-890c-a653a9acdb5d	crear	\N	{"id": "9f32fcc8-f1e1-4e22-890c-a653a9acdb5d", "min": 0.1, "cost": 14329, "name": "Provenzal", "unit": "kg", "stock": 1}	\N
+42	2026-12-02 20:10:01.02113-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	f128fbd4-4db4-4a5a-84eb-d7a3c07fbee5	crear	\N	{"id": "f128fbd4-4db4-4a5a-84eb-d7a3c07fbee5", "min": 0.1, "cost": 11548, "name": "Oregano", "unit": "kg", "stock": 1}	\N
+43	2026-12-02 20:10:27.898683-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	555058e4-0934-4527-89ea-eca54bc46307	crear	\N	{"id": "555058e4-0934-4527-89ea-eca54bc46307", "min": 0.1, "cost": 10052, "name": "Pimenton Condimento", "unit": "kg", "stock": 1}	\N
 \.
 
 
@@ -566,6 +571,11 @@ fc488272-51db-48db-9c10-6db0ca0a3ef7	Morron Rojo	kg	1.000	1.000	7000	2026-11-30 
 22222222-2222-4222-8222-000000000005	Tomate	kg	0.000	2.000	0	2026-11-30 20:55:03.093824-03
 514f194d-e1cb-4040-bff7-626239e1bde9	jamon cocido	kg	1.000	2.000	13000	2026-11-30 20:55:04.878412-03
 66d61671-bada-4fbb-a492-a82d2e39d917	salsa de tomate	l	1.000	3.000	1200	2026-11-30 20:55:07.139997-03
+a1613c39-3a4a-4cde-9dbc-f224fc425172	ketchup natura	kg	3.000	0.500	6389	\N
+939ac18c-28bc-4c00-9894-6985739f55ab	Mostaza natura	kg	3.000	0.500	3073	\N
+9f32fcc8-f1e1-4e22-890c-a653a9acdb5d	Provenzal	kg	1.000	0.100	14329	\N
+f128fbd4-4db4-4a5a-84eb-d7a3c07fbee5	Oregano	kg	1.000	0.100	11548	\N
+555058e4-0934-4527-89ea-eca54bc46307	Pimenton Condimento	kg	1.000	0.100	10052	\N
 \.
 
 
@@ -705,7 +715,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 38, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 43, true);
 
 
 --
