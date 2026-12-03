@@ -519,6 +519,13 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 41	2026-12-02 20:09:34.544774-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	9f32fcc8-f1e1-4e22-890c-a653a9acdb5d	crear	\N	{"id": "9f32fcc8-f1e1-4e22-890c-a653a9acdb5d", "min": 0.1, "cost": 14329, "name": "Provenzal", "unit": "kg", "stock": 1}	\N
 42	2026-12-02 20:10:01.02113-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	f128fbd4-4db4-4a5a-84eb-d7a3c07fbee5	crear	\N	{"id": "f128fbd4-4db4-4a5a-84eb-d7a3c07fbee5", "min": 0.1, "cost": 11548, "name": "Oregano", "unit": "kg", "stock": 1}	\N
 43	2026-12-02 20:10:27.898683-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	555058e4-0934-4527-89ea-eca54bc46307	crear	\N	{"id": "555058e4-0934-4527-89ea-eca54bc46307", "min": 0.1, "cost": 10052, "name": "Pimenton Condimento", "unit": "kg", "stock": 1}	\N
+44	2026-12-02 20:21:08.688677-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	d442a5bb-0225-4703-841f-55a158ddd7d1	crear	\N	{"id": "d442a5bb-0225-4703-841f-55a158ddd7d1", "min": 10, "cost": 3125, "name": "Imperial Golden", "unit": "l", "stock": 64}	\N
+45	2026-12-02 20:38:05.697533-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	bbc3b0ae-d391-4f6f-b0b3-92f5cb5fb974	crear	\N	{"id": "bbc3b0ae-d391-4f6f-b0b3-92f5cb5fb974", "min": 2, "cost": 2950, "name": "Tomate Triturado", "unit": "kg", "stock": 8}	\N
+46	2026-12-02 20:46:34.575496-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	a007403b-47c0-4fe6-980d-380386f54739	crear	\N	{"id": "a007403b-47c0-4fe6-980d-380386f54739", "min": 1, "cost": 1249, "name": "Azucar", "unit": "kg", "stock": 5}	\N
+47	2026-12-02 20:50:45.227963-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	addf6991-d78f-4856-9e3c-403e6f8b43b0	crear	\N	{"id": "addf6991-d78f-4856-9e3c-403e6f8b43b0", "min": 2, "cost": 1549, "name": "Leche Entera", "unit": "l", "stock": 12}	\N
+48	2026-12-02 20:51:27.456972-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	b218fefb-9de7-4091-b930-66b91eb3cfaa	crear	\N	{"id": "b218fefb-9de7-4091-b930-66b91eb3cfaa", "min": 0.5, "cost": 545, "name": "Sal Fina", "unit": "kg", "stock": 4}	\N
+49	2026-12-02 20:58:02.57116-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	c889950e-c3a8-48e6-8b46-680e841d21e5	crear	\N	{"id": "c889950e-c3a8-48e6-8b46-680e841d21e5", "min": 0.1, "cost": 11000, "name": "Manteca", "unit": "kg", "stock": 1}	\N
+50	2026-12-02 20:58:32.360045-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	57fb9420-024f-495c-8d51-8c8a2fed74b5	crear	\N	{"id": "57fb9420-024f-495c-8d51-8c8a2fed74b5", "min": 2, "cost": 789, "name": "Sal Gruesa", "unit": "kg", "stock": 12}	\N
 \.
 
 
@@ -576,6 +583,13 @@ a1613c39-3a4a-4cde-9dbc-f224fc425172	ketchup natura	kg	3.000	0.500	6389	\N
 9f32fcc8-f1e1-4e22-890c-a653a9acdb5d	Provenzal	kg	1.000	0.100	14329	\N
 f128fbd4-4db4-4a5a-84eb-d7a3c07fbee5	Oregano	kg	1.000	0.100	11548	\N
 555058e4-0934-4527-89ea-eca54bc46307	Pimenton Condimento	kg	1.000	0.100	10052	\N
+d442a5bb-0225-4703-841f-55a158ddd7d1	Imperial Golden	l	64.000	10.000	3125	\N
+bbc3b0ae-d391-4f6f-b0b3-92f5cb5fb974	Tomate Triturado	kg	8.000	2.000	2950	\N
+a007403b-47c0-4fe6-980d-380386f54739	Azucar	kg	5.000	1.000	1249	\N
+addf6991-d78f-4856-9e3c-403e6f8b43b0	Leche Entera	l	12.000	2.000	1549	\N
+b218fefb-9de7-4091-b930-66b91eb3cfaa	Sal Fina	kg	4.000	0.500	545	\N
+c889950e-c3a8-48e6-8b46-680e841d21e5	Manteca	kg	1.000	0.100	11000	\N
+57fb9420-024f-495c-8d51-8c8a2fed74b5	Sal Gruesa	kg	12.000	2.000	789	\N
 \.
 
 
@@ -715,7 +729,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 43, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 50, true);
 
 
 --
