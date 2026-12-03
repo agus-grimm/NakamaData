@@ -557,6 +557,8 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 79	2026-12-03 14:30:03.039806-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	0309a102-05ed-42ac-9f96-54133747bd12	crear	\N	{"id": "0309a102-05ed-42ac-9f96-54133747bd12", "min": 20, "cost": 200, "name": "Pan Hamburguesa", "unit": "u", "stock": 40}	\N
 80	2026-12-03 14:31:16.23227-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	2bb4fde0-dfc8-4fa3-92b9-d232412642a7	crear	\N	{"id": "2bb4fde0-dfc8-4fa3-92b9-d232412642a7", "min": 5, "cost": 300, "name": "Pan Lomo", "unit": "u", "stock": 12}	\N
 81	2026-12-03 14:32:58.721117-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	d1f888c1-c1f5-4aa6-9ef7-631f94bb93a1	crear	\N	{"id": "d1f888c1-c1f5-4aa6-9ef7-631f94bb93a1", "min": 4, "cost": 4250, "name": "Carne Lomo", "unit": "u", "stock": 7}	\N
+82	2026-12-03 20:15:13.430368-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	b4e212cb-1bb5-4d77-8bed-f0aa40369313	editar	{"id": "b4e212cb-1bb5-4d77-8bed-f0aa40369313", "min": 1, "cost": 13685, "name": "Mozzarella", "unit": "kg", "stock": 3.5}	{"id": "b4e212cb-1bb5-4d77-8bed-f0aa40369313", "min": 1, "cost": 13685, "name": "Mozzarella", "unit": "kg", "stock": 6}	\N
+83	2026-12-03 20:15:33.216439-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	ae548a63-9f92-49f3-835d-416ff63e3454	editar	{"id": "ae548a63-9f92-49f3-835d-416ff63e3454", "min": 0.5, "cost": 13150, "name": "Jamon Cocido", "unit": "kg", "stock": 1}	{"id": "ae548a63-9f92-49f3-835d-416ff63e3454", "min": 0.5, "cost": 13150, "name": "Jamon Cocido", "unit": "kg", "stock": 2}	\N
 \.
 
 
@@ -588,13 +590,14 @@ COPY public.categories (id, label, icon, sort, deleted_at) FROM stdin;
 COPY public.ingredients (id, name, unit, stock, min, cost, deleted_at) FROM stdin;
 c64db342-b7e6-456d-a071-0da2d8d19687	Morron Rojo	kg	0.000	0.050	2000	\N
 24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	Huevos	u	0.000	30.000	200	\N
-ae548a63-9f92-49f3-835d-416ff63e3454	Jamon Cocido	kg	1.000	0.500	13150	\N
 3c142107-8b41-4e33-9b30-380e2073b9b5	Tomate	kg	0.000	1.000	3000	\N
 b50fe91a-2532-4f2d-b32c-7dd6f44e1369	Carne	kg	2.000	2.000	7500	\N
 b5a686e1-c9d6-4dc2-990e-9004184dce6e	Blend	u	50.000	20.000	750	\N
 0309a102-05ed-42ac-9f96-54133747bd12	Pan Hamburguesa	u	40.000	20.000	200	\N
 2bb4fde0-dfc8-4fa3-92b9-d232412642a7	Pan Lomo	u	12.000	5.000	300	\N
 d1f888c1-c1f5-4aa6-9ef7-631f94bb93a1	Carne Lomo	u	7.000	4.000	4250	\N
+b4e212cb-1bb5-4d77-8bed-f0aa40369313	Mozzarella	kg	6.000	1.000	13685	\N
+ae548a63-9f92-49f3-835d-416ff63e3454	Jamon Cocido	kg	2.000	0.500	13150	\N
 97060c4b-c3da-4eb4-8b22-11df8bf0e925	Aceite	l	1.000	1.000	3000	2026-11-30 20:53:54.804057-03
 d0c92ffa-ce66-458c-8adc-2857a898ae1b	Aceituna	kg	0.100	1.000	9000	2026-11-30 20:54:28.484861-03
 22222222-2222-4222-8222-00000000000c	Agua (botella)	u	0.000	12.000	0	2026-11-30 20:54:35.933782-03
@@ -635,7 +638,6 @@ c889950e-c3a8-48e6-8b46-680e841d21e5	Manteca	kg	1.000	0.100	11000	\N
 5a6c9051-cd58-4212-977e-72e9a45df542	Calabresa	kg	0.500	0.100	13632	\N
 8a2f7b63-e1a7-40c3-8a97-ba003a78f7c5	Panceta	kg	0.500	0.100	12080	\N
 eb7c4cf1-14aa-4919-abe9-0fcccfd58087	Cheddar	kg	1.000	0.300	11830	\N
-b4e212cb-1bb5-4d77-8bed-f0aa40369313	Mozzarella	kg	3.500	1.000	13685	\N
 4b2282dd-7af3-435f-90c9-26581b9cf2e7	Caja Pizza	u	95.000	20.000	336	\N
 4f422f2d-bacd-49d7-8ea7-5342aed67783	Caja Empanadas	u	100.000	20.000	200	\N
 fcee71c5-342d-4e15-a40d-56fb426b73fb	Caja Hamburguesa/Lomito	kg	90.000	20.000	200	\N
@@ -819,7 +821,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 81, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 83, true);
 
 
 --
