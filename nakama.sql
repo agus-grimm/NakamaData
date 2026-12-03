@@ -545,6 +545,18 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 67	2026-12-03 14:00:21.425132-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	0dd915ee-731a-4501-864c-84e94e349a3f	crear	\N	{"name": "Muzza", "price": 7000, "stock": null, "active": true, "recipe": [["35a64e9b-02f9-4038-8f07-13f20cff2451", 8], ["ccfd91fb-ca81-440d-bf5b-00c92149cdb6", 100], ["4b2282dd-7af3-435f-90c9-26581b9cf2e7", 1], ["189f4e09-11b2-4b66-a1e7-8e21922f04e9", 1], ["b4e212cb-1bb5-4d77-8bed-f0aa40369313", 250]], "prepMin": 10, "categoryId": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	\N
 68	2026-12-03 14:14:32.990866-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	c7a2d38d-6501-41e6-a1ed-23da96964462	crear	\N	{"name": "Calabresa", "price": 12000, "stock": null, "active": true, "recipe": [["35a64e9b-02f9-4038-8f07-13f20cff2451", 8], ["189f4e09-11b2-4b66-a1e7-8e21922f04e9", 1], ["ccfd91fb-ca81-440d-bf5b-00c92149cdb6", 100], ["b4e212cb-1bb5-4d77-8bed-f0aa40369313", 250], ["5a6c9051-cd58-4212-977e-72e9a45df542", 150]], "prepMin": 10, "categoryId": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	\N
 69	2026-12-03 14:16:55.667983-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	caabb037-f997-42b0-806d-1a1164fb1c32	crear	\N	{"name": "Fugazeta", "price": 10000, "stock": null, "active": true, "recipe": [["35a64e9b-02f9-4038-8f07-13f20cff2451", 8], ["189f4e09-11b2-4b66-a1e7-8e21922f04e9", 1], ["287ac188-ab62-4133-8cb8-1fe5c2ba81c6", 150], ["ccfd91fb-ca81-440d-bf5b-00c92149cdb6", 100], ["b4e212cb-1bb5-4d77-8bed-f0aa40369313", 250], ["4b2282dd-7af3-435f-90c9-26581b9cf2e7", 1]], "prepMin": 10, "categoryId": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	\N
+70	2026-12-03 14:17:49.719911-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	c7a2d38d-6501-41e6-a1ed-23da96964462	editar	{"id": "c7a2d38d-6501-41e6-a1ed-23da96964462", "name": "Calabresa", "price": 12000, "stock": null, "active": true, "prep_min": 10, "category_id": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	{"cat": "6155f897-3a17-4094-b861-bc1b6d4f3e97", "name": "Calabresa", "price": 12000, "stock": null, "active": true, "prepMin": 10}	\N
+71	2026-12-03 14:18:32.938079-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	c64db342-b7e6-456d-a071-0da2d8d19687	crear	\N	{"id": "c64db342-b7e6-456d-a071-0da2d8d19687", "min": 0.05, "cost": 2000, "name": "Morron Rojo", "unit": "kg", "stock": 0}	\N
+72	2026-12-03 14:19:23.853622-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	crear	\N	{"id": "24a2471c-dbfa-4592-bcd4-5a8c02fa40b8", "min": 30, "cost": 200, "name": "Huevos", "unit": "u", "stock": 0}	\N
+73	2026-12-03 14:21:15.480826-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	ae548a63-9f92-49f3-835d-416ff63e3454	crear	\N	{"id": "ae548a63-9f92-49f3-835d-416ff63e3454", "min": 0.5, "cost": 13150, "name": "Jamon Cocido", "unit": "kg", "stock": 1}	\N
+74	2026-12-03 14:23:09.35498-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	c415e7c5-f88c-4134-a009-1572b475597a	crear	\N	{"name": "Especial", "price": 14000, "stock": null, "active": true, "recipe": [["35a64e9b-02f9-4038-8f07-13f20cff2451", 8], ["4b2282dd-7af3-435f-90c9-26581b9cf2e7", 1], ["ccfd91fb-ca81-440d-bf5b-00c92149cdb6", 100], ["ae548a63-9f92-49f3-835d-416ff63e3454", 150], ["189f4e09-11b2-4b66-a1e7-8e21922f04e9", 1], ["b4e212cb-1bb5-4d77-8bed-f0aa40369313", 250], ["c64db342-b7e6-456d-a071-0da2d8d19687", 50], ["24a2471c-dbfa-4592-bcd4-5a8c02fa40b8", 2]], "prepMin": 10, "categoryId": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	\N
+75	2026-12-03 14:23:48.135423-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	3c142107-8b41-4e33-9b30-380e2073b9b5	crear	\N	{"id": "3c142107-8b41-4e33-9b30-380e2073b9b5", "min": 1, "cost": 3000, "name": "Tomate", "unit": "kg", "stock": 0}	\N
+76	2026-12-03 14:25:52.049698-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	b351b284-9874-47a9-8805-451b10dc74bb	crear	\N	{"name": "Napolitana", "price": 10000, "stock": null, "active": true, "recipe": [["35a64e9b-02f9-4038-8f07-13f20cff2451", 8], ["4b2282dd-7af3-435f-90c9-26581b9cf2e7", 1], ["189f4e09-11b2-4b66-a1e7-8e21922f04e9", 1], ["ccfd91fb-ca81-440d-bf5b-00c92149cdb6", 100], ["3c142107-8b41-4e33-9b30-380e2073b9b5", 100], ["b4e212cb-1bb5-4d77-8bed-f0aa40369313", 250]], "prepMin": 10, "categoryId": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	\N
+77	2026-12-03 14:26:24.972167-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	b50fe91a-2532-4f2d-b32c-7dd6f44e1369	crear	\N	{"id": "b50fe91a-2532-4f2d-b32c-7dd6f44e1369", "min": 2, "cost": 7500, "name": "Carne", "unit": "kg", "stock": 2}	\N
+78	2026-12-03 14:26:59.610789-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	b5a686e1-c9d6-4dc2-990e-9004184dce6e	crear	\N	{"id": "b5a686e1-c9d6-4dc2-990e-9004184dce6e", "min": 20, "cost": 750, "name": "Blend", "unit": "u", "stock": 50}	\N
+79	2026-12-03 14:30:03.039806-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	0309a102-05ed-42ac-9f96-54133747bd12	crear	\N	{"id": "0309a102-05ed-42ac-9f96-54133747bd12", "min": 20, "cost": 200, "name": "Pan Hamburguesa", "unit": "u", "stock": 40}	\N
+80	2026-12-03 14:31:16.23227-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	2bb4fde0-dfc8-4fa3-92b9-d232412642a7	crear	\N	{"id": "2bb4fde0-dfc8-4fa3-92b9-d232412642a7", "min": 5, "cost": 300, "name": "Pan Lomo", "unit": "u", "stock": 12}	\N
+81	2026-12-03 14:32:58.721117-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	d1f888c1-c1f5-4aa6-9ef7-631f94bb93a1	crear	\N	{"id": "d1f888c1-c1f5-4aa6-9ef7-631f94bb93a1", "min": 4, "cost": 4250, "name": "Carne Lomo", "unit": "u", "stock": 7}	\N
 \.
 
 
@@ -574,6 +586,15 @@ COPY public.categories (id, label, icon, sort, deleted_at) FROM stdin;
 --
 
 COPY public.ingredients (id, name, unit, stock, min, cost, deleted_at) FROM stdin;
+c64db342-b7e6-456d-a071-0da2d8d19687	Morron Rojo	kg	0.000	0.050	2000	\N
+24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	Huevos	u	0.000	30.000	200	\N
+ae548a63-9f92-49f3-835d-416ff63e3454	Jamon Cocido	kg	1.000	0.500	13150	\N
+3c142107-8b41-4e33-9b30-380e2073b9b5	Tomate	kg	0.000	1.000	3000	\N
+b50fe91a-2532-4f2d-b32c-7dd6f44e1369	Carne	kg	2.000	2.000	7500	\N
+b5a686e1-c9d6-4dc2-990e-9004184dce6e	Blend	u	50.000	20.000	750	\N
+0309a102-05ed-42ac-9f96-54133747bd12	Pan Hamburguesa	u	40.000	20.000	200	\N
+2bb4fde0-dfc8-4fa3-92b9-d232412642a7	Pan Lomo	u	12.000	5.000	300	\N
+d1f888c1-c1f5-4aa6-9ef7-631f94bb93a1	Carne Lomo	u	7.000	4.000	4250	\N
 97060c4b-c3da-4eb4-8b22-11df8bf0e925	Aceite	l	1.000	1.000	3000	2026-11-30 20:53:54.804057-03
 d0c92ffa-ce66-458c-8adc-2857a898ae1b	Aceituna	kg	0.100	1.000	9000	2026-11-30 20:54:28.484861-03
 22222222-2222-4222-8222-00000000000c	Agua (botella)	u	0.000	12.000	0	2026-11-30 20:54:35.933782-03
@@ -643,8 +664,10 @@ COPY public.menu_items (id, category_id, name, price, prep_min, stock, active, s
 33333333-3333-4333-8333-000000000005	11111111-1111-4111-8111-000000000001	BBQ	5900	12	\N	t	4	2026-11-30 20:54:20.38403-03
 33333333-3333-4333-8333-000000000006	11111111-1111-4111-8111-000000000001	Especial de la Casa	6800	12	\N	t	5	2026-11-30 20:54:21.872399-03
 0dd915ee-731a-4501-864c-84e94e349a3f	6155f897-3a17-4094-b861-bc1b6d4f3e97	Muzza	7000	10	\N	t	1	\N
-c7a2d38d-6501-41e6-a1ed-23da96964462	6155f897-3a17-4094-b861-bc1b6d4f3e97	Calabresa	12000	10	\N	t	2	\N
 caabb037-f997-42b0-806d-1a1164fb1c32	6155f897-3a17-4094-b861-bc1b6d4f3e97	Fugazeta	10000	10	\N	t	3	\N
+c7a2d38d-6501-41e6-a1ed-23da96964462	6155f897-3a17-4094-b861-bc1b6d4f3e97	Calabresa	12000	10	\N	t	2	\N
+c415e7c5-f88c-4134-a009-1572b475597a	6155f897-3a17-4094-b861-bc1b6d4f3e97	Especial	14000	10	\N	t	4	\N
+b351b284-9874-47a9-8805-451b10dc74bb	6155f897-3a17-4094-b861-bc1b6d4f3e97	Napolitana	10000	10	\N	t	5	\N
 \.
 
 
@@ -726,17 +749,32 @@ COPY public.recipe_lines (menu_item_id, ingredient_id, qty) FROM stdin;
 0dd915ee-731a-4501-864c-84e94e349a3f	4b2282dd-7af3-435f-90c9-26581b9cf2e7	1.000
 0dd915ee-731a-4501-864c-84e94e349a3f	189f4e09-11b2-4b66-a1e7-8e21922f04e9	1.000
 0dd915ee-731a-4501-864c-84e94e349a3f	b4e212cb-1bb5-4d77-8bed-f0aa40369313	250.000
-c7a2d38d-6501-41e6-a1ed-23da96964462	35a64e9b-02f9-4038-8f07-13f20cff2451	8.000
-c7a2d38d-6501-41e6-a1ed-23da96964462	189f4e09-11b2-4b66-a1e7-8e21922f04e9	1.000
-c7a2d38d-6501-41e6-a1ed-23da96964462	ccfd91fb-ca81-440d-bf5b-00c92149cdb6	100.000
-c7a2d38d-6501-41e6-a1ed-23da96964462	b4e212cb-1bb5-4d77-8bed-f0aa40369313	250.000
-c7a2d38d-6501-41e6-a1ed-23da96964462	5a6c9051-cd58-4212-977e-72e9a45df542	150.000
 caabb037-f997-42b0-806d-1a1164fb1c32	35a64e9b-02f9-4038-8f07-13f20cff2451	8.000
 caabb037-f997-42b0-806d-1a1164fb1c32	189f4e09-11b2-4b66-a1e7-8e21922f04e9	1.000
 caabb037-f997-42b0-806d-1a1164fb1c32	287ac188-ab62-4133-8cb8-1fe5c2ba81c6	150.000
 caabb037-f997-42b0-806d-1a1164fb1c32	ccfd91fb-ca81-440d-bf5b-00c92149cdb6	100.000
 caabb037-f997-42b0-806d-1a1164fb1c32	b4e212cb-1bb5-4d77-8bed-f0aa40369313	250.000
 caabb037-f997-42b0-806d-1a1164fb1c32	4b2282dd-7af3-435f-90c9-26581b9cf2e7	1.000
+c7a2d38d-6501-41e6-a1ed-23da96964462	35a64e9b-02f9-4038-8f07-13f20cff2451	8.000
+c7a2d38d-6501-41e6-a1ed-23da96964462	189f4e09-11b2-4b66-a1e7-8e21922f04e9	1.000
+c7a2d38d-6501-41e6-a1ed-23da96964462	ccfd91fb-ca81-440d-bf5b-00c92149cdb6	100.000
+c7a2d38d-6501-41e6-a1ed-23da96964462	b4e212cb-1bb5-4d77-8bed-f0aa40369313	250.000
+c7a2d38d-6501-41e6-a1ed-23da96964462	5a6c9051-cd58-4212-977e-72e9a45df542	150.000
+c7a2d38d-6501-41e6-a1ed-23da96964462	4b2282dd-7af3-435f-90c9-26581b9cf2e7	1.000
+c415e7c5-f88c-4134-a009-1572b475597a	35a64e9b-02f9-4038-8f07-13f20cff2451	8.000
+c415e7c5-f88c-4134-a009-1572b475597a	4b2282dd-7af3-435f-90c9-26581b9cf2e7	1.000
+c415e7c5-f88c-4134-a009-1572b475597a	ccfd91fb-ca81-440d-bf5b-00c92149cdb6	100.000
+c415e7c5-f88c-4134-a009-1572b475597a	ae548a63-9f92-49f3-835d-416ff63e3454	150.000
+c415e7c5-f88c-4134-a009-1572b475597a	189f4e09-11b2-4b66-a1e7-8e21922f04e9	1.000
+c415e7c5-f88c-4134-a009-1572b475597a	b4e212cb-1bb5-4d77-8bed-f0aa40369313	250.000
+c415e7c5-f88c-4134-a009-1572b475597a	c64db342-b7e6-456d-a071-0da2d8d19687	50.000
+c415e7c5-f88c-4134-a009-1572b475597a	24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	2.000
+b351b284-9874-47a9-8805-451b10dc74bb	35a64e9b-02f9-4038-8f07-13f20cff2451	8.000
+b351b284-9874-47a9-8805-451b10dc74bb	4b2282dd-7af3-435f-90c9-26581b9cf2e7	1.000
+b351b284-9874-47a9-8805-451b10dc74bb	189f4e09-11b2-4b66-a1e7-8e21922f04e9	1.000
+b351b284-9874-47a9-8805-451b10dc74bb	ccfd91fb-ca81-440d-bf5b-00c92149cdb6	100.000
+b351b284-9874-47a9-8805-451b10dc74bb	3c142107-8b41-4e33-9b30-380e2073b9b5	100.000
+b351b284-9874-47a9-8805-451b10dc74bb	b4e212cb-1bb5-4d77-8bed-f0aa40369313	250.000
 \.
 
 
@@ -781,7 +819,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 69, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 81, true);
 
 
 --
