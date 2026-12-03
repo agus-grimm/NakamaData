@@ -526,6 +526,25 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 48	2026-12-02 20:51:27.456972-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	b218fefb-9de7-4091-b930-66b91eb3cfaa	crear	\N	{"id": "b218fefb-9de7-4091-b930-66b91eb3cfaa", "min": 0.5, "cost": 545, "name": "Sal Fina", "unit": "kg", "stock": 4}	\N
 49	2026-12-02 20:58:02.57116-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	c889950e-c3a8-48e6-8b46-680e841d21e5	crear	\N	{"id": "c889950e-c3a8-48e6-8b46-680e841d21e5", "min": 0.1, "cost": 11000, "name": "Manteca", "unit": "kg", "stock": 1}	\N
 50	2026-12-02 20:58:32.360045-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	57fb9420-024f-495c-8d51-8c8a2fed74b5	crear	\N	{"id": "57fb9420-024f-495c-8d51-8c8a2fed74b5", "min": 2, "cost": 789, "name": "Sal Gruesa", "unit": "kg", "stock": 12}	\N
+51	2026-12-03 13:19:09.127414-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	35a64e9b-02f9-4038-8f07-13f20cff2451	crear	\N	{"id": "35a64e9b-02f9-4038-8f07-13f20cff2451", "min": 50, "cost": 151, "name": "Aceitunas", "unit": "u", "stock": 240}	\N
+52	2026-12-03 13:21:19.976327-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	6f370984-9c7b-4d22-81d1-68f34839e25d	crear	\N	{"id": "6f370984-9c7b-4d22-81d1-68f34839e25d", "min": 50, "cost": 90, "name": "bandeja para papas", "unit": "u", "stock": 200}	\N
+53	2026-12-03 13:22:41.243442-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	8c9017b1-93b4-4696-b334-d2dc5ac9ede3	crear	\N	{"id": "8c9017b1-93b4-4696-b334-d2dc5ac9ede3", "min": 20, "cost": 67, "name": "Dips", "unit": "u", "stock": 96}	\N
+54	2026-12-03 13:27:27.814587-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	8cc78a27-19c4-456f-a642-03aebccf6c49	crear	\N	{"id": "8cc78a27-19c4-456f-a642-03aebccf6c49", "min": 10, "cost": 64, "name": "Cono para papas", "unit": "u", "stock": 50}	\N
+55	2026-12-03 13:28:46.299198-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	5a6c9051-cd58-4212-977e-72e9a45df542	crear	\N	{"id": "5a6c9051-cd58-4212-977e-72e9a45df542", "min": 0.1, "cost": 13632, "name": "Calabresa", "unit": "kg", "stock": 0.5}	\N
+56	2026-12-03 13:29:20.746955-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	8a2f7b63-e1a7-40c3-8a97-ba003a78f7c5	crear	\N	{"id": "8a2f7b63-e1a7-40c3-8a97-ba003a78f7c5", "min": 0.1, "cost": 12080, "name": "Panceta", "unit": "kg", "stock": 0.5}	\N
+57	2026-12-03 13:30:32.657096-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	eb7c4cf1-14aa-4919-abe9-0fcccfd58087	crear	\N	{"id": "eb7c4cf1-14aa-4919-abe9-0fcccfd58087", "min": 0.3, "cost": 11830, "name": "Cheddar", "unit": "kg", "stock": 1}	\N
+58	2026-12-03 13:32:15.610718-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	b4e212cb-1bb5-4d77-8bed-f0aa40369313	crear	\N	{"id": "b4e212cb-1bb5-4d77-8bed-f0aa40369313", "min": 1, "cost": 13685, "name": "Mozzarella", "unit": "kg", "stock": 3.5}	\N
+59	2026-12-03 13:37:46.881753-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	4b2282dd-7af3-435f-90c9-26581b9cf2e7	crear	\N	{"id": "4b2282dd-7af3-435f-90c9-26581b9cf2e7", "min": 20, "cost": 336, "name": "Caja Pizza", "unit": "u", "stock": 95}	\N
+60	2026-12-03 13:39:46.005398-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	4f422f2d-bacd-49d7-8ea7-5342aed67783	crear	\N	{"id": "4f422f2d-bacd-49d7-8ea7-5342aed67783", "min": 20, "cost": 200, "name": "Caja Empanadas", "unit": "u", "stock": 100}	\N
+61	2026-12-03 13:40:20.713158-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	fcee71c5-342d-4e15-a40d-56fb426b73fb	crear	\N	{"id": "fcee71c5-342d-4e15-a40d-56fb426b73fb", "min": 20, "cost": 200, "name": "Caja Hamburguesa/Lomito", "unit": "kg", "stock": 90}	\N
+62	2026-12-03 13:49:01.77476-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	b218fefb-9de7-4091-b930-66b91eb3cfaa	editar	{"id": "b218fefb-9de7-4091-b930-66b91eb3cfaa", "min": 0.5, "cost": 545, "name": "Sal Fina", "unit": "kg", "stock": 4}	{"id": "b218fefb-9de7-4091-b930-66b91eb3cfaa", "min": 0.5, "cost": 1090, "name": "Sal Fina", "unit": "kg", "stock": 4}	\N
+63	2026-12-03 13:51:43.226509-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	189f4e09-11b2-4b66-a1e7-8e21922f04e9	crear	\N	{"id": "189f4e09-11b2-4b66-a1e7-8e21922f04e9", "min": 10, "cost": 202, "name": "Prepizza", "unit": "u", "stock": 14}	\N
+64	2026-12-03 13:53:11.405003-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	287ac188-ab62-4133-8cb8-1fe5c2ba81c6	crear	\N	{"id": "287ac188-ab62-4133-8cb8-1fe5c2ba81c6", "min": 2, "cost": 1500, "name": "Cebolla", "unit": "kg", "stock": 0}	\N
+65	2026-12-03 13:57:11.121145-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	bbc3b0ae-d391-4f6f-b0b3-92f5cb5fb974	editar	{"id": "bbc3b0ae-d391-4f6f-b0b3-92f5cb5fb974", "min": 2, "cost": 2950, "name": "Tomate Triturado", "unit": "kg", "stock": 8}	{"id": "bbc3b0ae-d391-4f6f-b0b3-92f5cb5fb974", "min": 2, "cost": 1475, "name": "Tomate Triturado", "unit": "kg", "stock": 8}	\N
+66	2026-12-03 13:57:44.353466-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	ccfd91fb-ca81-440d-bf5b-00c92149cdb6	crear	\N	{"id": "ccfd91fb-ca81-440d-bf5b-00c92149cdb6", "min": 2, "cost": 1725, "name": "Salsa para Pizza", "unit": "kg", "stock": 8}	\N
+67	2026-12-03 14:00:21.425132-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	0dd915ee-731a-4501-864c-84e94e349a3f	crear	\N	{"name": "Muzza", "price": 7000, "stock": null, "active": true, "recipe": [["35a64e9b-02f9-4038-8f07-13f20cff2451", 8], ["ccfd91fb-ca81-440d-bf5b-00c92149cdb6", 100], ["4b2282dd-7af3-435f-90c9-26581b9cf2e7", 1], ["189f4e09-11b2-4b66-a1e7-8e21922f04e9", 1], ["b4e212cb-1bb5-4d77-8bed-f0aa40369313", 250]], "prepMin": 10, "categoryId": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	\N
+68	2026-12-03 14:14:32.990866-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	c7a2d38d-6501-41e6-a1ed-23da96964462	crear	\N	{"name": "Calabresa", "price": 12000, "stock": null, "active": true, "recipe": [["35a64e9b-02f9-4038-8f07-13f20cff2451", 8], ["189f4e09-11b2-4b66-a1e7-8e21922f04e9", 1], ["ccfd91fb-ca81-440d-bf5b-00c92149cdb6", 100], ["b4e212cb-1bb5-4d77-8bed-f0aa40369313", 250], ["5a6c9051-cd58-4212-977e-72e9a45df542", 150]], "prepMin": 10, "categoryId": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	\N
+69	2026-12-03 14:16:55.667983-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	caabb037-f997-42b0-806d-1a1164fb1c32	crear	\N	{"name": "Fugazeta", "price": 10000, "stock": null, "active": true, "recipe": [["35a64e9b-02f9-4038-8f07-13f20cff2451", 8], ["189f4e09-11b2-4b66-a1e7-8e21922f04e9", 1], ["287ac188-ab62-4133-8cb8-1fe5c2ba81c6", 150], ["ccfd91fb-ca81-440d-bf5b-00c92149cdb6", 100], ["b4e212cb-1bb5-4d77-8bed-f0aa40369313", 250], ["4b2282dd-7af3-435f-90c9-26581b9cf2e7", 1]], "prepMin": 10, "categoryId": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	\N
 \.
 
 
@@ -584,12 +603,26 @@ a1613c39-3a4a-4cde-9dbc-f224fc425172	ketchup natura	kg	3.000	0.500	6389	\N
 f128fbd4-4db4-4a5a-84eb-d7a3c07fbee5	Oregano	kg	1.000	0.100	11548	\N
 555058e4-0934-4527-89ea-eca54bc46307	Pimenton Condimento	kg	1.000	0.100	10052	\N
 d442a5bb-0225-4703-841f-55a158ddd7d1	Imperial Golden	l	64.000	10.000	3125	\N
-bbc3b0ae-d391-4f6f-b0b3-92f5cb5fb974	Tomate Triturado	kg	8.000	2.000	2950	\N
 a007403b-47c0-4fe6-980d-380386f54739	Azucar	kg	5.000	1.000	1249	\N
 addf6991-d78f-4856-9e3c-403e6f8b43b0	Leche Entera	l	12.000	2.000	1549	\N
-b218fefb-9de7-4091-b930-66b91eb3cfaa	Sal Fina	kg	4.000	0.500	545	\N
 c889950e-c3a8-48e6-8b46-680e841d21e5	Manteca	kg	1.000	0.100	11000	\N
 57fb9420-024f-495c-8d51-8c8a2fed74b5	Sal Gruesa	kg	12.000	2.000	789	\N
+35a64e9b-02f9-4038-8f07-13f20cff2451	Aceitunas	u	240.000	50.000	151	\N
+6f370984-9c7b-4d22-81d1-68f34839e25d	bandeja para papas	u	200.000	50.000	90	\N
+8c9017b1-93b4-4696-b334-d2dc5ac9ede3	Dips	u	96.000	20.000	67	\N
+8cc78a27-19c4-456f-a642-03aebccf6c49	Cono para papas	u	50.000	10.000	64	\N
+5a6c9051-cd58-4212-977e-72e9a45df542	Calabresa	kg	0.500	0.100	13632	\N
+8a2f7b63-e1a7-40c3-8a97-ba003a78f7c5	Panceta	kg	0.500	0.100	12080	\N
+eb7c4cf1-14aa-4919-abe9-0fcccfd58087	Cheddar	kg	1.000	0.300	11830	\N
+b4e212cb-1bb5-4d77-8bed-f0aa40369313	Mozzarella	kg	3.500	1.000	13685	\N
+4b2282dd-7af3-435f-90c9-26581b9cf2e7	Caja Pizza	u	95.000	20.000	336	\N
+4f422f2d-bacd-49d7-8ea7-5342aed67783	Caja Empanadas	u	100.000	20.000	200	\N
+fcee71c5-342d-4e15-a40d-56fb426b73fb	Caja Hamburguesa/Lomito	kg	90.000	20.000	200	\N
+b218fefb-9de7-4091-b930-66b91eb3cfaa	Sal Fina	kg	4.000	0.500	1090	\N
+189f4e09-11b2-4b66-a1e7-8e21922f04e9	Prepizza	u	14.000	10.000	202	\N
+287ac188-ab62-4133-8cb8-1fe5c2ba81c6	Cebolla	kg	0.000	2.000	1500	\N
+bbc3b0ae-d391-4f6f-b0b3-92f5cb5fb974	Tomate Triturado	kg	8.000	2.000	1475	\N
+ccfd91fb-ca81-440d-bf5b-00c92149cdb6	Salsa para Pizza	kg	8.000	2.000	1725	\N
 \.
 
 
@@ -609,6 +642,9 @@ COPY public.menu_items (id, category_id, name, price, prep_min, stock, active, s
 33333333-3333-4333-8333-000000000004	11111111-1111-4111-8111-000000000001	Vegetariana	4200	12	\N	t	3	2026-11-30 20:54:19.00018-03
 33333333-3333-4333-8333-000000000005	11111111-1111-4111-8111-000000000001	BBQ	5900	12	\N	t	4	2026-11-30 20:54:20.38403-03
 33333333-3333-4333-8333-000000000006	11111111-1111-4111-8111-000000000001	Especial de la Casa	6800	12	\N	t	5	2026-11-30 20:54:21.872399-03
+0dd915ee-731a-4501-864c-84e94e349a3f	6155f897-3a17-4094-b861-bc1b6d4f3e97	Muzza	7000	10	\N	t	1	\N
+c7a2d38d-6501-41e6-a1ed-23da96964462	6155f897-3a17-4094-b861-bc1b6d4f3e97	Calabresa	12000	10	\N	t	2	\N
+caabb037-f997-42b0-806d-1a1164fb1c32	6155f897-3a17-4094-b861-bc1b6d4f3e97	Fugazeta	10000	10	\N	t	3	\N
 \.
 
 
@@ -685,6 +721,22 @@ COPY public.recipe_lines (menu_item_id, ingredient_id, qty) FROM stdin;
 0a096170-b4e6-40cd-9172-39cdb5a1e8c9	66d61671-bada-4fbb-a492-a82d2e39d917	100.000
 0a096170-b4e6-40cd-9172-39cdb5a1e8c9	d0c92ffa-ce66-458c-8adc-2857a898ae1b	20.000
 0a096170-b4e6-40cd-9172-39cdb5a1e8c9	0bb48bbb-8250-4a10-9764-4ab4ec23ef5a	1.000
+0dd915ee-731a-4501-864c-84e94e349a3f	35a64e9b-02f9-4038-8f07-13f20cff2451	8.000
+0dd915ee-731a-4501-864c-84e94e349a3f	ccfd91fb-ca81-440d-bf5b-00c92149cdb6	100.000
+0dd915ee-731a-4501-864c-84e94e349a3f	4b2282dd-7af3-435f-90c9-26581b9cf2e7	1.000
+0dd915ee-731a-4501-864c-84e94e349a3f	189f4e09-11b2-4b66-a1e7-8e21922f04e9	1.000
+0dd915ee-731a-4501-864c-84e94e349a3f	b4e212cb-1bb5-4d77-8bed-f0aa40369313	250.000
+c7a2d38d-6501-41e6-a1ed-23da96964462	35a64e9b-02f9-4038-8f07-13f20cff2451	8.000
+c7a2d38d-6501-41e6-a1ed-23da96964462	189f4e09-11b2-4b66-a1e7-8e21922f04e9	1.000
+c7a2d38d-6501-41e6-a1ed-23da96964462	ccfd91fb-ca81-440d-bf5b-00c92149cdb6	100.000
+c7a2d38d-6501-41e6-a1ed-23da96964462	b4e212cb-1bb5-4d77-8bed-f0aa40369313	250.000
+c7a2d38d-6501-41e6-a1ed-23da96964462	5a6c9051-cd58-4212-977e-72e9a45df542	150.000
+caabb037-f997-42b0-806d-1a1164fb1c32	35a64e9b-02f9-4038-8f07-13f20cff2451	8.000
+caabb037-f997-42b0-806d-1a1164fb1c32	189f4e09-11b2-4b66-a1e7-8e21922f04e9	1.000
+caabb037-f997-42b0-806d-1a1164fb1c32	287ac188-ab62-4133-8cb8-1fe5c2ba81c6	150.000
+caabb037-f997-42b0-806d-1a1164fb1c32	ccfd91fb-ca81-440d-bf5b-00c92149cdb6	100.000
+caabb037-f997-42b0-806d-1a1164fb1c32	b4e212cb-1bb5-4d77-8bed-f0aa40369313	250.000
+caabb037-f997-42b0-806d-1a1164fb1c32	4b2282dd-7af3-435f-90c9-26581b9cf2e7	1.000
 \.
 
 
@@ -729,7 +781,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 50, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 69, true);
 
 
 --
