@@ -230,6 +230,7 @@ CREATE TABLE public.menu_items (
     active boolean DEFAULT true NOT NULL,
     sort integer DEFAULT 0 NOT NULL,
     deleted_at timestamp with time zone,
+    kitchen boolean DEFAULT true NOT NULL,
     CONSTRAINT menu_items_prep_min_check CHECK (((prep_min >= 1) AND (prep_min <= 120))),
     CONSTRAINT menu_items_price_check CHECK ((price > 0)),
     CONSTRAINT menu_items_stock_check CHECK ((stock >= 0))
@@ -289,6 +290,7 @@ CREATE TABLE public.order_lines (
     unit_price integer NOT NULL,
     unit_cost integer NOT NULL,
     prep_min integer NOT NULL,
+    kitchen boolean DEFAULT true NOT NULL,
     CONSTRAINT order_lines_qty_check CHECK ((qty > 0))
 );
 
@@ -336,7 +338,8 @@ CREATE TABLE public.orders (
     total integer NOT NULL,
     cost integer NOT NULL,
     cancelled_at timestamp with time zone,
-    cancel_reason text
+    cancel_reason text,
+    skip_kitchen boolean DEFAULT false NOT NULL
 );
 
 
@@ -604,6 +607,11 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 126	2026-12-04 13:19:11.02356-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	a55c1d5a-b00e-42fd-8789-2c7f1846db5e	editar	{"id": "a55c1d5a-b00e-42fd-8789-2c7f1846db5e", "name": "Jamon y Queso", "price": 11166, "stock": null, "active": true, "prep_min": 10, "category_id": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	{"cat": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "name": "Jamon y Queso", "price": 1166, "prepMin": 10}	\N
 127	2026-12-04 13:33:50.44847-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	0dd915ee-731a-4501-864c-84e94e349a3f	editar	{"id": "0dd915ee-731a-4501-864c-84e94e349a3f", "name": "Muzza", "price": 7000, "stock": null, "active": true, "prep_min": 10, "category_id": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	{"cat": "6155f897-3a17-4094-b861-bc1b6d4f3e97", "name": "Muzza", "price": 9000, "prepMin": 10}	\N
 128	2026-12-04 13:34:25.604756-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	0dd915ee-731a-4501-864c-84e94e349a3f	editar	{"id": "0dd915ee-731a-4501-864c-84e94e349a3f", "name": "Muzza", "price": 9000, "stock": null, "active": true, "prep_min": 10, "category_id": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	{"cat": "6155f897-3a17-4094-b861-bc1b6d4f3e97", "name": "Muzza", "price": 9500, "prepMin": 10}	\N
+129	2026-12-04 18:26:59.483056-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	802ebc33-1123-4df5-81cd-42bfb009b28a	editar	{"id": "802ebc33-1123-4df5-81cd-42bfb009b28a", "name": "Coca Cola", "price": 4000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000003"}	{"cat": "11111111-1111-4111-8111-000000000003", "name": "Coca Cola", "price": 4000, "stock": null, "active": true, "kitchen": false, "prepMin": 10}	\N
+130	2026-12-04 18:27:05.834452-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	61ae9ff9-37a3-47cb-a87a-2bd8a8306f59	editar	{"id": "61ae9ff9-37a3-47cb-a87a-2bd8a8306f59", "name": "Bajo Cero", "price": 4000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000003"}	{"cat": "11111111-1111-4111-8111-000000000003", "name": "Bajo Cero", "price": 4000, "stock": null, "active": true, "kitchen": false, "prepMin": 10}	\N
+131	2026-12-04 18:28:22.865615-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	eeaf067b-8bf9-4fc3-937b-2c75f9bb7e0d	editar	{"id": "eeaf067b-8bf9-4fc3-937b-2c75f9bb7e0d", "name": "Sprite", "price": 4000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000003"}	{"cat": "11111111-1111-4111-8111-000000000003", "name": "Sprite", "price": 4000, "stock": null, "active": true, "kitchen": false, "prepMin": 10}	\N
+132	2026-12-04 18:28:31.111674-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	6f27c336-f43b-4639-a440-5dbfa9434ea9	editar	{"id": "6f27c336-f43b-4639-a440-5dbfa9434ea9", "name": "Golden", "price": 4500, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000003"}	{"cat": "11111111-1111-4111-8111-000000000003", "name": "Golden", "price": 4500, "stock": null, "active": true, "kitchen": false, "prepMin": 10}	\N
+133	2026-12-04 18:29:45.395487-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	287ac188-ab62-4133-8cb8-1fe5c2ba81c6	editar	{"id": "287ac188-ab62-4133-8cb8-1fe5c2ba81c6", "min": 2, "cost": 1500, "name": "Cebolla", "unit": "kg", "stock": 0}	{"id": "287ac188-ab62-4133-8cb8-1fe5c2ba81c6", "min": 2, "cost": 1500, "name": "Cebolla", "unit": "kg", "stock": 20}	\N
 \.
 
 
@@ -655,6 +663,7 @@ bcd88db0-50dc-4212-b198-8a3485f2463b	Bajo Cero	l	36.000	10.000	2625	\N
 13eab501-683c-4421-94b9-e620199e41e1	Sprite	u	9.000	5.000	3000	\N
 a2678b12-1ce0-44dc-bd77-699559b0a6b5	Tapa Empanada	u	36.000	24.000	166	\N
 b6e1a29f-a042-4426-bfe0-1535bdbc32c3	Morron Verde	kg	0.000	0.200	1500	\N
+287ac188-ab62-4133-8cb8-1fe5c2ba81c6	Cebolla	kg	20.000	2.000	1500	\N
 97060c4b-c3da-4eb4-8b22-11df8bf0e925	Aceite	l	1.000	1.000	3000	2026-11-30 20:53:54.804057-03
 d0c92ffa-ce66-458c-8adc-2857a898ae1b	Aceituna	kg	0.100	1.000	9000	2026-11-30 20:54:28.484861-03
 22222222-2222-4222-8222-00000000000c	Agua (botella)	u	0.000	12.000	0	2026-11-30 20:54:35.933782-03
@@ -699,7 +708,6 @@ eb7c4cf1-14aa-4919-abe9-0fcccfd58087	Cheddar	kg	1.000	0.300	11830	\N
 4f422f2d-bacd-49d7-8ea7-5342aed67783	Caja Empanadas	u	100.000	20.000	200	\N
 b218fefb-9de7-4091-b930-66b91eb3cfaa	Sal Fina	kg	4.000	0.500	1090	\N
 189f4e09-11b2-4b66-a1e7-8e21922f04e9	Prepizza	u	14.000	10.000	202	\N
-287ac188-ab62-4133-8cb8-1fe5c2ba81c6	Cebolla	kg	0.000	2.000	1500	\N
 bbc3b0ae-d391-4f6f-b0b3-92f5cb5fb974	Tomate Triturado	kg	8.000	2.000	1475	\N
 ccfd91fb-ca81-440d-bf5b-00c92149cdb6	Salsa para Pizza	kg	8.000	2.000	1725	\N
 \.
@@ -709,36 +717,36 @@ ccfd91fb-ca81-440d-bf5b-00c92149cdb6	Salsa para Pizza	kg	8.000	2.000	1725	\N
 -- Data for Name: menu_items; Type: TABLE DATA; Schema: public; Owner: nakama
 --
 
-COPY public.menu_items (id, category_id, name, price, prep_min, stock, active, sort, deleted_at) FROM stdin;
-33333333-3333-4333-8333-000000000001	11111111-1111-4111-8111-000000000001	Clásica	1000	12	\N	t	0	2026-11-30 20:54:05.15763-03
-33333333-3333-4333-8333-000000000009	11111111-1111-4111-8111-000000000003	Gaseosa	1500	2	\N	t	0	2026-11-30 20:54:06.732563-03
-0a096170-b4e6-40cd-9172-39cdb5a1e8c9	6155f897-3a17-4094-b861-bc1b6d4f3e97	Mozzarella	12000	10	\N	t	0	2026-11-30 20:54:09.069385-03
-33333333-3333-4333-8333-000000000007	11111111-1111-4111-8111-000000000002	Papas Fritas	2200	8	\N	t	0	2026-11-30 20:54:10.580571-03
-33333333-3333-4333-8333-00000000000a	11111111-1111-4111-8111-000000000003	Agua	1200	2	\N	t	1	2026-11-30 20:54:12.352204-03
-33333333-3333-4333-8333-000000000008	11111111-1111-4111-8111-000000000002	Aros de Cebolla	2400	8	\N	t	1	2026-11-30 20:54:14.215768-03
-33333333-3333-4333-8333-000000000002	11111111-1111-4111-8111-000000000001	Doble Carne	6200	14	\N	t	1	2026-11-30 20:54:15.678974-03
-33333333-3333-4333-8333-000000000003	11111111-1111-4111-8111-000000000001	Bacon	5800	12	\N	t	2	2026-11-30 20:54:17.539424-03
-33333333-3333-4333-8333-000000000004	11111111-1111-4111-8111-000000000001	Vegetariana	4200	12	\N	t	3	2026-11-30 20:54:19.00018-03
-33333333-3333-4333-8333-000000000005	11111111-1111-4111-8111-000000000001	BBQ	5900	12	\N	t	4	2026-11-30 20:54:20.38403-03
-33333333-3333-4333-8333-000000000006	11111111-1111-4111-8111-000000000001	Especial de la Casa	6800	12	\N	t	5	2026-11-30 20:54:21.872399-03
-caabb037-f997-42b0-806d-1a1164fb1c32	6155f897-3a17-4094-b861-bc1b6d4f3e97	Fugazeta	10000	10	\N	t	3	\N
-c7a2d38d-6501-41e6-a1ed-23da96964462	6155f897-3a17-4094-b861-bc1b6d4f3e97	Calabresa	12000	10	\N	t	2	\N
-c415e7c5-f88c-4134-a009-1572b475597a	6155f897-3a17-4094-b861-bc1b6d4f3e97	Especial	14000	10	\N	t	4	\N
-b351b284-9874-47a9-8805-451b10dc74bb	6155f897-3a17-4094-b861-bc1b6d4f3e97	Napolitana	10000	10	\N	t	5	\N
-ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	11111111-1111-4111-8111-000000000001	Doble Bacon Cheddar	9000	10	\N	t	9	\N
-43917f96-b967-4c4f-9678-1958394f3757	11111111-1111-4111-8111-000000000001	Comun	4500	10	\N	t	6	\N
-ffe57230-f715-48a8-8ba9-e60892ca79e8	11111111-1111-4111-8111-000000000001	comun cheddar	5000	10	\N	t	7	\N
-df33e36a-51ce-4188-84a1-b78c448958b8	11111111-1111-4111-8111-000000000001	Completa	7500	10	\N	t	8	\N
-8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	07a10911-d1e8-4490-8da7-736ac1d5385a	Completo	15000	10	\N	t	0	\N
-6f27c336-f43b-4639-a440-5dbfa9434ea9	11111111-1111-4111-8111-000000000003	Golden	4500	10	\N	t	2	\N
-61ae9ff9-37a3-47cb-a87a-2bd8a8306f59	11111111-1111-4111-8111-000000000003	Bajo Cero	4000	10	\N	t	3	\N
-802ebc33-1123-4df5-81cd-42bfb009b28a	11111111-1111-4111-8111-000000000003	Coca Cola	4000	10	\N	t	4	\N
-eeaf067b-8bf9-4fc3-937b-2c75f9bb7e0d	11111111-1111-4111-8111-000000000003	Sprite	4000	10	\N	t	5	\N
-994bdcc1-f71b-4d56-b789-8e2afc3791a7	11111111-1111-4111-8111-000000000002	Papas porcion chica	2500	10	\N	t	2	\N
-58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	11111111-1111-4111-8111-000000000002	Papa Porcion Grande	3000	10	\N	t	10	\N
-7d61921c-9b79-4e80-b200-e1952c6d0a7f	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Carne	1000	10	\N	t	0	\N
-a55c1d5a-b00e-42fd-8789-2c7f1846db5e	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Jamon y Queso	1166	10	\N	t	1	\N
-0dd915ee-731a-4501-864c-84e94e349a3f	6155f897-3a17-4094-b861-bc1b6d4f3e97	Muzza	9500	10	\N	t	1	\N
+COPY public.menu_items (id, category_id, name, price, prep_min, stock, active, sort, deleted_at, kitchen) FROM stdin;
+802ebc33-1123-4df5-81cd-42bfb009b28a	11111111-1111-4111-8111-000000000003	Coca Cola	4000	10	\N	t	4	\N	f
+61ae9ff9-37a3-47cb-a87a-2bd8a8306f59	11111111-1111-4111-8111-000000000003	Bajo Cero	4000	10	\N	t	3	\N	f
+eeaf067b-8bf9-4fc3-937b-2c75f9bb7e0d	11111111-1111-4111-8111-000000000003	Sprite	4000	10	\N	t	5	\N	f
+6f27c336-f43b-4639-a440-5dbfa9434ea9	11111111-1111-4111-8111-000000000003	Golden	4500	10	\N	t	2	\N	f
+33333333-3333-4333-8333-000000000001	11111111-1111-4111-8111-000000000001	Clásica	1000	12	\N	t	0	2026-11-30 20:54:05.15763-03	t
+33333333-3333-4333-8333-000000000009	11111111-1111-4111-8111-000000000003	Gaseosa	1500	2	\N	t	0	2026-11-30 20:54:06.732563-03	t
+0a096170-b4e6-40cd-9172-39cdb5a1e8c9	6155f897-3a17-4094-b861-bc1b6d4f3e97	Mozzarella	12000	10	\N	t	0	2026-11-30 20:54:09.069385-03	t
+33333333-3333-4333-8333-000000000007	11111111-1111-4111-8111-000000000002	Papas Fritas	2200	8	\N	t	0	2026-11-30 20:54:10.580571-03	t
+33333333-3333-4333-8333-00000000000a	11111111-1111-4111-8111-000000000003	Agua	1200	2	\N	t	1	2026-11-30 20:54:12.352204-03	t
+33333333-3333-4333-8333-000000000008	11111111-1111-4111-8111-000000000002	Aros de Cebolla	2400	8	\N	t	1	2026-11-30 20:54:14.215768-03	t
+33333333-3333-4333-8333-000000000002	11111111-1111-4111-8111-000000000001	Doble Carne	6200	14	\N	t	1	2026-11-30 20:54:15.678974-03	t
+33333333-3333-4333-8333-000000000003	11111111-1111-4111-8111-000000000001	Bacon	5800	12	\N	t	2	2026-11-30 20:54:17.539424-03	t
+33333333-3333-4333-8333-000000000004	11111111-1111-4111-8111-000000000001	Vegetariana	4200	12	\N	t	3	2026-11-30 20:54:19.00018-03	t
+33333333-3333-4333-8333-000000000005	11111111-1111-4111-8111-000000000001	BBQ	5900	12	\N	t	4	2026-11-30 20:54:20.38403-03	t
+33333333-3333-4333-8333-000000000006	11111111-1111-4111-8111-000000000001	Especial de la Casa	6800	12	\N	t	5	2026-11-30 20:54:21.872399-03	t
+caabb037-f997-42b0-806d-1a1164fb1c32	6155f897-3a17-4094-b861-bc1b6d4f3e97	Fugazeta	10000	10	\N	t	3	\N	t
+c7a2d38d-6501-41e6-a1ed-23da96964462	6155f897-3a17-4094-b861-bc1b6d4f3e97	Calabresa	12000	10	\N	t	2	\N	t
+c415e7c5-f88c-4134-a009-1572b475597a	6155f897-3a17-4094-b861-bc1b6d4f3e97	Especial	14000	10	\N	t	4	\N	t
+b351b284-9874-47a9-8805-451b10dc74bb	6155f897-3a17-4094-b861-bc1b6d4f3e97	Napolitana	10000	10	\N	t	5	\N	t
+ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	11111111-1111-4111-8111-000000000001	Doble Bacon Cheddar	9000	10	\N	t	9	\N	t
+43917f96-b967-4c4f-9678-1958394f3757	11111111-1111-4111-8111-000000000001	Comun	4500	10	\N	t	6	\N	t
+ffe57230-f715-48a8-8ba9-e60892ca79e8	11111111-1111-4111-8111-000000000001	comun cheddar	5000	10	\N	t	7	\N	t
+df33e36a-51ce-4188-84a1-b78c448958b8	11111111-1111-4111-8111-000000000001	Completa	7500	10	\N	t	8	\N	t
+8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	07a10911-d1e8-4490-8da7-736ac1d5385a	Completo	15000	10	\N	t	0	\N	t
+994bdcc1-f71b-4d56-b789-8e2afc3791a7	11111111-1111-4111-8111-000000000002	Papas porcion chica	2500	10	\N	t	2	\N	t
+58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	11111111-1111-4111-8111-000000000002	Papa Porcion Grande	3000	10	\N	t	10	\N	t
+7d61921c-9b79-4e80-b200-e1952c6d0a7f	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Carne	1000	10	\N	t	0	\N	t
+a55c1d5a-b00e-42fd-8789-2c7f1846db5e	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Jamon y Queso	1166	10	\N	t	1	\N	t
+0dd915ee-731a-4501-864c-84e94e349a3f	6155f897-3a17-4094-b861-bc1b6d4f3e97	Muzza	9500	10	\N	t	1	\N	t
 \.
 
 
@@ -755,8 +763,8 @@ COPY public.order_events (id, order_id, from_status, to_status, at, by_user) FRO
 -- Data for Name: order_lines; Type: TABLE DATA; Schema: public; Owner: nakama
 --
 
-COPY public.order_lines (id, order_id, menu_item_id, name, qty, note, unit_price, unit_cost, prep_min) FROM stdin;
-1	c58e3360-54f4-4611-9f7e-2fa6de72a527	6f27c336-f43b-4639-a440-5dbfa9434ea9	Golden	1		4500	3125	10
+COPY public.order_lines (id, order_id, menu_item_id, name, qty, note, unit_price, unit_cost, prep_min, kitchen) FROM stdin;
+1	c58e3360-54f4-4611-9f7e-2fa6de72a527	6f27c336-f43b-4639-a440-5dbfa9434ea9	Golden	1		4500	3125	10	t
 \.
 
 
@@ -764,8 +772,8 @@ COPY public.order_lines (id, order_id, menu_item_id, name, qty, note, unit_price
 -- Data for Name: orders; Type: TABLE DATA; Schema: public; Owner: nakama
 --
 
-COPY public.orders (id, shift_id, business_day, number, created_at, created_by, status, pay_status, target_ms, started_at, ready_at, delivered_at, total, cost, cancelled_at, cancel_reason) FROM stdin;
-c58e3360-54f4-4611-9f7e-2fa6de72a527	e81f3cac-e58c-4d35-b792-e1ab0ef7b058	2026-12-03	1	2026-12-03 21:34:00.646265-03	3e48deac-9672-4089-8718-47eedb8b61fb	nuevo	pagado	600000	\N	\N	\N	4500	3125	\N	\N
+COPY public.orders (id, shift_id, business_day, number, created_at, created_by, status, pay_status, target_ms, started_at, ready_at, delivered_at, total, cost, cancelled_at, cancel_reason, skip_kitchen) FROM stdin;
+c58e3360-54f4-4611-9f7e-2fa6de72a527	e81f3cac-e58c-4d35-b792-e1ab0ef7b058	2026-12-03	1	2026-12-03 21:34:00.646265-03	3e48deac-9672-4089-8718-47eedb8b61fb	nuevo	pagado	600000	\N	\N	\N	4500	3125	\N	\N	f
 \.
 
 
@@ -884,10 +892,6 @@ df33e36a-51ce-4188-84a1-b78c448958b8	ea07a1e3-dd66-4c2f-b9f1-945f7085d7ba	40.000
 8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	d03ff8e1-212d-4bd7-be3d-abbe3daaf9b5	80.000
 8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	ea07a1e3-dd66-4c2f-b9f1-945f7085d7ba	30.000
 8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	3c142107-8b41-4e33-9b30-380e2073b9b5	50.000
-6f27c336-f43b-4639-a440-5dbfa9434ea9	d442a5bb-0225-4703-841f-55a158ddd7d1	1000.000
-61ae9ff9-37a3-47cb-a87a-2bd8a8306f59	bcd88db0-50dc-4212-b198-8a3485f2463b	1000.000
-802ebc33-1123-4df5-81cd-42bfb009b28a	0bc17d8a-ba4e-4228-88f1-49dcdcb85d9a	1000.000
-eeaf067b-8bf9-4fc3-937b-2c75f9bb7e0d	13eab501-683c-4421-94b9-e620199e41e1	1.000
 994bdcc1-f71b-4d56-b789-8e2afc3791a7	71c2dae3-faaa-4956-b545-9a656ce19abd	120.000
 994bdcc1-f71b-4d56-b789-8e2afc3791a7	8cc78a27-19c4-456f-a642-03aebccf6c49	1.000
 58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	71c2dae3-faaa-4956-b545-9a656ce19abd	150.000
@@ -901,6 +905,10 @@ eeaf067b-8bf9-4fc3-937b-2c75f9bb7e0d	13eab501-683c-4421-94b9-e620199e41e1	1.000
 a55c1d5a-b00e-42fd-8789-2c7f1846db5e	ae548a63-9f92-49f3-835d-416ff63e3454	9.000
 a55c1d5a-b00e-42fd-8789-2c7f1846db5e	b4e212cb-1bb5-4d77-8bed-f0aa40369313	20.000
 a55c1d5a-b00e-42fd-8789-2c7f1846db5e	a2678b12-1ce0-44dc-bd77-699559b0a6b5	1.000
+802ebc33-1123-4df5-81cd-42bfb009b28a	0bc17d8a-ba4e-4228-88f1-49dcdcb85d9a	1000.000
+61ae9ff9-37a3-47cb-a87a-2bd8a8306f59	bcd88db0-50dc-4212-b198-8a3485f2463b	1000.000
+eeaf067b-8bf9-4fc3-937b-2c75f9bb7e0d	13eab501-683c-4421-94b9-e620199e41e1	1.000
+6f27c336-f43b-4639-a440-5dbfa9434ea9	d442a5bb-0225-4703-841f-55a158ddd7d1	1000.000
 \.
 
 
@@ -946,7 +954,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 128, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 133, true);
 
 
 --
