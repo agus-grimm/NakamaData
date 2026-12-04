@@ -559,6 +559,38 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 81	2026-12-03 14:32:58.721117-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	d1f888c1-c1f5-4aa6-9ef7-631f94bb93a1	crear	\N	{"id": "d1f888c1-c1f5-4aa6-9ef7-631f94bb93a1", "min": 4, "cost": 4250, "name": "Carne Lomo", "unit": "u", "stock": 7}	\N
 82	2026-12-03 20:15:13.430368-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	b4e212cb-1bb5-4d77-8bed-f0aa40369313	editar	{"id": "b4e212cb-1bb5-4d77-8bed-f0aa40369313", "min": 1, "cost": 13685, "name": "Mozzarella", "unit": "kg", "stock": 3.5}	{"id": "b4e212cb-1bb5-4d77-8bed-f0aa40369313", "min": 1, "cost": 13685, "name": "Mozzarella", "unit": "kg", "stock": 6}	\N
 83	2026-12-03 20:15:33.216439-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	ae548a63-9f92-49f3-835d-416ff63e3454	editar	{"id": "ae548a63-9f92-49f3-835d-416ff63e3454", "min": 0.5, "cost": 13150, "name": "Jamon Cocido", "unit": "kg", "stock": 1}	{"id": "ae548a63-9f92-49f3-835d-416ff63e3454", "min": 0.5, "cost": 13150, "name": "Jamon Cocido", "unit": "kg", "stock": 2}	\N
+84	2026-12-03 20:21:42.29865-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	d03ff8e1-212d-4bd7-be3d-abbe3daaf9b5	crear	\N	{"id": "d03ff8e1-212d-4bd7-be3d-abbe3daaf9b5", "min": 0.5, "cost": 11475, "name": "Queso Barra noal", "unit": "kg", "stock": 1}	\N
+85	2026-12-03 20:22:59.962718-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	fcee71c5-342d-4e15-a40d-56fb426b73fb	borrar	\N	\N	\N
+86	2026-12-03 20:23:24.685141-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	51bcfd37-35db-4111-b763-c990af473ed5	crear	\N	{"id": "51bcfd37-35db-4111-b763-c990af473ed5", "min": 20, "cost": 200, "name": "Caja Hamburguesa/lomito", "unit": "u", "stock": 100}	\N
+87	2026-12-03 20:26:31.800069-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	43917f96-b967-4c4f-9678-1958394f3757	crear	\N	{"name": "Hamburguesa Comun", "price": 5000, "stock": null, "active": true, "recipe": [["51bcfd37-35db-4111-b763-c990af473ed5", 1], ["b5a686e1-c9d6-4dc2-990e-9004184dce6e", 1], ["0309a102-05ed-42ac-9f96-54133747bd12", 1], ["d03ff8e1-212d-4bd7-be3d-abbe3daaf9b5", 40], ["3c142107-8b41-4e33-9b30-380e2073b9b5", 50]], "prepMin": 10, "categoryId": "11111111-1111-4111-8111-000000000001"}	\N
+88	2026-12-03 20:27:58.0407-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	ea07a1e3-dd66-4c2f-b9f1-945f7085d7ba	crear	\N	{"id": "ea07a1e3-dd66-4c2f-b9f1-945f7085d7ba", "min": 0.1, "cost": 1500, "name": "Lechuga", "unit": "kg", "stock": 0.4}	\N
+89	2026-12-03 20:28:29.908858-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	43917f96-b967-4c4f-9678-1958394f3757	editar	{"id": "43917f96-b967-4c4f-9678-1958394f3757", "name": "Hamburguesa Comun", "price": 5000, "stock": null, "active": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000001"}	{"cat": "11111111-1111-4111-8111-000000000001", "name": "Hamburguesa Comun", "price": 5000, "stock": null, "active": true, "prepMin": 10}	\N
+90	2026-12-03 20:31:54.369642-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	ffe57230-f715-48a8-8ba9-e60892ca79e8	crear	\N	{"name": "Hamburguesa comun cheddar", "price": 5000, "stock": null, "active": true, "recipe": [["b5a686e1-c9d6-4dc2-990e-9004184dce6e", 1], ["0309a102-05ed-42ac-9f96-54133747bd12", 1], ["eb7c4cf1-14aa-4919-abe9-0fcccfd58087", 40], ["287ac188-ab62-4133-8cb8-1fe5c2ba81c6", 40], ["51bcfd37-35db-4111-b763-c990af473ed5", 1]], "prepMin": 10, "categoryId": "11111111-1111-4111-8111-000000000001"}	\N
+91	2026-12-03 20:32:06.081156-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	43917f96-b967-4c4f-9678-1958394f3757	editar	{"id": "43917f96-b967-4c4f-9678-1958394f3757", "name": "Hamburguesa Comun", "price": 5000, "stock": null, "active": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000001"}	{"cat": "11111111-1111-4111-8111-000000000001", "name": "Hamburguesa Comun", "price": 4500, "prepMin": 10}	\N
+110	2026-12-03 20:54:52.244673-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	eeaf067b-8bf9-4fc3-937b-2c75f9bb7e0d	crear	\N	{"name": "Sprite", "price": 4000, "stock": null, "active": true, "recipe": [["13eab501-683c-4421-94b9-e620199e41e1", 1]], "prepMin": 10, "categoryId": "11111111-1111-4111-8111-000000000003"}	\N
+111	2026-12-03 20:55:20.938791-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	e81f3cac-e58c-4d35-b792-e1ab0ef7b058	abrir	\N	{"businessDay": "2026-12-03", "openingCash": 0}	\N
+92	2026-12-03 20:35:11.843026-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	df33e36a-51ce-4188-84a1-b78c448958b8	crear	\N	{"name": "Hamburguesa Completa", "price": 7500, "stock": null, "active": true, "recipe": [["51bcfd37-35db-4111-b763-c990af473ed5", 1], ["b5a686e1-c9d6-4dc2-990e-9004184dce6e", 1], ["0309a102-05ed-42ac-9f96-54133747bd12", 1], ["24a2471c-dbfa-4592-bcd4-5a8c02fa40b8", 1], ["ae548a63-9f92-49f3-835d-416ff63e3454", 50], ["d03ff8e1-212d-4bd7-be3d-abbe3daaf9b5", 50], ["3c142107-8b41-4e33-9b30-380e2073b9b5", 40], ["ea07a1e3-dd66-4c2f-b9f1-945f7085d7ba", 40]], "prepMin": 10, "categoryId": "11111111-1111-4111-8111-000000000001"}	\N
+93	2026-12-03 20:38:55.072239-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	crear	\N	{"name": "Doble Bacon Cheddar", "price": 8000, "stock": null, "active": true, "recipe": [["b5a686e1-c9d6-4dc2-990e-9004184dce6e", 2], ["51bcfd37-35db-4111-b763-c990af473ed5", 1], ["24a2471c-dbfa-4592-bcd4-5a8c02fa40b8", 1], ["287ac188-ab62-4133-8cb8-1fe5c2ba81c6", 20], ["eb7c4cf1-14aa-4919-abe9-0fcccfd58087", 80], ["0309a102-05ed-42ac-9f96-54133747bd12", 1], ["8a2f7b63-e1a7-40c3-8a97-ba003a78f7c5", 30]], "prepMin": 10, "categoryId": "11111111-1111-4111-8111-000000000001"}	\N
+94	2026-12-03 20:39:26.649534-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	editar	{"id": "ec345cf4-fbe5-4f58-b69c-00b5a2a9692d", "name": "Doble Bacon Cheddar", "price": 8000, "stock": null, "active": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000001"}	{"cat": "11111111-1111-4111-8111-000000000001", "name": "Doble Bacon Cheddar", "price": 9000, "prepMin": 10}	\N
+95	2026-12-03 20:39:47.661839-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	43917f96-b967-4c4f-9678-1958394f3757	editar	{"id": "43917f96-b967-4c4f-9678-1958394f3757", "name": "Hamburguesa Comun", "price": 4500, "stock": null, "active": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000001"}	{"cat": "11111111-1111-4111-8111-000000000001", "name": "Comun", "price": 4500, "stock": null, "active": true, "prepMin": 10}	\N
+96	2026-12-03 20:40:01.495965-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	ffe57230-f715-48a8-8ba9-e60892ca79e8	editar	{"id": "ffe57230-f715-48a8-8ba9-e60892ca79e8", "name": "Hamburguesa comun cheddar", "price": 5000, "stock": null, "active": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000001"}	{"cat": "11111111-1111-4111-8111-000000000001", "name": "comun cheddar", "price": 5000, "stock": null, "active": true, "prepMin": 10}	\N
+97	2026-12-03 20:40:09.251738-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	df33e36a-51ce-4188-84a1-b78c448958b8	editar	{"id": "df33e36a-51ce-4188-84a1-b78c448958b8", "name": "Hamburguesa Completa", "price": 7500, "stock": null, "active": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000001"}	{"cat": "11111111-1111-4111-8111-000000000001", "name": "Completa", "price": 7500, "stock": null, "active": true, "prepMin": 10}	\N
+98	2026-12-03 20:42:36.021013-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	crear	\N	{"name": "Completo", "price": 15000, "stock": null, "active": true, "recipe": [["51bcfd37-35db-4111-b763-c990af473ed5", 1], ["d1f888c1-c1f5-4aa6-9ef7-631f94bb93a1", 1], ["2bb4fde0-dfc8-4fa3-92b9-d232412642a7", 1], ["ae548a63-9f92-49f3-835d-416ff63e3454", 50], ["24a2471c-dbfa-4592-bcd4-5a8c02fa40b8", 1], ["d03ff8e1-212d-4bd7-be3d-abbe3daaf9b5", 80], ["ea07a1e3-dd66-4c2f-b9f1-945f7085d7ba", 30], ["3c142107-8b41-4e33-9b30-380e2073b9b5", 50]], "prepMin": 10, "categoryId": "07a10911-d1e8-4490-8da7-736ac1d5385a"}	\N
+99	2026-12-03 20:44:10.019821-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	71c2dae3-faaa-4956-b545-9a656ce19abd	crear	\N	{"id": "71c2dae3-faaa-4956-b545-9a656ce19abd", "min": 4, "cost": 1500, "name": "Papa", "unit": "kg", "stock": 1}	\N
+100	2026-12-03 20:46:11.776954-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	994bdcc1-f71b-4d56-b789-8e2afc3791a7	crear	\N	{"name": "Papas porcion chica", "price": 3000, "stock": null, "active": true, "recipe": [["71c2dae3-faaa-4956-b545-9a656ce19abd", 120]], "prepMin": 10, "categoryId": "11111111-1111-4111-8111-000000000002"}	\N
+101	2026-12-03 20:46:46.159897-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	crear	\N	{"name": "Papa Porcion Grande", "price": 3000, "stock": null, "active": true, "recipe": [["71c2dae3-faaa-4956-b545-9a656ce19abd", 150]], "prepMin": 10, "categoryId": "11111111-1111-4111-8111-000000000001"}	\N
+102	2026-12-03 20:46:53.182058-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	editar	{"id": "58f44e3d-51f9-4ae7-8b7a-ac5b7308929b", "name": "Papa Porcion Grande", "price": 3000, "stock": null, "active": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000001"}	{"cat": "11111111-1111-4111-8111-000000000002", "name": "Papa Porcion Grande", "price": 3000, "stock": null, "active": true, "prepMin": 10}	\N
+103	2026-12-03 20:47:05.450298-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	994bdcc1-f71b-4d56-b789-8e2afc3791a7	editar	{"id": "994bdcc1-f71b-4d56-b789-8e2afc3791a7", "name": "Papas porcion chica", "price": 3000, "stock": null, "active": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000002"}	{"cat": "11111111-1111-4111-8111-000000000002", "name": "Papas porcion chica", "price": 2500, "prepMin": 10}	\N
+104	2026-12-03 20:48:27.664597-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	6f27c336-f43b-4639-a440-5dbfa9434ea9	crear	\N	{"name": "Golden", "price": 4500, "stock": null, "active": true, "recipe": [["d442a5bb-0225-4703-841f-55a158ddd7d1", 1000]], "prepMin": 10, "categoryId": "11111111-1111-4111-8111-000000000003"}	\N
+105	2026-12-03 20:50:05.651581-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	bcd88db0-50dc-4212-b198-8a3485f2463b	crear	\N	{"id": "bcd88db0-50dc-4212-b198-8a3485f2463b", "min": 10, "cost": 2625, "name": "Bajo Cero", "unit": "l", "stock": 36}	\N
+106	2026-12-03 20:52:12.900471-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	0bc17d8a-ba4e-4228-88f1-49dcdcb85d9a	crear	\N	{"id": "0bc17d8a-ba4e-4228-88f1-49dcdcb85d9a", "min": 10, "cost": 3000, "name": "Coca Cola", "unit": "l", "stock": 2}	\N
+107	2026-12-03 20:52:37.088622-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	13eab501-683c-4421-94b9-e620199e41e1	crear	\N	{"id": "13eab501-683c-4421-94b9-e620199e41e1", "min": 5, "cost": 3000, "name": "Sprite", "unit": "u", "stock": 9}	\N
+108	2026-12-03 20:53:50.197413-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	61ae9ff9-37a3-47cb-a87a-2bd8a8306f59	crear	\N	{"name": "Bajo Cero", "price": 4000, "stock": null, "active": true, "recipe": [["bcd88db0-50dc-4212-b198-8a3485f2463b", 1000]], "prepMin": 10, "categoryId": "11111111-1111-4111-8111-000000000003"}	\N
+109	2026-12-03 20:54:26.55162-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	802ebc33-1123-4df5-81cd-42bfb009b28a	crear	\N	{"name": "Coca Cola", "price": 4000, "stock": null, "active": true, "recipe": [["0bc17d8a-ba4e-4228-88f1-49dcdcb85d9a", 1000]], "prepMin": 10, "categoryId": "11111111-1111-4111-8111-000000000003"}	\N
+112	2026-12-03 20:55:54.986677-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	994bdcc1-f71b-4d56-b789-8e2afc3791a7	editar	{"id": "994bdcc1-f71b-4d56-b789-8e2afc3791a7", "name": "Papas porcion chica", "price": 2500, "stock": null, "active": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000002"}	{"cat": "11111111-1111-4111-8111-000000000002", "name": "Papas porcion chica", "price": 2500, "stock": null, "active": true, "prepMin": 10}	\N
+113	2026-12-03 20:56:17.51152-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	editar	{"id": "58f44e3d-51f9-4ae7-8b7a-ac5b7308929b", "name": "Papa Porcion Grande", "price": 3000, "stock": null, "active": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000002"}	{"cat": "11111111-1111-4111-8111-000000000002", "name": "Papa Porcion Grande", "price": 3000, "stock": null, "active": true, "prepMin": 10}	\N
+114	2026-12-03 21:04:32.332346-03	3e48deac-9672-4089-8718-47eedb8b61fb	category	0a1e2f95-be9a-4f18-8cd1-adbd1e04e3fc	crear	\N	{"id": "0a1e2f95-be9a-4f18-8cd1-adbd1e04e3fc", "icon": "grid", "sort": 5, "label": "Promos"}	\N
+115	2026-12-03 21:04:52.280907-03	3e48deac-9672-4089-8718-47eedb8b61fb	category	0a1e2f95-be9a-4f18-8cd1-adbd1e04e3fc	borrar	\N	\N	\N
 \.
 
 
@@ -580,6 +612,7 @@ COPY public.categories (id, label, icon, sort, deleted_at) FROM stdin;
 11111111-1111-4111-8111-000000000003	Bebidas	cup	2	\N
 6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza	flame	3	\N
 07a10911-d1e8-4490-8da7-736ac1d5385a	Lomito	package	4	\N
+0a1e2f95-be9a-4f18-8cd1-adbd1e04e3fc	Promos	grid	5	2026-12-03 21:04:52.274615-03
 \.
 
 
@@ -598,6 +631,14 @@ b5a686e1-c9d6-4dc2-990e-9004184dce6e	Blend	u	50.000	20.000	750	\N
 d1f888c1-c1f5-4aa6-9ef7-631f94bb93a1	Carne Lomo	u	7.000	4.000	4250	\N
 b4e212cb-1bb5-4d77-8bed-f0aa40369313	Mozzarella	kg	6.000	1.000	13685	\N
 ae548a63-9f92-49f3-835d-416ff63e3454	Jamon Cocido	kg	2.000	0.500	13150	\N
+d03ff8e1-212d-4bd7-be3d-abbe3daaf9b5	Queso Barra noal	kg	1.000	0.500	11475	\N
+fcee71c5-342d-4e15-a40d-56fb426b73fb	Caja Hamburguesa/Lomito	kg	90.000	20.000	200	2026-12-03 20:22:59.955129-03
+51bcfd37-35db-4111-b763-c990af473ed5	Caja Hamburguesa/lomito	u	100.000	20.000	200	\N
+ea07a1e3-dd66-4c2f-b9f1-945f7085d7ba	Lechuga	kg	0.400	0.100	1500	\N
+71c2dae3-faaa-4956-b545-9a656ce19abd	Papa	kg	1.000	4.000	1500	\N
+bcd88db0-50dc-4212-b198-8a3485f2463b	Bajo Cero	l	36.000	10.000	2625	\N
+0bc17d8a-ba4e-4228-88f1-49dcdcb85d9a	Coca Cola	l	2.000	10.000	3000	\N
+13eab501-683c-4421-94b9-e620199e41e1	Sprite	u	9.000	5.000	3000	\N
 97060c4b-c3da-4eb4-8b22-11df8bf0e925	Aceite	l	1.000	1.000	3000	2026-11-30 20:53:54.804057-03
 d0c92ffa-ce66-458c-8adc-2857a898ae1b	Aceituna	kg	0.100	1.000	9000	2026-11-30 20:54:28.484861-03
 22222222-2222-4222-8222-00000000000c	Agua (botella)	u	0.000	12.000	0	2026-11-30 20:54:35.933782-03
@@ -640,7 +681,6 @@ c889950e-c3a8-48e6-8b46-680e841d21e5	Manteca	kg	1.000	0.100	11000	\N
 eb7c4cf1-14aa-4919-abe9-0fcccfd58087	Cheddar	kg	1.000	0.300	11830	\N
 4b2282dd-7af3-435f-90c9-26581b9cf2e7	Caja Pizza	u	95.000	20.000	336	\N
 4f422f2d-bacd-49d7-8ea7-5342aed67783	Caja Empanadas	u	100.000	20.000	200	\N
-fcee71c5-342d-4e15-a40d-56fb426b73fb	Caja Hamburguesa/Lomito	kg	90.000	20.000	200	\N
 b218fefb-9de7-4091-b930-66b91eb3cfaa	Sal Fina	kg	4.000	0.500	1090	\N
 189f4e09-11b2-4b66-a1e7-8e21922f04e9	Prepizza	u	14.000	10.000	202	\N
 287ac188-ab62-4133-8cb8-1fe5c2ba81c6	Cebolla	kg	0.000	2.000	1500	\N
@@ -670,6 +710,17 @@ caabb037-f997-42b0-806d-1a1164fb1c32	6155f897-3a17-4094-b861-bc1b6d4f3e97	Fugaze
 c7a2d38d-6501-41e6-a1ed-23da96964462	6155f897-3a17-4094-b861-bc1b6d4f3e97	Calabresa	12000	10	\N	t	2	\N
 c415e7c5-f88c-4134-a009-1572b475597a	6155f897-3a17-4094-b861-bc1b6d4f3e97	Especial	14000	10	\N	t	4	\N
 b351b284-9874-47a9-8805-451b10dc74bb	6155f897-3a17-4094-b861-bc1b6d4f3e97	Napolitana	10000	10	\N	t	5	\N
+ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	11111111-1111-4111-8111-000000000001	Doble Bacon Cheddar	9000	10	\N	t	9	\N
+43917f96-b967-4c4f-9678-1958394f3757	11111111-1111-4111-8111-000000000001	Comun	4500	10	\N	t	6	\N
+ffe57230-f715-48a8-8ba9-e60892ca79e8	11111111-1111-4111-8111-000000000001	comun cheddar	5000	10	\N	t	7	\N
+df33e36a-51ce-4188-84a1-b78c448958b8	11111111-1111-4111-8111-000000000001	Completa	7500	10	\N	t	8	\N
+8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	07a10911-d1e8-4490-8da7-736ac1d5385a	Completo	15000	10	\N	t	0	\N
+6f27c336-f43b-4639-a440-5dbfa9434ea9	11111111-1111-4111-8111-000000000003	Golden	4500	10	\N	t	2	\N
+61ae9ff9-37a3-47cb-a87a-2bd8a8306f59	11111111-1111-4111-8111-000000000003	Bajo Cero	4000	10	\N	t	3	\N
+802ebc33-1123-4df5-81cd-42bfb009b28a	11111111-1111-4111-8111-000000000003	Coca Cola	4000	10	\N	t	4	\N
+eeaf067b-8bf9-4fc3-937b-2c75f9bb7e0d	11111111-1111-4111-8111-000000000003	Sprite	4000	10	\N	t	5	\N
+994bdcc1-f71b-4d56-b789-8e2afc3791a7	11111111-1111-4111-8111-000000000002	Papas porcion chica	2500	10	\N	t	2	\N
+58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	11111111-1111-4111-8111-000000000002	Papa Porcion Grande	3000	10	\N	t	10	\N
 \.
 
 
@@ -777,6 +828,48 @@ b351b284-9874-47a9-8805-451b10dc74bb	189f4e09-11b2-4b66-a1e7-8e21922f04e9	1.000
 b351b284-9874-47a9-8805-451b10dc74bb	ccfd91fb-ca81-440d-bf5b-00c92149cdb6	100.000
 b351b284-9874-47a9-8805-451b10dc74bb	3c142107-8b41-4e33-9b30-380e2073b9b5	100.000
 b351b284-9874-47a9-8805-451b10dc74bb	b4e212cb-1bb5-4d77-8bed-f0aa40369313	250.000
+ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	b5a686e1-c9d6-4dc2-990e-9004184dce6e	2.000
+ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	51bcfd37-35db-4111-b763-c990af473ed5	1.000
+ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	1.000
+ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	287ac188-ab62-4133-8cb8-1fe5c2ba81c6	20.000
+ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	eb7c4cf1-14aa-4919-abe9-0fcccfd58087	80.000
+ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	0309a102-05ed-42ac-9f96-54133747bd12	1.000
+ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	8a2f7b63-e1a7-40c3-8a97-ba003a78f7c5	30.000
+43917f96-b967-4c4f-9678-1958394f3757	51bcfd37-35db-4111-b763-c990af473ed5	1.000
+43917f96-b967-4c4f-9678-1958394f3757	b5a686e1-c9d6-4dc2-990e-9004184dce6e	1.000
+43917f96-b967-4c4f-9678-1958394f3757	0309a102-05ed-42ac-9f96-54133747bd12	1.000
+43917f96-b967-4c4f-9678-1958394f3757	d03ff8e1-212d-4bd7-be3d-abbe3daaf9b5	40.000
+43917f96-b967-4c4f-9678-1958394f3757	3c142107-8b41-4e33-9b30-380e2073b9b5	50.000
+43917f96-b967-4c4f-9678-1958394f3757	ea07a1e3-dd66-4c2f-b9f1-945f7085d7ba	20.000
+ffe57230-f715-48a8-8ba9-e60892ca79e8	b5a686e1-c9d6-4dc2-990e-9004184dce6e	1.000
+ffe57230-f715-48a8-8ba9-e60892ca79e8	0309a102-05ed-42ac-9f96-54133747bd12	1.000
+ffe57230-f715-48a8-8ba9-e60892ca79e8	eb7c4cf1-14aa-4919-abe9-0fcccfd58087	40.000
+ffe57230-f715-48a8-8ba9-e60892ca79e8	287ac188-ab62-4133-8cb8-1fe5c2ba81c6	40.000
+ffe57230-f715-48a8-8ba9-e60892ca79e8	51bcfd37-35db-4111-b763-c990af473ed5	1.000
+df33e36a-51ce-4188-84a1-b78c448958b8	51bcfd37-35db-4111-b763-c990af473ed5	1.000
+df33e36a-51ce-4188-84a1-b78c448958b8	b5a686e1-c9d6-4dc2-990e-9004184dce6e	1.000
+df33e36a-51ce-4188-84a1-b78c448958b8	0309a102-05ed-42ac-9f96-54133747bd12	1.000
+df33e36a-51ce-4188-84a1-b78c448958b8	24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	1.000
+df33e36a-51ce-4188-84a1-b78c448958b8	ae548a63-9f92-49f3-835d-416ff63e3454	50.000
+df33e36a-51ce-4188-84a1-b78c448958b8	d03ff8e1-212d-4bd7-be3d-abbe3daaf9b5	50.000
+df33e36a-51ce-4188-84a1-b78c448958b8	3c142107-8b41-4e33-9b30-380e2073b9b5	40.000
+df33e36a-51ce-4188-84a1-b78c448958b8	ea07a1e3-dd66-4c2f-b9f1-945f7085d7ba	40.000
+8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	51bcfd37-35db-4111-b763-c990af473ed5	1.000
+8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	d1f888c1-c1f5-4aa6-9ef7-631f94bb93a1	1.000
+8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	2bb4fde0-dfc8-4fa3-92b9-d232412642a7	1.000
+8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	ae548a63-9f92-49f3-835d-416ff63e3454	50.000
+8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	1.000
+8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	d03ff8e1-212d-4bd7-be3d-abbe3daaf9b5	80.000
+8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	ea07a1e3-dd66-4c2f-b9f1-945f7085d7ba	30.000
+8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	3c142107-8b41-4e33-9b30-380e2073b9b5	50.000
+6f27c336-f43b-4639-a440-5dbfa9434ea9	d442a5bb-0225-4703-841f-55a158ddd7d1	1000.000
+61ae9ff9-37a3-47cb-a87a-2bd8a8306f59	bcd88db0-50dc-4212-b198-8a3485f2463b	1000.000
+802ebc33-1123-4df5-81cd-42bfb009b28a	0bc17d8a-ba4e-4228-88f1-49dcdcb85d9a	1000.000
+eeaf067b-8bf9-4fc3-937b-2c75f9bb7e0d	13eab501-683c-4421-94b9-e620199e41e1	1.000
+994bdcc1-f71b-4d56-b789-8e2afc3791a7	71c2dae3-faaa-4956-b545-9a656ce19abd	120.000
+994bdcc1-f71b-4d56-b789-8e2afc3791a7	8cc78a27-19c4-456f-a642-03aebccf6c49	1.000
+58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	71c2dae3-faaa-4956-b545-9a656ce19abd	150.000
+58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	8cc78a27-19c4-456f-a642-03aebccf6c49	1.000
 \.
 
 
@@ -804,6 +897,7 @@ COPY public.shift_verifications (shift_id, method, at, by_user) FROM stdin;
 COPY public.shifts (id, business_day, opened_by, opened_at, opening_cash, closed_by, closed_at, counted_cash, expected_cash, diff, diff_status, close_note) FROM stdin;
 457b8ddb-252c-4cfa-9844-f2d1bbd00cc6	2026-11-26	3e48deac-9672-4089-8718-47eedb8b61fb	2026-11-26 22:04:17.048318-03	0	3e48deac-9672-4089-8718-47eedb8b61fb	2026-11-26 22:04:26.76163-03	0	0	0	exacto	\N
 f566a69d-adcf-4e29-b35b-8793fc15ff79	2026-11-26	3e48deac-9672-4089-8718-47eedb8b61fb	2026-11-26 22:05:29.956808-03	0	3e48deac-9672-4089-8718-47eedb8b61fb	2026-11-26 22:05:37.110323-03	0	0	0	exacto	\N
+e81f3cac-e58c-4d35-b792-e1ab0ef7b058	2026-12-03	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-03 20:55:20.938791-03	0	\N	\N	\N	\N	\N	\N	\N
 \.
 
 
@@ -821,7 +915,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 83, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 115, true);
 
 
 --
