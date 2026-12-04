@@ -591,6 +591,7 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 113	2026-12-03 20:56:17.51152-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	editar	{"id": "58f44e3d-51f9-4ae7-8b7a-ac5b7308929b", "name": "Papa Porcion Grande", "price": 3000, "stock": null, "active": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000002"}	{"cat": "11111111-1111-4111-8111-000000000002", "name": "Papa Porcion Grande", "price": 3000, "stock": null, "active": true, "prepMin": 10}	\N
 114	2026-12-03 21:04:32.332346-03	3e48deac-9672-4089-8718-47eedb8b61fb	category	0a1e2f95-be9a-4f18-8cd1-adbd1e04e3fc	crear	\N	{"id": "0a1e2f95-be9a-4f18-8cd1-adbd1e04e3fc", "icon": "grid", "sort": 5, "label": "Promos"}	\N
 115	2026-12-03 21:04:52.280907-03	3e48deac-9672-4089-8718-47eedb8b61fb	category	0a1e2f95-be9a-4f18-8cd1-adbd1e04e3fc	borrar	\N	\N	\N
+116	2026-12-03 21:34:00.646265-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	c58e3360-54f4-4611-9f7e-2fa6de72a527	crear	\N	{"total": 4500, "number": 1, "payStatus": "pagado"}	\N
 \.
 
 
@@ -729,6 +730,7 @@ eeaf067b-8bf9-4fc3-937b-2c75f9bb7e0d	11111111-1111-4111-8111-000000000003	Sprite
 --
 
 COPY public.order_events (id, order_id, from_status, to_status, at, by_user) FROM stdin;
+1	c58e3360-54f4-4611-9f7e-2fa6de72a527	\N	nuevo	2026-12-03 21:34:00.646265-03	3e48deac-9672-4089-8718-47eedb8b61fb
 \.
 
 
@@ -737,6 +739,7 @@ COPY public.order_events (id, order_id, from_status, to_status, at, by_user) FRO
 --
 
 COPY public.order_lines (id, order_id, menu_item_id, name, qty, note, unit_price, unit_cost, prep_min) FROM stdin;
+1	c58e3360-54f4-4611-9f7e-2fa6de72a527	6f27c336-f43b-4639-a440-5dbfa9434ea9	Golden	1		4500	3125	10
 \.
 
 
@@ -745,6 +748,7 @@ COPY public.order_lines (id, order_id, menu_item_id, name, qty, note, unit_price
 --
 
 COPY public.orders (id, shift_id, business_day, number, created_at, created_by, status, pay_status, target_ms, started_at, ready_at, delivered_at, total, cost, cancelled_at, cancel_reason) FROM stdin;
+c58e3360-54f4-4611-9f7e-2fa6de72a527	e81f3cac-e58c-4d35-b792-e1ab0ef7b058	2026-12-03	1	2026-12-03 21:34:00.646265-03	3e48deac-9672-4089-8718-47eedb8b61fb	nuevo	pagado	600000	\N	\N	\N	4500	3125	\N	\N
 \.
 
 
@@ -753,6 +757,7 @@ COPY public.orders (id, shift_id, business_day, number, created_at, created_by, 
 --
 
 COPY public.payments (id, order_id, method, amount, given, change, at, by_user) FROM stdin;
+e6fdc725-fcc4-4ff2-8ad9-9bf38b9464bf	c58e3360-54f4-4611-9f7e-2fa6de72a527	efectivo	4500	4500	0	2026-12-03 21:34:00.646265-03	3e48deac-9672-4089-8718-47eedb8b61fb
 \.
 
 
@@ -915,21 +920,21 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 115, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 116, true);
 
 
 --
 -- Name: order_events_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.order_events_id_seq', 1, false);
+SELECT pg_catalog.setval('public.order_events_id_seq', 1, true);
 
 
 --
 -- Name: order_lines_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.order_lines_id_seq', 1, false);
+SELECT pg_catalog.setval('public.order_lines_id_seq', 1, true);
 
 
 --
