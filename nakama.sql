@@ -599,6 +599,11 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 121	2026-12-04 13:14:18.591999-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	7d61921c-9b79-4e80-b200-e1952c6d0a7f	editar	{"id": "7d61921c-9b79-4e80-b200-e1952c6d0a7f", "name": "Carne", "price": 12000, "stock": null, "active": true, "prep_min": 10, "category_id": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	{"cat": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "name": "Carne", "price": 12000, "stock": null, "active": true, "prepMin": 10}	\N
 122	2026-12-04 13:14:25.461836-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	7d61921c-9b79-4e80-b200-e1952c6d0a7f	editar	{"id": "7d61921c-9b79-4e80-b200-e1952c6d0a7f", "name": "Carne", "price": 12000, "stock": null, "active": true, "prep_min": 10, "category_id": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	{"cat": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "name": "Carne", "price": 1000, "prepMin": 10}	\N
 123	2026-12-04 13:16:47.239996-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	a55c1d5a-b00e-42fd-8789-2c7f1846db5e	crear	\N	{"name": "Jamon y Queso", "price": 1200, "stock": null, "active": true, "recipe": [["ae548a63-9f92-49f3-835d-416ff63e3454", 9], ["b4e212cb-1bb5-4d77-8bed-f0aa40369313", 20], ["a2678b12-1ce0-44dc-bd77-699559b0a6b5", 1]], "prepMin": 10, "categoryId": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	\N
+124	2026-12-04 13:18:39.070141-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	a55c1d5a-b00e-42fd-8789-2c7f1846db5e	editar	{"id": "a55c1d5a-b00e-42fd-8789-2c7f1846db5e", "name": "Jamon y Queso", "price": 1200, "stock": null, "active": true, "prep_min": 10, "category_id": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	{"cat": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "name": "Jamon y Queso", "price": 116666, "prepMin": 10}	\N
+125	2026-12-04 13:18:58.663266-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	a55c1d5a-b00e-42fd-8789-2c7f1846db5e	editar	{"id": "a55c1d5a-b00e-42fd-8789-2c7f1846db5e", "name": "Jamon y Queso", "price": 116666, "stock": null, "active": true, "prep_min": 10, "category_id": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	{"cat": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "name": "Jamon y Queso", "price": 11166, "prepMin": 10}	\N
+126	2026-12-04 13:19:11.02356-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	a55c1d5a-b00e-42fd-8789-2c7f1846db5e	editar	{"id": "a55c1d5a-b00e-42fd-8789-2c7f1846db5e", "name": "Jamon y Queso", "price": 11166, "stock": null, "active": true, "prep_min": 10, "category_id": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	{"cat": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "name": "Jamon y Queso", "price": 1166, "prepMin": 10}	\N
+127	2026-12-04 13:33:50.44847-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	0dd915ee-731a-4501-864c-84e94e349a3f	editar	{"id": "0dd915ee-731a-4501-864c-84e94e349a3f", "name": "Muzza", "price": 7000, "stock": null, "active": true, "prep_min": 10, "category_id": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	{"cat": "6155f897-3a17-4094-b861-bc1b6d4f3e97", "name": "Muzza", "price": 9000, "prepMin": 10}	\N
+128	2026-12-04 13:34:25.604756-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	0dd915ee-731a-4501-864c-84e94e349a3f	editar	{"id": "0dd915ee-731a-4501-864c-84e94e349a3f", "name": "Muzza", "price": 9000, "stock": null, "active": true, "prep_min": 10, "category_id": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	{"cat": "6155f897-3a17-4094-b861-bc1b6d4f3e97", "name": "Muzza", "price": 9500, "prepMin": 10}	\N
 \.
 
 
@@ -716,7 +721,6 @@ COPY public.menu_items (id, category_id, name, price, prep_min, stock, active, s
 33333333-3333-4333-8333-000000000004	11111111-1111-4111-8111-000000000001	Vegetariana	4200	12	\N	t	3	2026-11-30 20:54:19.00018-03
 33333333-3333-4333-8333-000000000005	11111111-1111-4111-8111-000000000001	BBQ	5900	12	\N	t	4	2026-11-30 20:54:20.38403-03
 33333333-3333-4333-8333-000000000006	11111111-1111-4111-8111-000000000001	Especial de la Casa	6800	12	\N	t	5	2026-11-30 20:54:21.872399-03
-0dd915ee-731a-4501-864c-84e94e349a3f	6155f897-3a17-4094-b861-bc1b6d4f3e97	Muzza	7000	10	\N	t	1	\N
 caabb037-f997-42b0-806d-1a1164fb1c32	6155f897-3a17-4094-b861-bc1b6d4f3e97	Fugazeta	10000	10	\N	t	3	\N
 c7a2d38d-6501-41e6-a1ed-23da96964462	6155f897-3a17-4094-b861-bc1b6d4f3e97	Calabresa	12000	10	\N	t	2	\N
 c415e7c5-f88c-4134-a009-1572b475597a	6155f897-3a17-4094-b861-bc1b6d4f3e97	Especial	14000	10	\N	t	4	\N
@@ -733,7 +737,8 @@ eeaf067b-8bf9-4fc3-937b-2c75f9bb7e0d	11111111-1111-4111-8111-000000000003	Sprite
 994bdcc1-f71b-4d56-b789-8e2afc3791a7	11111111-1111-4111-8111-000000000002	Papas porcion chica	2500	10	\N	t	2	\N
 58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	11111111-1111-4111-8111-000000000002	Papa Porcion Grande	3000	10	\N	t	10	\N
 7d61921c-9b79-4e80-b200-e1952c6d0a7f	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Carne	1000	10	\N	t	0	\N
-a55c1d5a-b00e-42fd-8789-2c7f1846db5e	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Jamon y Queso	1200	10	\N	t	1	\N
+a55c1d5a-b00e-42fd-8789-2c7f1846db5e	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Jamon y Queso	1166	10	\N	t	1	\N
+0dd915ee-731a-4501-864c-84e94e349a3f	6155f897-3a17-4094-b861-bc1b6d4f3e97	Muzza	9500	10	\N	t	1	\N
 \.
 
 
@@ -941,7 +946,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 123, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 128, true);
 
 
 --
