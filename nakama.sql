@@ -592,6 +592,13 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 114	2026-12-03 21:04:32.332346-03	3e48deac-9672-4089-8718-47eedb8b61fb	category	0a1e2f95-be9a-4f18-8cd1-adbd1e04e3fc	crear	\N	{"id": "0a1e2f95-be9a-4f18-8cd1-adbd1e04e3fc", "icon": "grid", "sort": 5, "label": "Promos"}	\N
 115	2026-12-03 21:04:52.280907-03	3e48deac-9672-4089-8718-47eedb8b61fb	category	0a1e2f95-be9a-4f18-8cd1-adbd1e04e3fc	borrar	\N	\N	\N
 116	2026-12-03 21:34:00.646265-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	c58e3360-54f4-4611-9f7e-2fa6de72a527	crear	\N	{"total": 4500, "number": 1, "payStatus": "pagado"}	\N
+117	2026-12-04 12:57:59.607144-03	3e48deac-9672-4089-8718-47eedb8b61fb	category	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	crear	\N	{"id": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "icon": "sparkle", "sort": 6, "label": "Empanadas"}	\N
+118	2026-12-04 13:04:27.782668-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	a2678b12-1ce0-44dc-bd77-699559b0a6b5	crear	\N	{"id": "a2678b12-1ce0-44dc-bd77-699559b0a6b5", "min": 24, "cost": 166, "name": "Tapa Empanada", "unit": "u", "stock": 36}	\N
+119	2026-12-04 13:13:12.136289-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	7d61921c-9b79-4e80-b200-e1952c6d0a7f	crear	\N	{"name": "Carne", "price": 12000, "stock": null, "active": true, "recipe": [["a2678b12-1ce0-44dc-bd77-699559b0a6b5", 1], ["24a2471c-dbfa-4592-bcd4-5a8c02fa40b8", 0.2], ["b50fe91a-2532-4f2d-b32c-7dd6f44e1369", 21], ["287ac188-ab62-4133-8cb8-1fe5c2ba81c6", 20], ["c64db342-b7e6-456d-a071-0da2d8d19687", 10]], "prepMin": 10, "categoryId": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	\N
+120	2026-12-04 13:13:59.153759-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	b6e1a29f-a042-4426-bfe0-1535bdbc32c3	crear	\N	{"id": "b6e1a29f-a042-4426-bfe0-1535bdbc32c3", "min": 0.2, "cost": 1500, "name": "Morron Verde", "unit": "kg", "stock": 0}	\N
+121	2026-12-04 13:14:18.591999-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	7d61921c-9b79-4e80-b200-e1952c6d0a7f	editar	{"id": "7d61921c-9b79-4e80-b200-e1952c6d0a7f", "name": "Carne", "price": 12000, "stock": null, "active": true, "prep_min": 10, "category_id": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	{"cat": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "name": "Carne", "price": 12000, "stock": null, "active": true, "prepMin": 10}	\N
+122	2026-12-04 13:14:25.461836-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	7d61921c-9b79-4e80-b200-e1952c6d0a7f	editar	{"id": "7d61921c-9b79-4e80-b200-e1952c6d0a7f", "name": "Carne", "price": 12000, "stock": null, "active": true, "prep_min": 10, "category_id": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	{"cat": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "name": "Carne", "price": 1000, "prepMin": 10}	\N
+123	2026-12-04 13:16:47.239996-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	a55c1d5a-b00e-42fd-8789-2c7f1846db5e	crear	\N	{"name": "Jamon y Queso", "price": 1200, "stock": null, "active": true, "recipe": [["ae548a63-9f92-49f3-835d-416ff63e3454", 9], ["b4e212cb-1bb5-4d77-8bed-f0aa40369313", 20], ["a2678b12-1ce0-44dc-bd77-699559b0a6b5", 1]], "prepMin": 10, "categoryId": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	\N
 \.
 
 
@@ -614,6 +621,7 @@ COPY public.categories (id, label, icon, sort, deleted_at) FROM stdin;
 6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza	flame	3	\N
 07a10911-d1e8-4490-8da7-736ac1d5385a	Lomito	package	4	\N
 0a1e2f95-be9a-4f18-8cd1-adbd1e04e3fc	Promos	grid	5	2026-12-03 21:04:52.274615-03
+e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Empanadas	sparkle	6	\N
 \.
 
 
@@ -640,6 +648,8 @@ ea07a1e3-dd66-4c2f-b9f1-945f7085d7ba	Lechuga	kg	0.400	0.100	1500	\N
 bcd88db0-50dc-4212-b198-8a3485f2463b	Bajo Cero	l	36.000	10.000	2625	\N
 0bc17d8a-ba4e-4228-88f1-49dcdcb85d9a	Coca Cola	l	2.000	10.000	3000	\N
 13eab501-683c-4421-94b9-e620199e41e1	Sprite	u	9.000	5.000	3000	\N
+a2678b12-1ce0-44dc-bd77-699559b0a6b5	Tapa Empanada	u	36.000	24.000	166	\N
+b6e1a29f-a042-4426-bfe0-1535bdbc32c3	Morron Verde	kg	0.000	0.200	1500	\N
 97060c4b-c3da-4eb4-8b22-11df8bf0e925	Aceite	l	1.000	1.000	3000	2026-11-30 20:53:54.804057-03
 d0c92ffa-ce66-458c-8adc-2857a898ae1b	Aceituna	kg	0.100	1.000	9000	2026-11-30 20:54:28.484861-03
 22222222-2222-4222-8222-00000000000c	Agua (botella)	u	0.000	12.000	0	2026-11-30 20:54:35.933782-03
@@ -722,6 +732,8 @@ df33e36a-51ce-4188-84a1-b78c448958b8	11111111-1111-4111-8111-000000000001	Comple
 eeaf067b-8bf9-4fc3-937b-2c75f9bb7e0d	11111111-1111-4111-8111-000000000003	Sprite	4000	10	\N	t	5	\N
 994bdcc1-f71b-4d56-b789-8e2afc3791a7	11111111-1111-4111-8111-000000000002	Papas porcion chica	2500	10	\N	t	2	\N
 58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	11111111-1111-4111-8111-000000000002	Papa Porcion Grande	3000	10	\N	t	10	\N
+7d61921c-9b79-4e80-b200-e1952c6d0a7f	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Carne	1000	10	\N	t	0	\N
+a55c1d5a-b00e-42fd-8789-2c7f1846db5e	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Jamon y Queso	1200	10	\N	t	1	\N
 \.
 
 
@@ -875,6 +887,15 @@ eeaf067b-8bf9-4fc3-937b-2c75f9bb7e0d	13eab501-683c-4421-94b9-e620199e41e1	1.000
 994bdcc1-f71b-4d56-b789-8e2afc3791a7	8cc78a27-19c4-456f-a642-03aebccf6c49	1.000
 58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	71c2dae3-faaa-4956-b545-9a656ce19abd	150.000
 58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	8cc78a27-19c4-456f-a642-03aebccf6c49	1.000
+7d61921c-9b79-4e80-b200-e1952c6d0a7f	a2678b12-1ce0-44dc-bd77-699559b0a6b5	1.000
+7d61921c-9b79-4e80-b200-e1952c6d0a7f	24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	0.200
+7d61921c-9b79-4e80-b200-e1952c6d0a7f	b50fe91a-2532-4f2d-b32c-7dd6f44e1369	21.000
+7d61921c-9b79-4e80-b200-e1952c6d0a7f	287ac188-ab62-4133-8cb8-1fe5c2ba81c6	20.000
+7d61921c-9b79-4e80-b200-e1952c6d0a7f	c64db342-b7e6-456d-a071-0da2d8d19687	10.000
+7d61921c-9b79-4e80-b200-e1952c6d0a7f	b6e1a29f-a042-4426-bfe0-1535bdbc32c3	10.000
+a55c1d5a-b00e-42fd-8789-2c7f1846db5e	ae548a63-9f92-49f3-835d-416ff63e3454	9.000
+a55c1d5a-b00e-42fd-8789-2c7f1846db5e	b4e212cb-1bb5-4d77-8bed-f0aa40369313	20.000
+a55c1d5a-b00e-42fd-8789-2c7f1846db5e	a2678b12-1ce0-44dc-bd77-699559b0a6b5	1.000
 \.
 
 
@@ -920,7 +941,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 116, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 123, true);
 
 
 --
