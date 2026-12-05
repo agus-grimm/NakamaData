@@ -701,6 +701,20 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 204	2026-12-05 04:45:44.205581-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	82529d94-7ec5-4986-96c1-b858b792466b	crear	\N	{"total": 15000, "number": 2, "payStatus": "pagado", "skipKitchen": false}	\N
 205	2026-12-05 04:57:18.642797-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	8cae306e-979b-4278-bc79-1d282ecd67f3	cerrar	\N	{"diff": 0, "status": "exacto", "counted": 15000, "expected": 15000}	\N
 206	2026-12-05 12:17:08.178328-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	a67975cd-0315-42cc-8d89-b86be3844bf7	crear	\N	{"id": "a67975cd-0315-42cc-8d89-b86be3844bf7", "min": 4, "cost": 10000, "name": "carne hamburguesa", "unit": "kg", "stock": 20}	\N
+207	2026-12-05 12:20:13.010367-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	b5a686e1-c9d6-4dc2-990e-9004184dce6e	editar	{"id": "b5a686e1-c9d6-4dc2-990e-9004184dce6e", "min": 20, "cost": 750, "name": "Blend", "unit": "u", "stock": 50}	{"id": "b5a686e1-c9d6-4dc2-990e-9004184dce6e", "min": 20, "cost": 1000, "name": "Blend", "unit": "u", "stock": 50}	\N
+208	2026-12-05 12:20:53.225799-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	ffe57230-f715-48a8-8ba9-e60892ca79e8	editar	{"id": "ffe57230-f715-48a8-8ba9-e60892ca79e8", "name": "Burger cheddar comun", "price": 5000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000001"}	{"cat": "11111111-1111-4111-8111-000000000001", "name": "Burger cheddar comun", "price": 5000, "stock": null, "active": true, "kitchen": true, "prepMin": 10, "components": []}	\N
+209	2026-12-05 12:21:41.630123-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	a00744fa-6e51-4114-b2a5-0d426ac00d97	editar	{"id": "a00744fa-6e51-4114-b2a5-0d426ac00d97", "name": "Medallon extra", "price": 1000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000001"}	{"cat": "11111111-1111-4111-8111-000000000001", "name": "Medallon extra", "price": 1500, "prepMin": 10}	\N
+210	2026-12-05 12:21:57.230711-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	fae858c3-1b67-4fc0-ac8e-c6fc36f8eb62	borrar	\N	\N	\N
+211	2026-12-05 12:22:03.99555-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	f01c87da-4a28-4367-91eb-af5b47551826	borrar	\N	\N	\N
+212	2026-12-05 12:22:55.553859-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	94601575-bf18-4013-8b1b-3d284baf1dbb	borrar	\N	\N	\N
+213	2026-12-05 12:27:57.710564-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	b3545d8f-f3f4-4bfa-839a-f1205f17ddac	crear	\N	{"name": "Promo 2 muzza", "price": 15000, "stock": null, "active": true, "recipe": [], "kitchen": true, "prepMin": 10, "categoryId": "218e27c6-21f8-487d-89f5-4428eef531cd", "components": [["0dd915ee-731a-4501-864c-84e94e349a3f", 2]]}	\N
+214	2026-12-05 12:28:50.077819-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	f785d326-8e0b-4b3d-b959-0cf9f54a74df	crear	\N	{"name": "Promo 2 completas", "price": 12000, "stock": null, "active": true, "recipe": [], "kitchen": true, "prepMin": 10, "categoryId": "218e27c6-21f8-487d-89f5-4428eef531cd", "components": [["df33e36a-51ce-4188-84a1-b78c448958b8", 2]]}	\N
+215	2026-12-05 12:31:21.759677-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	71c2dae3-faaa-4956-b545-9a656ce19abd	editar	{"id": "71c2dae3-faaa-4956-b545-9a656ce19abd", "min": 4, "cost": 1500, "name": "Papa", "unit": "kg", "stock": 1}	{"id": "71c2dae3-faaa-4956-b545-9a656ce19abd", "min": 4, "cost": 1500, "name": "Papa", "unit": "kg", "stock": 20}	\N
+216	2026-12-05 12:31:25.427221-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	3c142107-8b41-4e33-9b30-380e2073b9b5	editar	{"id": "3c142107-8b41-4e33-9b30-380e2073b9b5", "min": 1, "cost": 3000, "name": "Tomate", "unit": "kg", "stock": 0}	{"id": "3c142107-8b41-4e33-9b30-380e2073b9b5", "min": 1, "cost": 3000, "name": "Tomate", "unit": "kg", "stock": 10}	\N
+217	2026-12-05 12:31:45.671455-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	3c142107-8b41-4e33-9b30-380e2073b9b5	editar	{"id": "3c142107-8b41-4e33-9b30-380e2073b9b5", "min": 1, "cost": 3000, "name": "Tomate", "unit": "kg", "stock": 10}	{"id": "3c142107-8b41-4e33-9b30-380e2073b9b5", "min": 1, "cost": 4000, "name": "Tomate", "unit": "kg", "stock": 10}	\N
+218	2026-12-05 12:31:48.907289-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	c64db342-b7e6-456d-a071-0da2d8d19687	editar	{"id": "c64db342-b7e6-456d-a071-0da2d8d19687", "min": 0.05, "cost": 2000, "name": "Morron Rojo", "unit": "kg", "stock": 0}	{"id": "c64db342-b7e6-456d-a071-0da2d8d19687", "min": 0.05, "cost": 2000, "name": "Morron Rojo", "unit": "kg", "stock": 2}	\N
+219	2026-12-05 12:31:51.224434-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	b6e1a29f-a042-4426-bfe0-1535bdbc32c3	editar	{"id": "b6e1a29f-a042-4426-bfe0-1535bdbc32c3", "min": 0.2, "cost": 1500, "name": "Morron Verde", "unit": "kg", "stock": 0}	{"id": "b6e1a29f-a042-4426-bfe0-1535bdbc32c3", "min": 0.2, "cost": 1500, "name": "Morron Verde", "unit": "kg", "stock": 2}	\N
+220	2026-12-05 12:32:23.600313-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	editar	{"id": "24a2471c-dbfa-4592-bcd4-5a8c02fa40b8", "min": 30, "cost": 200, "name": "Huevos", "unit": "u", "stock": 0}	{"id": "24a2471c-dbfa-4592-bcd4-5a8c02fa40b8", "min": 30, "cost": 200, "name": "Huevos", "unit": "u", "stock": 220}	\N
 \.
 
 
@@ -744,11 +758,7 @@ e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Empanadas	sparkle	6	\N
 --
 
 COPY public.ingredients (id, name, unit, stock, min, cost, deleted_at) FROM stdin;
-c64db342-b7e6-456d-a071-0da2d8d19687	Morron Rojo	kg	0.000	0.050	2000	\N
-24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	Huevos	u	0.000	30.000	200	\N
-3c142107-8b41-4e33-9b30-380e2073b9b5	Tomate	kg	0.000	1.000	3000	\N
 b50fe91a-2532-4f2d-b32c-7dd6f44e1369	Carne	kg	2.000	2.000	7500	\N
-b5a686e1-c9d6-4dc2-990e-9004184dce6e	Blend	u	50.000	20.000	750	\N
 0309a102-05ed-42ac-9f96-54133747bd12	Pan Hamburguesa	u	40.000	20.000	200	\N
 2bb4fde0-dfc8-4fa3-92b9-d232412642a7	Pan Lomo	u	12.000	5.000	300	\N
 d1f888c1-c1f5-4aa6-9ef7-631f94bb93a1	Carne Lomo	u	7.000	4.000	4250	\N
@@ -758,14 +768,13 @@ d03ff8e1-212d-4bd7-be3d-abbe3daaf9b5	Queso Barra noal	kg	1.000	0.500	11475	\N
 fcee71c5-342d-4e15-a40d-56fb426b73fb	Caja Hamburguesa/Lomito	kg	90.000	20.000	200	2026-12-03 20:22:59.955129-03
 51bcfd37-35db-4111-b763-c990af473ed5	Caja Hamburguesa/lomito	u	100.000	20.000	200	\N
 ea07a1e3-dd66-4c2f-b9f1-945f7085d7ba	Lechuga	kg	0.400	0.100	1500	\N
-71c2dae3-faaa-4956-b545-9a656ce19abd	Papa	kg	1.000	4.000	1500	\N
 bcd88db0-50dc-4212-b198-8a3485f2463b	Bajo Cero	l	36.000	10.000	2625	\N
 0bc17d8a-ba4e-4228-88f1-49dcdcb85d9a	Coca Cola	l	2.000	10.000	3000	\N
 13eab501-683c-4421-94b9-e620199e41e1	Sprite	u	9.000	5.000	3000	\N
 a2678b12-1ce0-44dc-bd77-699559b0a6b5	Tapa Empanada	u	36.000	24.000	166	\N
-b6e1a29f-a042-4426-bfe0-1535bdbc32c3	Morron Verde	kg	0.000	0.200	1500	\N
 287ac188-ab62-4133-8cb8-1fe5c2ba81c6	Cebolla	kg	20.000	2.000	1500	\N
 a67975cd-0315-42cc-8d89-b86be3844bf7	carne hamburguesa	kg	20.000	4.000	10000	\N
+b5a686e1-c9d6-4dc2-990e-9004184dce6e	Blend	u	50.000	20.000	1000	\N
 97060c4b-c3da-4eb4-8b22-11df8bf0e925	Aceite	l	1.000	1.000	3000	2026-11-30 20:53:54.804057-03
 d0c92ffa-ce66-458c-8adc-2857a898ae1b	Aceituna	kg	0.100	1.000	9000	2026-11-30 20:54:28.484861-03
 22222222-2222-4222-8222-00000000000c	Agua (botella)	u	0.000	12.000	0	2026-11-30 20:54:35.933782-03
@@ -812,6 +821,11 @@ b218fefb-9de7-4091-b930-66b91eb3cfaa	Sal Fina	kg	4.000	0.500	1090	\N
 189f4e09-11b2-4b66-a1e7-8e21922f04e9	Prepizza	u	14.000	10.000	202	\N
 bbc3b0ae-d391-4f6f-b0b3-92f5cb5fb974	Tomate Triturado	kg	8.000	2.000	1475	\N
 ccfd91fb-ca81-440d-bf5b-00c92149cdb6	Salsa para Pizza	kg	8.000	2.000	1725	\N
+71c2dae3-faaa-4956-b545-9a656ce19abd	Papa	kg	20.000	4.000	1500	\N
+3c142107-8b41-4e33-9b30-380e2073b9b5	Tomate	kg	10.000	1.000	4000	\N
+c64db342-b7e6-456d-a071-0da2d8d19687	Morron Rojo	kg	2.000	0.050	2000	\N
+b6e1a29f-a042-4426-bfe0-1535bdbc32c3	Morron Verde	kg	2.000	0.200	1500	\N
+24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	Huevos	u	220.000	30.000	200	\N
 \.
 
 
@@ -820,12 +834,10 @@ ccfd91fb-ca81-440d-bf5b-00c92149cdb6	Salsa para Pizza	kg	8.000	2.000	1725	\N
 --
 
 COPY public.menu_items (id, category_id, name, price, prep_min, stock, active, sort, deleted_at, kitchen) FROM stdin;
-94601575-bf18-4013-8b1b-3d284baf1dbb	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 2 burgers + papas	6000	10	\N	t	0	\N	t
 a55c1d5a-b00e-42fd-8789-2c7f1846db5e	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Empanada Jamon y Queso	1166	10	\N	t	1	\N	t
 7d61921c-9b79-4e80-b200-e1952c6d0a7f	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Empanada Carne	1000	10	\N	t	0	\N	t
 8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	07a10911-d1e8-4490-8da7-736ac1d5385a	Lomo Completo	15000	10	\N	t	0	\N	t
 df33e36a-51ce-4188-84a1-b78c448958b8	11111111-1111-4111-8111-000000000001	Burger  Completa	7500	10	\N	t	8	\N	t
-ffe57230-f715-48a8-8ba9-e60892ca79e8	11111111-1111-4111-8111-000000000001	Burger cheddar comun	5000	10	\N	t	7	\N	t
 ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	11111111-1111-4111-8111-000000000001	Burger Doble Bacon Cheddar	9000	10	\N	t	9	\N	t
 43917f96-b967-4c4f-9678-1958394f3757	11111111-1111-4111-8111-000000000001	Burger Comun	4500	10	\N	t	6	\N	t
 33333333-3333-4333-8333-000000000001	11111111-1111-4111-8111-000000000001	Clásica	1000	12	\N	t	0	2026-11-30 20:54:05.15763-03	t
@@ -850,9 +862,13 @@ c7a2d38d-6501-41e6-a1ed-23da96964462	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza 
 61ae9ff9-37a3-47cb-a87a-2bd8a8306f59	11111111-1111-4111-8111-000000000003	Cerveza Bajo Cero	4000	10	\N	t	3	\N	f
 802ebc33-1123-4df5-81cd-42bfb009b28a	11111111-1111-4111-8111-000000000003	Gaseosa Coca Cola	4000	10	\N	t	4	\N	f
 eeaf067b-8bf9-4fc3-937b-2c75f9bb7e0d	11111111-1111-4111-8111-000000000003	Gaseosa Sprite	4000	10	\N	t	5	\N	f
-a00744fa-6e51-4114-b2a5-0d426ac00d97	11111111-1111-4111-8111-000000000001	Medallon extra	1000	10	\N	t	10	\N	t
-fae858c3-1b67-4fc0-ac8e-c6fc36f8eb62	218e27c6-21f8-487d-89f5-4428eef531cd	Promo Doble Bacon Chedar	5000	10	\N	t	11	\N	t
-f01c87da-4a28-4367-91eb-af5b47551826	218e27c6-21f8-487d-89f5-4428eef531cd	Promo Muzza	7000	10	\N	t	12	\N	t
+ffe57230-f715-48a8-8ba9-e60892ca79e8	11111111-1111-4111-8111-000000000001	Burger cheddar comun	5000	10	\N	t	7	\N	t
+a00744fa-6e51-4114-b2a5-0d426ac00d97	11111111-1111-4111-8111-000000000001	Medallon extra	1500	10	\N	t	10	\N	t
+fae858c3-1b67-4fc0-ac8e-c6fc36f8eb62	218e27c6-21f8-487d-89f5-4428eef531cd	Promo Doble Bacon Chedar	5000	10	\N	t	11	2026-12-05 12:21:57.225047-03	t
+f01c87da-4a28-4367-91eb-af5b47551826	218e27c6-21f8-487d-89f5-4428eef531cd	Promo Muzza	7000	10	\N	t	12	2026-12-05 12:22:03.991183-03	t
+94601575-bf18-4013-8b1b-3d284baf1dbb	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 2 burgers + papas	6000	10	\N	t	0	2026-12-05 12:22:55.548952-03	t
+b3545d8f-f3f4-4bfa-839a-f1205f17ddac	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 2 muzza	15000	10	\N	t	13	\N	t
+f785d326-8e0b-4b3d-b959-0cf9f54a74df	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 2 completas	12000	10	\N	t	14	\N	t
 \.
 
 
@@ -1051,6 +1067,8 @@ COPY public.promo_lines (promo_id, menu_item_id, qty) FROM stdin;
 94601575-bf18-4013-8b1b-3d284baf1dbb	df33e36a-51ce-4188-84a1-b78c448958b8	2
 fae858c3-1b67-4fc0-ac8e-c6fc36f8eb62	ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	1
 f01c87da-4a28-4367-91eb-af5b47551826	0dd915ee-731a-4501-864c-84e94e349a3f	1
+b3545d8f-f3f4-4bfa-839a-f1205f17ddac	0dd915ee-731a-4501-864c-84e94e349a3f	2
+f785d326-8e0b-4b3d-b959-0cf9f54a74df	df33e36a-51ce-4188-84a1-b78c448958b8	2
 \.
 
 
@@ -1146,6 +1164,11 @@ a00744fa-6e51-4114-b2a5-0d426ac00d97	b5a686e1-c9d6-4dc2-990e-9004184dce6e	1.000
 8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	d03ff8e1-212d-4bd7-be3d-abbe3daaf9b5	80.000
 8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	ea07a1e3-dd66-4c2f-b9f1-945f7085d7ba	30.000
 8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	3c142107-8b41-4e33-9b30-380e2073b9b5	50.000
+ffe57230-f715-48a8-8ba9-e60892ca79e8	b5a686e1-c9d6-4dc2-990e-9004184dce6e	1.000
+ffe57230-f715-48a8-8ba9-e60892ca79e8	0309a102-05ed-42ac-9f96-54133747bd12	1.000
+ffe57230-f715-48a8-8ba9-e60892ca79e8	eb7c4cf1-14aa-4919-abe9-0fcccfd58087	40.000
+ffe57230-f715-48a8-8ba9-e60892ca79e8	287ac188-ab62-4133-8cb8-1fe5c2ba81c6	40.000
+ffe57230-f715-48a8-8ba9-e60892ca79e8	51bcfd37-35db-4111-b763-c990af473ed5	1.000
 df33e36a-51ce-4188-84a1-b78c448958b8	51bcfd37-35db-4111-b763-c990af473ed5	1.000
 df33e36a-51ce-4188-84a1-b78c448958b8	b5a686e1-c9d6-4dc2-990e-9004184dce6e	1.000
 df33e36a-51ce-4188-84a1-b78c448958b8	0309a102-05ed-42ac-9f96-54133747bd12	1.000
@@ -1154,11 +1177,6 @@ df33e36a-51ce-4188-84a1-b78c448958b8	ae548a63-9f92-49f3-835d-416ff63e3454	50.000
 df33e36a-51ce-4188-84a1-b78c448958b8	d03ff8e1-212d-4bd7-be3d-abbe3daaf9b5	50.000
 df33e36a-51ce-4188-84a1-b78c448958b8	3c142107-8b41-4e33-9b30-380e2073b9b5	40.000
 df33e36a-51ce-4188-84a1-b78c448958b8	ea07a1e3-dd66-4c2f-b9f1-945f7085d7ba	40.000
-ffe57230-f715-48a8-8ba9-e60892ca79e8	b5a686e1-c9d6-4dc2-990e-9004184dce6e	1.000
-ffe57230-f715-48a8-8ba9-e60892ca79e8	0309a102-05ed-42ac-9f96-54133747bd12	1.000
-ffe57230-f715-48a8-8ba9-e60892ca79e8	eb7c4cf1-14aa-4919-abe9-0fcccfd58087	40.000
-ffe57230-f715-48a8-8ba9-e60892ca79e8	287ac188-ab62-4133-8cb8-1fe5c2ba81c6	40.000
-ffe57230-f715-48a8-8ba9-e60892ca79e8	51bcfd37-35db-4111-b763-c990af473ed5	1.000
 ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	b5a686e1-c9d6-4dc2-990e-9004184dce6e	2.000
 ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	51bcfd37-35db-4111-b763-c990af473ed5	1.000
 ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	1.000
@@ -1226,7 +1244,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 206, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 220, true);
 
 
 --
