@@ -693,6 +693,7 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 196	2026-12-05 00:34:42.913199-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	4433879f-121e-48b8-b992-ba8daf7deb72	saltear-cocina	{"number": 19, "status": "nuevo"}	{"status": "listo"}	\N
 197	2026-12-05 01:13:09.895098-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	4f6e0118-d074-4f34-8dfa-1556ca381547	crear	\N	{"total": 4000, "number": 20, "payStatus": "pagado", "skipKitchen": false}	\N
 198	2026-12-05 01:16:08.528757-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	145e7f9f-6748-4af2-8c4c-4001b1df3625	crear	\N	{"total": 6000, "number": 21, "payStatus": "pagado", "skipKitchen": true}	\N
+199	2026-12-05 01:21:02.647342-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	e81f3cac-e58c-4d35-b792-e1ab0ef7b058	cerrar	\N	{"diff": 8900, "status": "fuera", "counted": 162900, "expected": 154000}	La caja empezo con mas dinero de lo esperado
 \.
 
 
@@ -701,6 +702,13 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 --
 
 COPY public.cash_counts (shift_id, denomination, qty) FROM stdin;
+e81f3cac-e58c-4d35-b792-e1ab0ef7b058	20000	2
+e81f3cac-e58c-4d35-b792-e1ab0ef7b058	10000	8
+e81f3cac-e58c-4d35-b792-e1ab0ef7b058	2000	8
+e81f3cac-e58c-4d35-b792-e1ab0ef7b058	1000	23
+e81f3cac-e58c-4d35-b792-e1ab0ef7b058	500	2
+e81f3cac-e58c-4d35-b792-e1ab0ef7b058	200	7
+e81f3cac-e58c-4d35-b792-e1ab0ef7b058	100	15
 \.
 
 
@@ -1167,6 +1175,7 @@ daily_goal	0	2026-11-26 21:34:09.415059-03	\N
 --
 
 COPY public.shift_verifications (shift_id, method, at, by_user) FROM stdin;
+e81f3cac-e58c-4d35-b792-e1ab0ef7b058	transferencia	2026-12-05 01:21:02.647342-03	3e48deac-9672-4089-8718-47eedb8b61fb
 \.
 
 
@@ -1177,7 +1186,7 @@ COPY public.shift_verifications (shift_id, method, at, by_user) FROM stdin;
 COPY public.shifts (id, business_day, opened_by, opened_at, opening_cash, closed_by, closed_at, counted_cash, expected_cash, diff, diff_status, close_note) FROM stdin;
 457b8ddb-252c-4cfa-9844-f2d1bbd00cc6	2026-11-26	3e48deac-9672-4089-8718-47eedb8b61fb	2026-11-26 22:04:17.048318-03	0	3e48deac-9672-4089-8718-47eedb8b61fb	2026-11-26 22:04:26.76163-03	0	0	0	exacto	\N
 f566a69d-adcf-4e29-b35b-8793fc15ff79	2026-11-26	3e48deac-9672-4089-8718-47eedb8b61fb	2026-11-26 22:05:29.956808-03	0	3e48deac-9672-4089-8718-47eedb8b61fb	2026-11-26 22:05:37.110323-03	0	0	0	exacto	\N
-e81f3cac-e58c-4d35-b792-e1ab0ef7b058	2026-12-03	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-03 20:55:20.938791-03	0	\N	\N	\N	\N	\N	\N	\N
+e81f3cac-e58c-4d35-b792-e1ab0ef7b058	2026-12-03	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-03 20:55:20.938791-03	0	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-05 01:21:02.647342-03	162900	154000	8900	fuera	La caja empezo con mas dinero de lo esperado
 \.
 
 
@@ -1195,7 +1204,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 198, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 199, true);
 
 
 --
