@@ -715,6 +715,8 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 218	2026-12-05 12:31:48.907289-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	c64db342-b7e6-456d-a071-0da2d8d19687	editar	{"id": "c64db342-b7e6-456d-a071-0da2d8d19687", "min": 0.05, "cost": 2000, "name": "Morron Rojo", "unit": "kg", "stock": 0}	{"id": "c64db342-b7e6-456d-a071-0da2d8d19687", "min": 0.05, "cost": 2000, "name": "Morron Rojo", "unit": "kg", "stock": 2}	\N
 219	2026-12-05 12:31:51.224434-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	b6e1a29f-a042-4426-bfe0-1535bdbc32c3	editar	{"id": "b6e1a29f-a042-4426-bfe0-1535bdbc32c3", "min": 0.2, "cost": 1500, "name": "Morron Verde", "unit": "kg", "stock": 0}	{"id": "b6e1a29f-a042-4426-bfe0-1535bdbc32c3", "min": 0.2, "cost": 1500, "name": "Morron Verde", "unit": "kg", "stock": 2}	\N
 220	2026-12-05 12:32:23.600313-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	editar	{"id": "24a2471c-dbfa-4592-bcd4-5a8c02fa40b8", "min": 30, "cost": 200, "name": "Huevos", "unit": "u", "stock": 0}	{"id": "24a2471c-dbfa-4592-bcd4-5a8c02fa40b8", "min": 30, "cost": 200, "name": "Huevos", "unit": "u", "stock": 220}	\N
+221	2026-12-05 19:53:04.284394-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	92a8f314-6d48-4fba-858a-3d2cee80fe37	abrir	\N	{"businessDay": "2026-12-05", "openingCash": 122400}	\N
+222	2026-12-05 19:58:46.570497-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	0dd915ee-731a-4501-864c-84e94e349a3f	editar	{"id": "0dd915ee-731a-4501-864c-84e94e349a3f", "name": "Pizza Muzza", "price": 9500, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	{"cat": "6155f897-3a17-4094-b861-bc1b6d4f3e97", "name": "Pizza Muzza", "price": 10000, "prepMin": 10}	\N
 \.
 
 
@@ -856,7 +858,6 @@ c415e7c5-f88c-4134-a009-1572b475597a	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza 
 caabb037-f997-42b0-806d-1a1164fb1c32	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Fugazeta	10000	10	\N	t	3	\N	t
 994bdcc1-f71b-4d56-b789-8e2afc3791a7	11111111-1111-4111-8111-000000000002	Papas porcion chica	2500	10	\N	t	2	\N	t
 58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	11111111-1111-4111-8111-000000000002	Papa Porcion Grande	3000	10	\N	t	10	\N	t
-0dd915ee-731a-4501-864c-84e94e349a3f	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Muzza	9500	10	\N	t	1	\N	t
 c7a2d38d-6501-41e6-a1ed-23da96964462	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Calabresa	12000	10	\N	t	2	\N	t
 6f27c336-f43b-4639-a440-5dbfa9434ea9	11111111-1111-4111-8111-000000000003	Cerveza Golden	4500	10	\N	t	2	\N	f
 61ae9ff9-37a3-47cb-a87a-2bd8a8306f59	11111111-1111-4111-8111-000000000003	Cerveza Bajo Cero	4000	10	\N	t	3	\N	f
@@ -869,6 +870,7 @@ f01c87da-4a28-4367-91eb-af5b47551826	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 
 94601575-bf18-4013-8b1b-3d284baf1dbb	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 2 burgers + papas	6000	10	\N	t	0	2026-12-05 12:22:55.548952-03	t
 b3545d8f-f3f4-4bfa-839a-f1205f17ddac	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 2 muzza	15000	10	\N	t	13	\N	t
 f785d326-8e0b-4b3d-b959-0cf9f54a74df	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 2 completas	12000	10	\N	t	14	\N	t
+0dd915ee-731a-4501-864c-84e94e349a3f	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Muzza	10000	10	\N	t	1	\N	t
 \.
 
 
@@ -1227,6 +1229,7 @@ f566a69d-adcf-4e29-b35b-8793fc15ff79	2026-11-26	3e48deac-9672-4089-8718-47eedb8b
 e81f3cac-e58c-4d35-b792-e1ab0ef7b058	2026-12-03	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-03 20:55:20.938791-03	0	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-05 01:21:02.647342-03	162900	154000	8900	fuera	La caja empezo con mas dinero de lo esperado
 ec39ea1d-1e18-460c-9e3b-02929aa6e2cc	2026-12-05	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-05 04:13:49.603198-03	0	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-05 04:39:11.934663-03	10000	10000	0	exacto	\N
 8cae306e-979b-4278-bc79-1d282ecd67f3	2026-12-05	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-05 04:45:36.481307-03	0	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-05 04:57:18.642797-03	15000	15000	0	exacto	\N
+92a8f314-6d48-4fba-858a-3d2cee80fe37	2026-12-05	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-05 19:53:04.284394-03	122400	\N	\N	\N	\N	\N	\N	\N
 \.
 
 
@@ -1244,7 +1247,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 220, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 222, true);
 
 
 --
