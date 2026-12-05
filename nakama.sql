@@ -700,6 +700,7 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 203	2026-12-05 04:45:36.481307-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	8cae306e-979b-4278-bc79-1d282ecd67f3	abrir	\N	{"businessDay": "2026-12-05", "openingCash": 0}	\N
 204	2026-12-05 04:45:44.205581-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	82529d94-7ec5-4986-96c1-b858b792466b	crear	\N	{"total": 15000, "number": 2, "payStatus": "pagado", "skipKitchen": false}	\N
 205	2026-12-05 04:57:18.642797-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	8cae306e-979b-4278-bc79-1d282ecd67f3	cerrar	\N	{"diff": 0, "status": "exacto", "counted": 15000, "expected": 15000}	\N
+206	2026-12-05 12:17:08.178328-03	3e48deac-9672-4089-8718-47eedb8b61fb	ingredient	a67975cd-0315-42cc-8d89-b86be3844bf7	crear	\N	{"id": "a67975cd-0315-42cc-8d89-b86be3844bf7", "min": 4, "cost": 10000, "name": "carne hamburguesa", "unit": "kg", "stock": 20}	\N
 \.
 
 
@@ -764,6 +765,7 @@ bcd88db0-50dc-4212-b198-8a3485f2463b	Bajo Cero	l	36.000	10.000	2625	\N
 a2678b12-1ce0-44dc-bd77-699559b0a6b5	Tapa Empanada	u	36.000	24.000	166	\N
 b6e1a29f-a042-4426-bfe0-1535bdbc32c3	Morron Verde	kg	0.000	0.200	1500	\N
 287ac188-ab62-4133-8cb8-1fe5c2ba81c6	Cebolla	kg	20.000	2.000	1500	\N
+a67975cd-0315-42cc-8d89-b86be3844bf7	carne hamburguesa	kg	20.000	4.000	10000	\N
 97060c4b-c3da-4eb4-8b22-11df8bf0e925	Aceite	l	1.000	1.000	3000	2026-11-30 20:53:54.804057-03
 d0c92ffa-ce66-458c-8adc-2857a898ae1b	Aceituna	kg	0.100	1.000	9000	2026-11-30 20:54:28.484861-03
 22222222-2222-4222-8222-00000000000c	Agua (botella)	u	0.000	12.000	0	2026-11-30 20:54:35.933782-03
@@ -1224,7 +1226,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 205, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 206, true);
 
 
 --
