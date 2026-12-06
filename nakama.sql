@@ -734,6 +734,7 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 237	2026-12-06 01:20:41.340091-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	3948437a-cf04-44c3-a41b-828fe5de2961	crear	\N	{"total": 4500, "number": 11, "payStatus": "pagado", "skipKitchen": false}	\N
 238	2026-12-06 01:20:49.59896-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	6633ceeb-66cc-404e-8c9c-d4b1df211d97	cobrar	\N	{"amount": 15000, "method": "efectivo"}	\N
 239	2026-12-06 01:25:34.709264-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	92a8f314-6d48-4fba-858a-3d2cee80fe37	cerrar	\N	{"diff": 8, "status": "tolerancia", "counted": 177900, "expected": 177892}	\N
+240	2026-12-06 19:49:17.625895-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	418658c4-1fc0-43d8-9147-9659ce4091ac	abrir	\N	{"businessDay": "2026-12-06", "openingCash": 25800}	\N
 \.
 
 
@@ -1319,6 +1320,7 @@ e81f3cac-e58c-4d35-b792-e1ab0ef7b058	2026-12-03	3e48deac-9672-4089-8718-47eedb8b
 ec39ea1d-1e18-460c-9e3b-02929aa6e2cc	2026-12-05	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-05 04:13:49.603198-03	0	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-05 04:39:11.934663-03	10000	10000	0	exacto	\N
 8cae306e-979b-4278-bc79-1d282ecd67f3	2026-12-05	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-05 04:45:36.481307-03	0	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-05 04:57:18.642797-03	15000	15000	0	exacto	\N
 92a8f314-6d48-4fba-858a-3d2cee80fe37	2026-12-05	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-05 19:53:04.284394-03	122400	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-06 01:25:34.709264-03	177900	177892	8	tolerancia	\N
+418658c4-1fc0-43d8-9147-9659ce4091ac	2026-12-06	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-06 19:49:17.625895-03	25800	\N	\N	\N	\N	\N	\N	\N
 \.
 
 
@@ -1336,7 +1338,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 239, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 240, true);
 
 
 --
