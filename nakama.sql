@@ -794,6 +794,7 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 297	2026-12-08 01:04:42.457689-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	04cc0a39-e1e6-41df-8597-10c4b7b713e5	crear	\N	{"total": 15000, "number": 13, "payStatus": "pendiente", "skipKitchen": false}	\N
 298	2026-12-08 01:04:54.032758-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	04cc0a39-e1e6-41df-8597-10c4b7b713e5	cobrar	\N	{"amount": 15000, "method": "transferencia"}	\N
 299	2026-12-08 01:08:01.204764-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	328ee2e9-b5ab-40d6-9c04-7234867e41ba	cobrar	\N	{"amount": 18000, "method": "efectivo"}	\N
+300	2026-12-08 01:39:11.292648-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	2a895bed-ed09-4f04-85c1-270ed19a7fc3	cerrar	\N	{"diff": 0, "status": "exacto", "counted": 92700, "expected": 92700}	\N
 \.
 
 
@@ -823,6 +824,11 @@ ec39ea1d-1e18-460c-9e3b-02929aa6e2cc	10000	1
 418658c4-1fc0-43d8-9147-9659ce4091ac	10000	11
 418658c4-1fc0-43d8-9147-9659ce4091ac	200	6
 418658c4-1fc0-43d8-9147-9659ce4091ac	100	17
+2a895bed-ed09-4f04-85c1-270ed19a7fc3	20000	4
+2a895bed-ed09-4f04-85c1-270ed19a7fc3	10000	1
+2a895bed-ed09-4f04-85c1-270ed19a7fc3	2000	1
+2a895bed-ed09-4f04-85c1-270ed19a7fc3	200	3
+2a895bed-ed09-4f04-85c1-270ed19a7fc3	100	1
 \.
 
 
@@ -1548,6 +1554,7 @@ COPY public.shift_verifications (shift_id, method, at, by_user) FROM stdin;
 e81f3cac-e58c-4d35-b792-e1ab0ef7b058	transferencia	2026-12-05 01:21:02.647342-03	3e48deac-9672-4089-8718-47eedb8b61fb
 92a8f314-6d48-4fba-858a-3d2cee80fe37	transferencia	2026-12-06 01:25:34.709264-03	3e48deac-9672-4089-8718-47eedb8b61fb
 418658c4-1fc0-43d8-9147-9659ce4091ac	transferencia	2026-12-07 01:14:47.957716-03	3e48deac-9672-4089-8718-47eedb8b61fb
+2a895bed-ed09-4f04-85c1-270ed19a7fc3	transferencia	2026-12-08 01:39:11.292648-03	3e48deac-9672-4089-8718-47eedb8b61fb
 \.
 
 
@@ -1563,7 +1570,7 @@ ec39ea1d-1e18-460c-9e3b-02929aa6e2cc	2026-12-05	3e48deac-9672-4089-8718-47eedb8b
 8cae306e-979b-4278-bc79-1d282ecd67f3	2026-12-05	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-05 04:45:36.481307-03	0	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-05 04:57:18.642797-03	15000	15000	0	exacto	\N
 92a8f314-6d48-4fba-858a-3d2cee80fe37	2026-12-05	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-05 19:53:04.284394-03	122400	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-06 01:25:34.709264-03	177900	177892	8	tolerancia	\N
 418658c4-1fc0-43d8-9147-9659ce4091ac	2026-12-06	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-06 19:49:17.625895-03	25800	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-07 01:14:47.957716-03	112900	43800	69100	fuera	Las opciones no se configuraron bien al iniciar el turno
-2a895bed-ed09-4f04-85c1-270ed19a7fc3	2026-12-07	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-07 19:24:10.849824-03	10200	\N	\N	\N	\N	\N	\N	\N
+2a895bed-ed09-4f04-85c1-270ed19a7fc3	2026-12-07	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-07 19:24:10.849824-03	10200	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-08 01:39:11.292648-03	92700	92700	0	exacto	\N
 \.
 
 
@@ -1581,7 +1588,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 299, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 300, true);
 
 
 --
