@@ -770,6 +770,12 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 273	2026-12-07 19:24:10.849824-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	2a895bed-ed09-4f04-85c1-270ed19a7fc3	abrir	\N	{"businessDay": "2026-12-07", "openingCash": 10200}	\N
 274	2026-12-07 20:59:27.615336-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	cda4e1af-1efe-41cb-b276-eea3b911b9a7	crear	\N	{"total": 27000, "number": 1, "payStatus": "pendiente", "skipKitchen": false}	\N
 275	2026-12-07 21:11:03.300225-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	e2cbff0b-cd95-4405-ab48-fafc59a2f76f	crear	\N	{"total": 12000, "number": 2, "payStatus": "pendiente", "skipKitchen": false}	\N
+276	2026-12-07 21:25:53.018531-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	cda4e1af-1efe-41cb-b276-eea3b911b9a7	cobrar	\N	{"amount": 27000, "method": "transferencia"}	\N
+277	2026-12-07 21:27:15.190789-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	cdfc6632-b1b7-48c8-946b-1e8cd6cfb284	crear	\N	{"total": 36996, "number": 3, "payStatus": "pendiente", "skipKitchen": false}	\N
+278	2026-12-07 21:42:31.804599-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	e2cbff0b-cd95-4405-ab48-fafc59a2f76f	cobrar	\N	{"amount": 12000, "method": "efectivo"}	\N
+279	2026-12-07 21:47:28.176898-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	a5525f72-f442-481b-b284-13f626418b15	crear	\N	{"total": 15000, "number": 4, "payStatus": "pendiente", "skipKitchen": false}	\N
+280	2026-12-07 22:06:53.630438-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	aef56659-f1a8-46cf-afaa-9cf1cfcb4dfc	crear	\N	{"total": 5500, "number": 5, "payStatus": "pendiente", "skipKitchen": false}	\N
+281	2026-12-07 22:07:20.713469-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	cdfc6632-b1b7-48c8-946b-1e8cd6cfb284	cobrar	\N	{"amount": 36996, "method": "transferencia"}	\N
 \.
 
 
@@ -1094,6 +1100,21 @@ COPY public.order_events (id, order_id, from_status, to_status, at, by_user) FRO
 147	cda4e1af-1efe-41cb-b276-eea3b911b9a7	\N	nuevo	2026-12-07 20:59:27.615336-03	3e48deac-9672-4089-8718-47eedb8b61fb
 148	cda4e1af-1efe-41cb-b276-eea3b911b9a7	nuevo	preparando	2026-12-07 21:06:39.686481-03	dfd21166-4e71-4f61-9129-395e69f772d8
 149	e2cbff0b-cd95-4405-ab48-fafc59a2f76f	\N	nuevo	2026-12-07 21:11:03.300225-03	3e48deac-9672-4089-8718-47eedb8b61fb
+150	cda4e1af-1efe-41cb-b276-eea3b911b9a7	preparando	listo	2026-12-07 21:19:26.447426-03	dfd21166-4e71-4f61-9129-395e69f772d8
+151	e2cbff0b-cd95-4405-ab48-fafc59a2f76f	nuevo	preparando	2026-12-07 21:19:27.392161-03	dfd21166-4e71-4f61-9129-395e69f772d8
+152	cdfc6632-b1b7-48c8-946b-1e8cd6cfb284	\N	nuevo	2026-12-07 21:27:15.190789-03	3e48deac-9672-4089-8718-47eedb8b61fb
+153	cda4e1af-1efe-41cb-b276-eea3b911b9a7	listo	entregado	2026-12-07 21:34:08.070875-03	3e48deac-9672-4089-8718-47eedb8b61fb
+154	e2cbff0b-cd95-4405-ab48-fafc59a2f76f	preparando	listo	2026-12-07 21:38:29.704849-03	dfd21166-4e71-4f61-9129-395e69f772d8
+155	cdfc6632-b1b7-48c8-946b-1e8cd6cfb284	nuevo	preparando	2026-12-07 21:38:44.276182-03	dfd21166-4e71-4f61-9129-395e69f772d8
+156	e2cbff0b-cd95-4405-ab48-fafc59a2f76f	listo	entregado	2026-12-07 21:42:33.240931-03	3e48deac-9672-4089-8718-47eedb8b61fb
+157	a5525f72-f442-481b-b284-13f626418b15	\N	nuevo	2026-12-07 21:47:28.176898-03	3e48deac-9672-4089-8718-47eedb8b61fb
+158	cdfc6632-b1b7-48c8-946b-1e8cd6cfb284	preparando	listo	2026-12-07 21:52:17.929251-03	dfd21166-4e71-4f61-9129-395e69f772d8
+159	a5525f72-f442-481b-b284-13f626418b15	nuevo	preparando	2026-12-07 21:52:18.925037-03	dfd21166-4e71-4f61-9129-395e69f772d8
+160	a5525f72-f442-481b-b284-13f626418b15	preparando	listo	2026-12-07 22:02:06.974138-03	dfd21166-4e71-4f61-9129-395e69f772d8
+161	aef56659-f1a8-46cf-afaa-9cf1cfcb4dfc	\N	nuevo	2026-12-07 22:06:53.630438-03	3e48deac-9672-4089-8718-47eedb8b61fb
+162	cdfc6632-b1b7-48c8-946b-1e8cd6cfb284	listo	entregado	2026-12-07 22:07:22.806729-03	3e48deac-9672-4089-8718-47eedb8b61fb
+163	aef56659-f1a8-46cf-afaa-9cf1cfcb4dfc	nuevo	preparando	2026-12-07 22:11:48.39081-03	dfd21166-4e71-4f61-9129-395e69f772d8
+164	aef56659-f1a8-46cf-afaa-9cf1cfcb4dfc	preparando	listo	2026-12-07 22:14:22.930596-03	dfd21166-4e71-4f61-9129-395e69f772d8
 \.
 
 
@@ -1161,6 +1182,12 @@ COPY public.order_lines (id, order_id, menu_item_id, name, qty, note, unit_price
 57	cda4e1af-1efe-41cb-b276-eea3b911b9a7	b3545d8f-f3f4-4bfa-839a-f1205f17ddac	Promo 2 muzza	1		15000	10860	10	t	[{"id": "0dd915ee-731a-4501-864c-84e94e349a3f", "qty": 2, "name": "Pizza Muzza", "kitchen": true}]
 58	cda4e1af-1efe-41cb-b276-eea3b911b9a7	f785d326-8e0b-4b3d-b959-0cf9f54a74df	Promo 2 completas	1		12000	6787	10	t	[{"id": "df33e36a-51ce-4188-84a1-b78c448958b8", "qty": 2, "name": "Burger  Completa", "kitchen": true}]
 59	e2cbff0b-cd95-4405-ab48-fafc59a2f76f	f785d326-8e0b-4b3d-b959-0cf9f54a74df	Promo 2 completas	1		12000	6787	10	t	[{"id": "df33e36a-51ce-4188-84a1-b78c448958b8", "qty": 2, "name": "Burger  Completa", "kitchen": true}]
+60	cdfc6632-b1b7-48c8-946b-1e8cd6cfb284	f785d326-8e0b-4b3d-b959-0cf9f54a74df	Promo 2 completas	2		12000	6787	10	t	[{"id": "df33e36a-51ce-4188-84a1-b78c448958b8", "qty": 2, "name": "Burger  Completa", "kitchen": true}]
+61	cdfc6632-b1b7-48c8-946b-1e8cd6cfb284	7d61921c-9b79-4e80-b200-e1952c6d0a7f	Empanada Carne	6		1000	629	10	t	\N
+62	cdfc6632-b1b7-48c8-946b-1e8cd6cfb284	a55c1d5a-b00e-42fd-8789-2c7f1846db5e	Empanada Jamon y Queso	6		1166	848	10	t	\N
+63	a5525f72-f442-481b-b284-13f626418b15	b3545d8f-f3f4-4bfa-839a-f1205f17ddac	Promo 2 muzza	1		15000	10860	10	t	[{"id": "0dd915ee-731a-4501-864c-84e94e349a3f", "qty": 2, "name": "Pizza Muzza", "kitchen": true}]
+64	aef56659-f1a8-46cf-afaa-9cf1cfcb4dfc	994bdcc1-f71b-4d56-b789-8e2afc3791a7	Papas porcion chica	1		2500	244	10	t	\N
+65	aef56659-f1a8-46cf-afaa-9cf1cfcb4dfc	58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	Papa Porcion Grande	1		3000	289	10	t	\N
 \.
 
 
@@ -1210,8 +1237,11 @@ cb09444d-06c4-477c-9fdb-605ae193f013	418658c4-1fc0-43d8-9147-9659ce4091ac	2026-1
 963fb84d-17e2-4770-a74d-59dacee5a4ea	418658c4-1fc0-43d8-9147-9659ce4091ac	2026-12-06	5	2026-12-06 23:13:00.671247-03	3e48deac-9672-4089-8718-47eedb8b61fb	entregado	pagado	600000	2026-12-06 23:14:18.04158-03	2026-12-06 23:23:01.191454-03	2026-12-07 00:30:36.063373-03	10000	5740	\N	\N	f
 a0d69563-38ac-4ad0-83f3-e314ee36bb40	418658c4-1fc0-43d8-9147-9659ce4091ac	2026-12-06	9	2026-12-07 00:55:08.867672-03	3e48deac-9672-4089-8718-47eedb8b61fb	entregado	pagado	600000	2026-12-07 00:55:18.83498-03	2026-12-07 00:56:42.978961-03	2026-12-07 01:12:35.11165-03	12000	6103	\N	\N	f
 82ca4b94-b384-4915-ac24-38ceea47f69b	418658c4-1fc0-43d8-9147-9659ce4091ac	2026-12-06	8	2026-12-07 00:44:57.907108-03	3e48deac-9672-4089-8718-47eedb8b61fb	entregado	pagado	600000	2026-12-07 00:46:59.100168-03	2026-12-07 00:57:51.039586-03	2026-12-07 01:12:35.685349-03	7500	3051	\N	\N	f
-cda4e1af-1efe-41cb-b276-eea3b911b9a7	2a895bed-ed09-4f04-85c1-270ed19a7fc3	2026-12-07	1	2026-12-07 20:59:27.615336-03	3e48deac-9672-4089-8718-47eedb8b61fb	preparando	pendiente	600000	2026-12-07 21:06:39.647552-03	\N	\N	27000	17647	\N	\N	f
-e2cbff0b-cd95-4405-ab48-fafc59a2f76f	2a895bed-ed09-4f04-85c1-270ed19a7fc3	2026-12-07	2	2026-12-07 21:11:03.300225-03	3e48deac-9672-4089-8718-47eedb8b61fb	nuevo	pendiente	600000	\N	\N	\N	12000	6787	\N	\N	f
+cda4e1af-1efe-41cb-b276-eea3b911b9a7	2a895bed-ed09-4f04-85c1-270ed19a7fc3	2026-12-07	1	2026-12-07 20:59:27.615336-03	3e48deac-9672-4089-8718-47eedb8b61fb	entregado	pagado	600000	2026-12-07 21:06:39.647552-03	2026-12-07 21:19:26.430777-03	2026-12-07 21:34:08.038652-03	27000	17647	\N	\N	f
+e2cbff0b-cd95-4405-ab48-fafc59a2f76f	2a895bed-ed09-4f04-85c1-270ed19a7fc3	2026-12-07	2	2026-12-07 21:11:03.300225-03	3e48deac-9672-4089-8718-47eedb8b61fb	entregado	pagado	600000	2026-12-07 21:19:27.376499-03	2026-12-07 21:38:29.682067-03	2026-12-07 21:42:33.229828-03	12000	6787	\N	\N	f
+a5525f72-f442-481b-b284-13f626418b15	2a895bed-ed09-4f04-85c1-270ed19a7fc3	2026-12-07	4	2026-12-07 21:47:28.176898-03	3e48deac-9672-4089-8718-47eedb8b61fb	listo	pendiente	600000	2026-12-07 21:52:18.91052-03	2026-12-07 22:02:06.940683-03	\N	15000	10860	\N	\N	f
+cdfc6632-b1b7-48c8-946b-1e8cd6cfb284	2a895bed-ed09-4f04-85c1-270ed19a7fc3	2026-12-07	3	2026-12-07 21:27:15.190789-03	3e48deac-9672-4089-8718-47eedb8b61fb	entregado	pagado	600000	2026-12-07 21:38:44.263845-03	2026-12-07 21:52:17.875228-03	2026-12-07 22:07:22.792972-03	36996	22436	\N	\N	f
+aef56659-f1a8-46cf-afaa-9cf1cfcb4dfc	2a895bed-ed09-4f04-85c1-270ed19a7fc3	2026-12-07	5	2026-12-07 22:06:53.630438-03	3e48deac-9672-4089-8718-47eedb8b61fb	listo	pendiente	600000	2026-12-07 22:11:48.365088-03	2026-12-07 22:14:22.910247-03	\N	5500	533	\N	\N	f
 \.
 
 
@@ -1260,6 +1290,9 @@ b81e82fc-0d42-46f0-8eea-57df34098680	cb09444d-06c4-477c-9fdb-605ae193f013	efecti
 85ba0998-a6b0-4d72-850e-f2c9f90d01c1	963fb84d-17e2-4770-a74d-59dacee5a4ea	transferencia	10000	\N	\N	2026-12-07 00:30:34.401973-03	3e48deac-9672-4089-8718-47eedb8b61fb
 58ee5024-1087-4bbd-82bd-2740580389cc	82ca4b94-b384-4915-ac24-38ceea47f69b	transferencia	7500	\N	\N	2026-12-07 00:44:57.907108-03	3e48deac-9672-4089-8718-47eedb8b61fb
 907c199e-a505-497b-8ccf-e6992d9e7a25	a0d69563-38ac-4ad0-83f3-e314ee36bb40	transferencia	12000	\N	\N	2026-12-07 00:55:08.867672-03	3e48deac-9672-4089-8718-47eedb8b61fb
+56539ee0-8c49-446d-9175-06fb280503a3	cda4e1af-1efe-41cb-b276-eea3b911b9a7	transferencia	27000	\N	\N	2026-12-07 21:25:53.018531-03	3e48deac-9672-4089-8718-47eedb8b61fb
+fc1afa6c-e0b0-4215-828e-c68cadb4e01b	e2cbff0b-cd95-4405-ab48-fafc59a2f76f	efectivo	12000	12000	0	2026-12-07 21:42:31.804599-03	3e48deac-9672-4089-8718-47eedb8b61fb
+1b7aeddd-1142-4380-9e29-d87984faaffa	cdfc6632-b1b7-48c8-946b-1e8cd6cfb284	transferencia	36996	\N	\N	2026-12-07 22:07:20.713469-03	3e48deac-9672-4089-8718-47eedb8b61fb
 \.
 
 
@@ -1470,21 +1503,21 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 275, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 281, true);
 
 
 --
 -- Name: order_events_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.order_events_id_seq', 149, true);
+SELECT pg_catalog.setval('public.order_events_id_seq', 164, true);
 
 
 --
 -- Name: order_lines_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.order_lines_id_seq', 59, true);
+SELECT pg_catalog.setval('public.order_lines_id_seq', 65, true);
 
 
 --
