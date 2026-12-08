@@ -588,6 +588,7 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 91	2026-12-03 20:32:06.081156-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	43917f96-b967-4c4f-9678-1958394f3757	editar	{"id": "43917f96-b967-4c4f-9678-1958394f3757", "name": "Hamburguesa Comun", "price": 5000, "stock": null, "active": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000001"}	{"cat": "11111111-1111-4111-8111-000000000001", "name": "Hamburguesa Comun", "price": 4500, "prepMin": 10}	\N
 110	2026-12-03 20:54:52.244673-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	eeaf067b-8bf9-4fc3-937b-2c75f9bb7e0d	crear	\N	{"name": "Sprite", "price": 4000, "stock": null, "active": true, "recipe": [["13eab501-683c-4421-94b9-e620199e41e1", 1]], "prepMin": 10, "categoryId": "11111111-1111-4111-8111-000000000003"}	\N
 111	2026-12-03 20:55:20.938791-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	e81f3cac-e58c-4d35-b792-e1ab0ef7b058	abrir	\N	{"businessDay": "2026-12-03", "openingCash": 0}	\N
+301	2026-12-08 19:11:10.057105-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	9914558b-e169-403c-a286-d5126e8f02bd	abrir	\N	{"businessDay": "2026-12-08", "openingCash": 0}	\N
 92	2026-12-03 20:35:11.843026-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	df33e36a-51ce-4188-84a1-b78c448958b8	crear	\N	{"name": "Hamburguesa Completa", "price": 7500, "stock": null, "active": true, "recipe": [["51bcfd37-35db-4111-b763-c990af473ed5", 1], ["b5a686e1-c9d6-4dc2-990e-9004184dce6e", 1], ["0309a102-05ed-42ac-9f96-54133747bd12", 1], ["24a2471c-dbfa-4592-bcd4-5a8c02fa40b8", 1], ["ae548a63-9f92-49f3-835d-416ff63e3454", 50], ["d03ff8e1-212d-4bd7-be3d-abbe3daaf9b5", 50], ["3c142107-8b41-4e33-9b30-380e2073b9b5", 40], ["ea07a1e3-dd66-4c2f-b9f1-945f7085d7ba", 40]], "prepMin": 10, "categoryId": "11111111-1111-4111-8111-000000000001"}	\N
 93	2026-12-03 20:38:55.072239-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	crear	\N	{"name": "Doble Bacon Cheddar", "price": 8000, "stock": null, "active": true, "recipe": [["b5a686e1-c9d6-4dc2-990e-9004184dce6e", 2], ["51bcfd37-35db-4111-b763-c990af473ed5", 1], ["24a2471c-dbfa-4592-bcd4-5a8c02fa40b8", 1], ["287ac188-ab62-4133-8cb8-1fe5c2ba81c6", 20], ["eb7c4cf1-14aa-4919-abe9-0fcccfd58087", 80], ["0309a102-05ed-42ac-9f96-54133747bd12", 1], ["8a2f7b63-e1a7-40c3-8a97-ba003a78f7c5", 30]], "prepMin": 10, "categoryId": "11111111-1111-4111-8111-000000000001"}	\N
 94	2026-12-03 20:39:26.649534-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	editar	{"id": "ec345cf4-fbe5-4f58-b69c-00b5a2a9692d", "name": "Doble Bacon Cheddar", "price": 8000, "stock": null, "active": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000001"}	{"cat": "11111111-1111-4111-8111-000000000001", "name": "Doble Bacon Cheddar", "price": 9000, "prepMin": 10}	\N
@@ -1571,6 +1572,7 @@ ec39ea1d-1e18-460c-9e3b-02929aa6e2cc	2026-12-05	3e48deac-9672-4089-8718-47eedb8b
 92a8f314-6d48-4fba-858a-3d2cee80fe37	2026-12-05	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-05 19:53:04.284394-03	122400	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-06 01:25:34.709264-03	177900	177892	8	tolerancia	\N
 418658c4-1fc0-43d8-9147-9659ce4091ac	2026-12-06	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-06 19:49:17.625895-03	25800	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-07 01:14:47.957716-03	112900	43800	69100	fuera	Las opciones no se configuraron bien al iniciar el turno
 2a895bed-ed09-4f04-85c1-270ed19a7fc3	2026-12-07	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-07 19:24:10.849824-03	10200	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-08 01:39:11.292648-03	92700	92700	0	exacto	\N
+9914558b-e169-403c-a286-d5126e8f02bd	2026-12-08	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-08 19:11:10.057105-03	0	\N	\N	\N	\N	\N	\N	\N
 \.
 
 
@@ -1588,7 +1590,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 300, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 301, true);
 
 
 --
