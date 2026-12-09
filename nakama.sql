@@ -811,6 +811,8 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 314	2026-12-09 00:38:07.904717-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	6210b15c-c5d3-4bae-af75-1a5f20e19f8b	cobrar	\N	{"amount": 12000, "method": "transferencia"}	\N
 315	2026-12-09 00:38:13.552368-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	452fdd5d-a50e-4253-92d5-16afbebc9d46	cobrar	\N	{"amount": 4500, "method": "efectivo"}	\N
 316	2026-12-09 01:12:09.607211-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	9914558b-e169-403c-a286-d5126e8f02bd	cerrar	\N	{"diff": 0, "status": "exacto", "counted": 28500, "expected": 28500}	\N
+317	2026-12-09 19:48:51.446875-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	2372f475-cb01-420a-8e6e-2b00146f280a	abrir	\N	{"businessDay": "2026-12-09", "openingCash": 62400}	\N
+318	2026-12-09 20:16:53.571953-03	3e48deac-9672-4089-8718-47eedb8b61fb	user	dfd21166-4e71-4f61-9129-395e69f772d8	cambiar PIN	\N	\N	cambiada por un administrador
 \.
 
 
@@ -1645,6 +1647,7 @@ ec39ea1d-1e18-460c-9e3b-02929aa6e2cc	2026-12-05	3e48deac-9672-4089-8718-47eedb8b
 418658c4-1fc0-43d8-9147-9659ce4091ac	2026-12-06	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-06 19:49:17.625895-03	25800	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-07 01:14:47.957716-03	112900	43800	69100	fuera	Las opciones no se configuraron bien al iniciar el turno
 2a895bed-ed09-4f04-85c1-270ed19a7fc3	2026-12-07	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-07 19:24:10.849824-03	10200	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-08 01:39:11.292648-03	92700	92700	0	exacto	\N
 9914558b-e169-403c-a286-d5126e8f02bd	2026-12-08	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-08 19:11:10.057105-03	0	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-09 01:12:09.607211-03	28500	28500	0	exacto	\N
+2372f475-cb01-420a-8e6e-2b00146f280a	2026-12-09	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-09 19:48:51.446875-03	62400	\N	\N	\N	\N	\N	\N	\N
 \.
 
 
@@ -1653,8 +1656,8 @@ ec39ea1d-1e18-460c-9e3b-02929aa6e2cc	2026-12-05	3e48deac-9672-4089-8718-47eedb8b
 --
 
 COPY public.users (id, name, username, role, password_hash, pin_hash, active, created_at) FROM stdin;
-dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,t=2,p=1$ab1Ehy5OAcbV+r51RhQSOQ$uN7soTmpdBkihUP57LiX+vvkNeE+kCtBKitm3ehIOko	t	2026-10-21 19:28:12.173249-03
 3e48deac-9672-4089-8718-47eedb8b61fb	Erick	erick	admin	$argon2id$v=19$m=19456,t=2,p=1$kjXvXWdVcHfQw93vEMXAvw$Luf7GJ5HMBUJVDWq0diVRAg//5Ghtm8TWOFUXUkkRK4	\N	t	2026-10-21 19:28:10.991241-03
+dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,t=2,p=1$XgaUuwejPRca2niApSdPgA$WXNTGqkgfB/35Nu8oG5Ub3vgPxT2pDfQRJ765pQrbkg	t	2026-10-21 19:28:12.173249-03
 \.
 
 
@@ -1662,7 +1665,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 316, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 318, true);
 
 
 --
