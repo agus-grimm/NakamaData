@@ -858,6 +858,7 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 335	2026-12-09 23:10:49.947175-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	2372f475-cb01-420a-8e6e-2b00146f280a	cerrar	\N	{"diff": 1300, "status": "fuera", "counted": 90700, "expected": 89400}	Se gasto 700 de la caja para pagar pure de tomate
 336	2026-12-09 23:13:13.689251-03	b13e70dd-ebb7-473e-abf5-0b0fc8e2d43c	shift	de9c5029-bdc7-4871-9fb8-b4576968947c	abrir	\N	{"businessDay": "2026-12-09", "openingCash": 95700}	\N
 337	2026-12-09 23:34:23.301-03	b13e70dd-ebb7-473e-abf5-0b0fc8e2d43c	ingredient	bcd88db0-50dc-4212-b198-8a3485f2463b	editar	{"id": "bcd88db0-50dc-4212-b198-8a3485f2463b", "min": 10, "cost": 2625, "name": "Bajo Cero", "unit": "l", "stock": 36}	{"id": "bcd88db0-50dc-4212-b198-8a3485f2463b", "min": 10, "cost": 2625, "name": "Bajo Cero", "unit": "l", "stock": 35}	\N
+338	2026-12-10 00:56:40.689338-03	b13e70dd-ebb7-473e-abf5-0b0fc8e2d43c	shift	de9c5029-bdc7-4871-9fb8-b4576968947c	cerrar	\N	{"diff": -7000, "status": "fuera", "counted": 88700, "salidas": 0, "expected": 95700, "aEfectivo": 0, "aTransferencia": 0}	Los 2 le erramos el calculo con el erick, esta fue la plata con la que arranco la caja
 \.
 
 
@@ -904,6 +905,12 @@ ec39ea1d-1e18-460c-9e3b-02929aa6e2cc	10000	1
 2372f475-cb01-420a-8e6e-2b00146f280a	500	1
 2372f475-cb01-420a-8e6e-2b00146f280a	200	6
 2372f475-cb01-420a-8e6e-2b00146f280a	100	10
+de9c5029-bdc7-4871-9fb8-b4576968947c	20000	2
+de9c5029-bdc7-4871-9fb8-b4576968947c	2000	16
+de9c5029-bdc7-4871-9fb8-b4576968947c	1000	14
+de9c5029-bdc7-4871-9fb8-b4576968947c	500	1
+de9c5029-bdc7-4871-9fb8-b4576968947c	200	6
+de9c5029-bdc7-4871-9fb8-b4576968947c	100	10
 \.
 
 
@@ -1767,7 +1774,7 @@ ec39ea1d-1e18-460c-9e3b-02929aa6e2cc	2026-12-05	3e48deac-9672-4089-8718-47eedb8b
 2a895bed-ed09-4f04-85c1-270ed19a7fc3	2026-12-07	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-07 19:24:10.849824-03	10200	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-08 01:39:11.292648-03	92700	92700	0	exacto	\N
 9914558b-e169-403c-a286-d5126e8f02bd	2026-12-08	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-08 19:11:10.057105-03	0	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-09 01:12:09.607211-03	28500	28500	0	exacto	\N
 2372f475-cb01-420a-8e6e-2b00146f280a	2026-12-09	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-09 19:48:51.446875-03	62400	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-09 23:10:49.947175-03	90700	89400	1300	fuera	Se gasto 700 de la caja para pagar pure de tomate
-de9c5029-bdc7-4871-9fb8-b4576968947c	2026-12-09	b13e70dd-ebb7-473e-abf5-0b0fc8e2d43c	2026-12-09 23:13:13.689251-03	95700	\N	\N	\N	\N	\N	\N	\N
+de9c5029-bdc7-4871-9fb8-b4576968947c	2026-12-09	b13e70dd-ebb7-473e-abf5-0b0fc8e2d43c	2026-12-09 23:13:13.689251-03	95700	b13e70dd-ebb7-473e-abf5-0b0fc8e2d43c	2026-12-10 00:56:40.689338-03	88700	95700	-7000	fuera	Los 2 le erramos el calculo con el erick, esta fue la plata con la que arranco la caja
 \.
 
 
@@ -1786,7 +1793,7 @@ b13e70dd-ebb7-473e-abf5-0b0fc8e2d43c	Grimm	grimm	admin	$argon2id$v=19$m=19456,t=
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 337, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 338, true);
 
 
 --
