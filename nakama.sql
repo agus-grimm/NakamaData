@@ -947,6 +947,7 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 520	2026-12-14 20:08:31.883746-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9	order	6251fe5c-3a42-4afe-a6df-dcbd0942eaf7	crear	\N	{"total": 17000, "number": 1, "payStatus": "pagado", "skipKitchen": false}	\N
 521	2026-12-14 20:08:43.979662-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9	order	a61a5c2d-8c53-4c9f-a813-e6d5a1ff9680	crear	\N	{"total": 15000, "number": 2, "payStatus": "pagado", "skipKitchen": false}	\N
 522	2026-12-14 20:08:51.404795-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9	order	a61a5c2d-8c53-4c9f-a813-e6d5a1ff9680	saltear-cocina	{"number": 2, "status": "nuevo"}	{"status": "listo"}	\N
+523	2026-12-14 20:09:54.434623-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9	cash_move	87f243ba-c7ec-4a58-9472-2472f95be415	salida	\N	{"amount": 3000, "source": "efectivo"}	limon y albahaca
 \.
 
 
@@ -1047,6 +1048,7 @@ d9416b09-d9b8-4dec-8868-036a59bcff26	b4f3db2a-fdc1-4083-af19-c4096c8bff83	salida
 120c2e65-12e2-4214-815e-6981c4b54bf0	5f7fd083-0ac2-4966-8da4-9a96319c3db2	salida	efectivo	7800	compra de jamon	2026-12-12 20:15:13.282627-03	3e48deac-9672-4089-8718-47eedb8b61fb
 baac8f73-8969-4e03-bf8a-82af050016d8	5f7fd083-0ac2-4966-8da4-9a96319c3db2	salida	efectivo	5600	pan de burguer	2026-12-12 23:08:17.936144-03	3e48deac-9672-4089-8718-47eedb8b61fb
 1357932a-e3f9-4967-8052-1b2fadd4c69b	54833be7-59e6-4354-a95d-e792a109818d	salida	efectivo	7600	aceite	2026-12-13 18:37:46.891639-03	3e48deac-9672-4089-8718-47eedb8b61fb
+87f243ba-c7ec-4a58-9472-2472f95be415	0eef58a6-7753-4966-a4ed-83ba969a11ce	salida	efectivo	3000	limon y albahaca	2026-12-14 20:09:54.434623-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9
 \.
 
 
@@ -2154,7 +2156,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 522, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 523, true);
 
 
 --
