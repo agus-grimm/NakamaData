@@ -956,6 +956,8 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 561	2026-12-15 20:15:16.042633-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9	cash_move	84da3e88-3cc9-41e9-bca0-6398314eddc2	salida	\N	{"amount": 60558, "source": "efectivo"}	valdez ( 500g queso barra, 500g panceta, 500g jamon, 500g cheddar, 1 pieza mozz)
 562	2026-12-15 20:15:40.176221-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9	cash_move	57c46913-0ca7-40b5-89ca-4516bf45984e	salida	\N	{"amount": 34500, "source": "efectivo"}	2,5 kg manteca
 563	2026-12-15 20:16:36.262986-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9	order	984f6385-c6d0-4b92-8c9e-b7ba62f01845	crear	\N	{"total": 9000, "number": 1, "payStatus": "pagado", "skipKitchen": false}	\N
+564	2026-12-15 20:18:47.847969-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9	order	c8fa324e-7578-4c25-a6bd-468dc872e9a6	crear	\N	{"total": 5000, "number": 2, "payStatus": "pendiente", "skipKitchen": false}	\N
+565	2026-12-15 21:08:16.494594-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9	order	c8fa324e-7578-4c25-a6bd-468dc872e9a6	cobrar	\N	{"amount": 5000, "method": "efectivo"}	\N
 \.
 
 
@@ -1574,6 +1576,9 @@ COPY public.order_events (id, order_id, from_status, to_status, at, by_user) FRO
 361	a61a5c2d-8c53-4c9f-a813-e6d5a1ff9680	nuevo	listo	2026-12-14 20:08:51.404795-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9
 362	a61a5c2d-8c53-4c9f-a813-e6d5a1ff9680	listo	entregado	2026-12-14 20:08:53.889148-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9
 363	984f6385-c6d0-4b92-8c9e-b7ba62f01845	\N	entregado	2026-12-15 20:16:36.262986-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9
+364	c8fa324e-7578-4c25-a6bd-468dc872e9a6	\N	nuevo	2026-12-15 20:18:47.847969-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9
+365	c8fa324e-7578-4c25-a6bd-468dc872e9a6	nuevo	preparando	2026-12-15 20:21:24.387316-03	dfd21166-4e71-4f61-9129-395e69f772d8
+366	c8fa324e-7578-4c25-a6bd-468dc872e9a6	preparando	listo	2026-12-15 20:25:02.018746-03	dfd21166-4e71-4f61-9129-395e69f772d8
 \.
 
 
@@ -1720,6 +1725,7 @@ COPY public.order_lines (id, order_id, menu_item_id, name, qty, note, unit_price
 136	6251fe5c-3a42-4afe-a6df-dcbd0942eaf7	6f27c336-f43b-4639-a440-5dbfa9434ea9	Cerveza Golden	2		4500	3125	10	f	\N
 137	a61a5c2d-8c53-4c9f-a813-e6d5a1ff9680	8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	Lomo Completo	1		15000	6928	20	t	\N
 138	984f6385-c6d0-4b92-8c9e-b7ba62f01845	6f27c336-f43b-4639-a440-5dbfa9434ea9	Cerveza Golden	2		4500	3125	10	f	\N
+139	c8fa324e-7578-4c25-a6bd-468dc872e9a6	ffe57230-f715-48a8-8ba9-e60892ca79e8	Burger cheddar comun	1		5000	2517	10	t	\N
 \.
 
 
@@ -1831,6 +1837,7 @@ a065fa4d-631f-4a06-9b34-6c503b48a73b	54833be7-59e6-4354-a95d-e792a109818d	2026-1
 6251fe5c-3a42-4afe-a6df-dcbd0942eaf7	0eef58a6-7753-4966-a4ed-83ba969a11ce	2026-12-14	1	2026-12-14 20:08:31.883746-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9	entregado	pagado	600000	\N	2026-12-14 20:08:31.883746-03	2026-12-14 20:08:31.883746-03	17000	12250	\N	\N	f		f
 a61a5c2d-8c53-4c9f-a813-e6d5a1ff9680	0eef58a6-7753-4966-a4ed-83ba969a11ce	2026-12-14	2	2026-12-14 20:08:43.979662-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9	entregado	pagado	1200000	\N	2026-12-14 20:08:51.404795-03	2026-12-14 20:08:53.874715-03	15000	6928	\N	\N	t		f
 984f6385-c6d0-4b92-8c9e-b7ba62f01845	c543d24c-fdf8-4a11-b2b4-d77da18d5425	2026-12-15	1	2026-12-15 20:16:36.262986-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9	entregado	pagado	600000	\N	2026-12-15 20:16:36.262986-03	2026-12-15 20:16:36.262986-03	9000	6250	\N	\N	f		f
+c8fa324e-7578-4c25-a6bd-468dc872e9a6	c543d24c-fdf8-4a11-b2b4-d77da18d5425	2026-12-15	2	2026-12-15 20:18:47.847969-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9	listo	pagado	600000	2026-12-15 20:21:24.378191-03	2026-12-15 20:25:01.963671-03	\N	5000	2517	\N	\N	f		f
 \.
 
 
@@ -1941,6 +1948,7 @@ f488970e-d875-4086-94bc-de6ddd3162ea	84d52609-3f10-4757-b186-310fc5275a58	efecti
 ed4d9523-50d0-4f3c-8fb3-0388b535cb1e	6251fe5c-3a42-4afe-a6df-dcbd0942eaf7	efectivo	17000	17000	0	2026-12-14 20:08:31.883746-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9
 412d98c0-aaa7-43ea-8a4c-7d7ff19af3f9	a61a5c2d-8c53-4c9f-a813-e6d5a1ff9680	efectivo	15000	15000	0	2026-12-14 20:08:43.979662-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9
 f0d9d16d-47e6-454b-aa84-ba4b7f4eb647	984f6385-c6d0-4b92-8c9e-b7ba62f01845	efectivo	9000	9000	0	2026-12-15 20:16:36.262986-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9
+8e02537e-82e8-40ec-a24a-f8f61844dd7d	c8fa324e-7578-4c25-a6bd-468dc872e9a6	efectivo	5000	5000	0	2026-12-15 21:08:16.494594-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9
 \.
 
 
@@ -2177,21 +2185,21 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 563, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 565, true);
 
 
 --
 -- Name: order_events_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.order_events_id_seq', 363, true);
+SELECT pg_catalog.setval('public.order_events_id_seq', 366, true);
 
 
 --
 -- Name: order_lines_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.order_lines_id_seq', 138, true);
+SELECT pg_catalog.setval('public.order_lines_id_seq', 139, true);
 
 
 --
