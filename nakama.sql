@@ -1000,6 +1000,8 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 605	2026-12-17 23:42:18.172025-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	7014df08-f643-4ae7-8c83-ec461936ae69	cobrar	\N	{"amount": 12000, "method": "transferencia"}	\N
 606	2026-12-18 00:02:58.376703-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	ff5c0ade-fdb6-4ba2-b35f-a9ee52c7ce98	cobrar	\N	{"amount": 9000, "method": "transferencia"}	\N
 607	2026-12-18 00:13:21.047151-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	23c5e451-4292-45e7-b8f1-9f7c20d78d20	cerrar	\N	{"diff": 1502, "status": "fuera", "counted": 131200, "salidas": 30000, "expected": 129698, "aEfectivo": 0, "aTransferencia": 0}	envio
+608	2026-12-18 20:13:08.729632-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	c01ee68d-b20d-4d4f-ac81-f0af9aa7a0c4	abrir	\N	{"businessDay": "2026-12-18", "openingCash": 131700}	\N
+609	2026-12-18 20:13:36.011354-03	3e48deac-9672-4089-8718-47eedb8b61fb	cash_move	900f2e48-68dd-4532-9e11-d6f988737c47	salida	\N	{"amount": 88000, "source": "efectivo"}	papa, huevo, pan rayado, levadura
 \.
 
 
@@ -1124,6 +1126,7 @@ baac8f73-8969-4e03-bf8a-82af050016d8	5f7fd083-0ac2-4966-8da4-9a96319c3db2	salida
 84da3e88-3cc9-41e9-bca0-6398314eddc2	c543d24c-fdf8-4a11-b2b4-d77da18d5425	salida	efectivo	60558	valdez ( 500g queso barra, 500g panceta, 500g jamon, 500g cheddar, 1 pieza mozz)	2026-12-15 20:15:16.042633-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9
 57c46913-0ca7-40b5-89ca-4516bf45984e	c543d24c-fdf8-4a11-b2b4-d77da18d5425	salida	efectivo	34500	2,5 kg manteca	2026-12-15 20:15:40.176221-03	3e3a3756-f5f3-4d77-8405-025f194cc5f9
 2c33519d-4432-4802-a161-337784273c6d	23c5e451-4292-45e7-b8f1-9f7c20d78d20	salida	efectivo	30000	gas	2026-12-17 23:34:40.380008-03	3e48deac-9672-4089-8718-47eedb8b61fb
+900f2e48-68dd-4532-9e11-d6f988737c47	c01ee68d-b20d-4d4f-ac81-f0af9aa7a0c4	salida	efectivo	88000	papa, huevo, pan rayado, levadura	2026-12-18 20:13:36.011354-03	3e48deac-9672-4089-8718-47eedb8b61fb
 \.
 
 
@@ -2366,6 +2369,7 @@ cffe9164-cbd0-4d06-89b3-e55e5bcc6d50	2026-12-15	3e3a3756-f5f3-4d77-8405-025f194c
 c543d24c-fdf8-4a11-b2b4-d77da18d5425	2026-12-15	3e3a3756-f5f3-4d77-8405-025f194cc5f9	2026-12-15 20:11:37.091672-03	191200	3e3a3756-f5f3-4d77-8405-025f194cc5f9	2026-12-16 00:51:27.295403-03	99200	99142	58	tolerancia	\N
 11de3ad5-3ba2-47a7-a644-4288cdc5b53f	2026-12-16	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-16 20:00:54.528501-03	103200	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-16 23:54:03.716082-03	136700	136700	0	exacto	\N
 23c5e451-4292-45e7-b8f1-9f7c20d78d20	2026-12-17	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-17 20:20:24.340457-03	144200	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-18 00:13:21.047151-03	131200	129698	1502	fuera	envio
+c01ee68d-b20d-4d4f-ac81-f0af9aa7a0c4	2026-12-18	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-18 20:13:08.729632-03	131700	\N	\N	\N	\N	\N	\N	\N
 \.
 
 
@@ -2385,7 +2389,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 607, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 609, true);
 
 
 --
