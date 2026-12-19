@@ -1038,6 +1038,7 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 643	2026-12-19 00:35:42.971248-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	9a6b1f89-10da-4d38-ad5a-5fd844646cd1	crear	\N	{"total": 9000, "number": 1, "payStatus": "pagado", "skipKitchen": false}	\N
 644	2026-12-19 00:35:45.290942-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	9a6b1f89-10da-4d38-ad5a-5fd844646cd1	saltear-cocina	{"number": 1, "status": "nuevo"}	{"status": "listo"}	\N
 645	2026-12-19 00:36:00.303952-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	cf086bf7-4067-4f84-8cfa-164abba312a3	cerrar	\N	{"diff": 0, "status": "exacto", "counted": 9000, "salidas": 0, "expected": 9000, "aEfectivo": 0, "aTransferencia": 0}	\N
+646	2026-12-19 20:07:13.944592-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	f06309fb-cb7b-4f12-aac3-ed8f231922fa	abrir	\N	{"businessDay": "2026-12-19", "openingCash": 18100}	\N
 \.
 
 
@@ -2497,6 +2498,7 @@ c543d24c-fdf8-4a11-b2b4-d77da18d5425	2026-12-15	3e3a3756-f5f3-4d77-8405-025f194c
 23c5e451-4292-45e7-b8f1-9f7c20d78d20	2026-12-17	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-17 20:20:24.340457-03	144200	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-18 00:13:21.047151-03	131200	129698	1502	fuera	envio
 c01ee68d-b20d-4d4f-ac81-f0af9aa7a0c4	2026-12-18	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-18 20:13:08.729632-03	131700	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-19 00:06:22.423366-03	58700	58700	0	exacto	\N
 cf086bf7-4067-4f84-8cfa-164abba312a3	2026-12-19	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-19 00:35:28.366788-03	0	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-19 00:36:00.303952-03	9000	9000	0	exacto	\N
+f06309fb-cb7b-4f12-aac3-ed8f231922fa	2026-12-19	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-19 20:07:13.944592-03	18100	\N	\N	\N	\N	\N	\N	\N
 \.
 
 
@@ -2516,7 +2518,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 645, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 646, true);
 
 
 --
