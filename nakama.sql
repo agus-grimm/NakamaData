@@ -1039,6 +1039,8 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 644	2026-12-19 00:35:45.290942-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	9a6b1f89-10da-4d38-ad5a-5fd844646cd1	saltear-cocina	{"number": 1, "status": "nuevo"}	{"status": "listo"}	\N
 645	2026-12-19 00:36:00.303952-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	cf086bf7-4067-4f84-8cfa-164abba312a3	cerrar	\N	{"diff": 0, "status": "exacto", "counted": 9000, "salidas": 0, "expected": 9000, "aEfectivo": 0, "aTransferencia": 0}	\N
 646	2026-12-19 20:07:13.944592-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	f06309fb-cb7b-4f12-aac3-ed8f231922fa	abrir	\N	{"businessDay": "2026-12-19", "openingCash": 18100}	\N
+647	2026-12-19 20:11:25.980348-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	fc1ca9da-879c-4e24-bcaf-6beeaa353d52	crear	\N	{"cost": null, "name": "Empanada de Pollo", "price": 1000, "stock": null, "active": true, "recipe": [["82d6c32c-5066-4bb5-b27b-9460f4cd7485", 20]], "kitchen": true, "prepMin": 10, "categoryId": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "components": []}	\N
+648	2026-12-19 20:14:01.446352-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	fc1ca9da-879c-4e24-bcaf-6beeaa353d52	editar	{"id": "fc1ca9da-879c-4e24-bcaf-6beeaa353d52", "cost": null, "name": "Empanada de Pollo", "price": 1000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	{"cat": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "cost": null, "name": "Empanada de Pollo", "price": 1000, "stock": null, "active": true, "kitchen": true, "prepMin": 10, "components": []}	\N
 \.
 
 
@@ -1317,6 +1319,7 @@ f785d326-8e0b-4b3d-b959-0cf9f54a74df	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 
 8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	07a10911-d1e8-4490-8da7-736ac1d5385a	Lomo Completo carne	15000	20	\N	t	0	\N	t	\N
 21ffda7b-de23-4e69-ad45-daff5d44050e	07a10911-d1e8-4490-8da7-736ac1d5385a	Lomo Pollo	12000	10	\N	t	1	\N	t	\N
 87f3696e-0486-491d-a100-2699af30db74	8d210f7c-894b-45b8-aaaa-aa3f75ca294a	Sandwich de Mila	10000	10	\N	t	11	\N	t	\N
+fc1ca9da-879c-4e24-bcaf-6beeaa353d52	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Empanada de Pollo	1000	10	\N	t	2	\N	t	\N
 \.
 
 
@@ -2391,6 +2394,8 @@ a00744fa-6e51-4114-b2a5-0d426ac00d97	b5a686e1-c9d6-4dc2-990e-9004184dce6e	1.000
 21ffda7b-de23-4e69-ad45-daff5d44050e	8c9017b1-93b4-4696-b334-d2dc5ac9ede3	1.000
 7d61921c-9b79-4e80-b200-e1952c6d0a7f	a2678b12-1ce0-44dc-bd77-699559b0a6b5	1.000
 7d61921c-9b79-4e80-b200-e1952c6d0a7f	24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	0.200
+fc1ca9da-879c-4e24-bcaf-6beeaa353d52	82d6c32c-5066-4bb5-b27b-9460f4cd7485	21.000
+fc1ca9da-879c-4e24-bcaf-6beeaa353d52	24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	0.200
 ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	b5a686e1-c9d6-4dc2-990e-9004184dce6e	2.000
 ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	51bcfd37-35db-4111-b763-c990af473ed5	1.000
 ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	1.000
@@ -2398,6 +2403,11 @@ ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	287ac188-ab62-4133-8cb8-1fe5c2ba81c6	20.000
 ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	eb7c4cf1-14aa-4919-abe9-0fcccfd58087	80.000
 ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	0309a102-05ed-42ac-9f96-54133747bd12	1.000
 ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	8a2f7b63-e1a7-40c3-8a97-ba003a78f7c5	30.000
+fc1ca9da-879c-4e24-bcaf-6beeaa353d52	a2678b12-1ce0-44dc-bd77-699559b0a6b5	1.000
+fc1ca9da-879c-4e24-bcaf-6beeaa353d52	287ac188-ab62-4133-8cb8-1fe5c2ba81c6	20.000
+fc1ca9da-879c-4e24-bcaf-6beeaa353d52	c64db342-b7e6-456d-a071-0da2d8d19687	10.000
+fc1ca9da-879c-4e24-bcaf-6beeaa353d52	b6e1a29f-a042-4426-bfe0-1535bdbc32c3	10.000
+fc1ca9da-879c-4e24-bcaf-6beeaa353d52	4f422f2d-bacd-49d7-8ea7-5342aed67783	1.000
 7d61921c-9b79-4e80-b200-e1952c6d0a7f	b50fe91a-2532-4f2d-b32c-7dd6f44e1369	21.000
 7d61921c-9b79-4e80-b200-e1952c6d0a7f	287ac188-ab62-4133-8cb8-1fe5c2ba81c6	20.000
 7d61921c-9b79-4e80-b200-e1952c6d0a7f	c64db342-b7e6-456d-a071-0da2d8d19687	10.000
@@ -2518,7 +2528,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 646, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 648, true);
 
 
 --
