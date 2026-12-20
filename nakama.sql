@@ -1041,6 +1041,9 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 646	2026-12-19 20:07:13.944592-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	f06309fb-cb7b-4f12-aac3-ed8f231922fa	abrir	\N	{"businessDay": "2026-12-19", "openingCash": 18100}	\N
 647	2026-12-19 20:11:25.980348-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	fc1ca9da-879c-4e24-bcaf-6beeaa353d52	crear	\N	{"cost": null, "name": "Empanada de Pollo", "price": 1000, "stock": null, "active": true, "recipe": [["82d6c32c-5066-4bb5-b27b-9460f4cd7485", 20]], "kitchen": true, "prepMin": 10, "categoryId": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "components": []}	\N
 648	2026-12-19 20:14:01.446352-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	fc1ca9da-879c-4e24-bcaf-6beeaa353d52	editar	{"id": "fc1ca9da-879c-4e24-bcaf-6beeaa353d52", "cost": null, "name": "Empanada de Pollo", "price": 1000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	{"cat": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "cost": null, "name": "Empanada de Pollo", "price": 1000, "stock": null, "active": true, "kitchen": true, "prepMin": 10, "components": []}	\N
+649	2026-12-19 20:18:39.0881-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	21ffda7b-de23-4e69-ad45-daff5d44050e	editar	{"id": "21ffda7b-de23-4e69-ad45-daff5d44050e", "cost": null, "name": "Lomo Pollo", "price": 12000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "07a10911-d1e8-4490-8da7-736ac1d5385a"}	{"cat": "07a10911-d1e8-4490-8da7-736ac1d5385a", "name": "Lomo Pollo", "price": 14000, "prepMin": 10}	\N
+650	2026-12-19 20:18:48.582381-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	21ffda7b-de23-4e69-ad45-daff5d44050e	editar	{"id": "21ffda7b-de23-4e69-ad45-daff5d44050e", "cost": null, "name": "Lomo Pollo", "price": 14000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "07a10911-d1e8-4490-8da7-736ac1d5385a"}	{"cat": "07a10911-d1e8-4490-8da7-736ac1d5385a", "cost": null, "name": "Lomo completo Pollo", "price": 14000, "stock": null, "active": true, "kitchen": true, "prepMin": 10, "components": []}	\N
+651	2026-12-19 20:18:58.151566-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	21ffda7b-de23-4e69-ad45-daff5d44050e	editar	{"id": "21ffda7b-de23-4e69-ad45-daff5d44050e", "cost": null, "name": "Lomo completo Pollo", "price": 14000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "07a10911-d1e8-4490-8da7-736ac1d5385a"}	{"cat": "07a10911-d1e8-4490-8da7-736ac1d5385a", "name": "Lomo completo Pollo", "price": 12000, "prepMin": 10}	\N
 \.
 
 
@@ -1281,6 +1284,7 @@ b5a686e1-c9d6-4dc2-990e-9004184dce6e	Blend	u	50.000	20.000	1500	\N
 --
 
 COPY public.menu_items (id, category_id, name, price, prep_min, stock, active, sort, deleted_at, kitchen, cost) FROM stdin;
+21ffda7b-de23-4e69-ad45-daff5d44050e	07a10911-d1e8-4490-8da7-736ac1d5385a	Lomo completo Pollo	12000	10	\N	t	1	\N	t	\N
 c7a2d38d-6501-41e6-a1ed-23da96964462	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Calabresa	12000	10	\N	t	2	\N	t	\N
 caabb037-f997-42b0-806d-1a1164fb1c32	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Fugazeta	10000	10	\N	t	3	\N	t	\N
 c415e7c5-f88c-4134-a009-1572b475597a	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Especial	14000	10	\N	t	4	\N	t	\N
@@ -1317,7 +1321,6 @@ b3545d8f-f3f4-4bfa-839a-f1205f17ddac	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 
 f785d326-8e0b-4b3d-b959-0cf9f54a74df	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 2 completas	12000	10	\N	t	14	\N	t	\N
 7d61921c-9b79-4e80-b200-e1952c6d0a7f	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Empanada Carne	1000	10	\N	t	0	\N	t	\N
 8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	07a10911-d1e8-4490-8da7-736ac1d5385a	Lomo Completo carne	15000	20	\N	t	0	\N	t	\N
-21ffda7b-de23-4e69-ad45-daff5d44050e	07a10911-d1e8-4490-8da7-736ac1d5385a	Lomo Pollo	12000	10	\N	t	1	\N	t	\N
 87f3696e-0486-491d-a100-2699af30db74	8d210f7c-894b-45b8-aaaa-aa3f75ca294a	Sandwich de Mila	10000	10	\N	t	11	\N	t	\N
 fc1ca9da-879c-4e24-bcaf-6beeaa353d52	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Empanada de Pollo	1000	10	\N	t	2	\N	t	\N
 \.
@@ -2367,6 +2370,16 @@ b351b284-9874-47a9-8805-451b10dc74bb	b4e212cb-1bb5-4d77-8bed-f0aa40369313	250.00
 b351b284-9874-47a9-8805-451b10dc74bb	80212a72-af92-4cd5-92bd-09165f651f94	1.000
 87f3696e-0486-491d-a100-2699af30db74	80212a72-af92-4cd5-92bd-09165f651f94	1.000
 87f3696e-0486-491d-a100-2699af30db74	8c9017b1-93b4-4696-b334-d2dc5ac9ede3	1.000
+21ffda7b-de23-4e69-ad45-daff5d44050e	51bcfd37-35db-4111-b763-c990af473ed5	1.000
+21ffda7b-de23-4e69-ad45-daff5d44050e	2bb4fde0-dfc8-4fa3-92b9-d232412642a7	1.000
+21ffda7b-de23-4e69-ad45-daff5d44050e	97907cbe-a9e2-4051-be92-a695d7b91a69	1.000
+21ffda7b-de23-4e69-ad45-daff5d44050e	ae548a63-9f92-49f3-835d-416ff63e3454	50.000
+21ffda7b-de23-4e69-ad45-daff5d44050e	24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	1.000
+21ffda7b-de23-4e69-ad45-daff5d44050e	d03ff8e1-212d-4bd7-be3d-abbe3daaf9b5	80.000
+21ffda7b-de23-4e69-ad45-daff5d44050e	3c142107-8b41-4e33-9b30-380e2073b9b5	30.000
+21ffda7b-de23-4e69-ad45-daff5d44050e	ea07a1e3-dd66-4c2f-b9f1-945f7085d7ba	50.000
+21ffda7b-de23-4e69-ad45-daff5d44050e	80212a72-af92-4cd5-92bd-09165f651f94	1.000
+21ffda7b-de23-4e69-ad45-daff5d44050e	8c9017b1-93b4-4696-b334-d2dc5ac9ede3	1.000
 994bdcc1-f71b-4d56-b789-8e2afc3791a7	71c2dae3-faaa-4956-b545-9a656ce19abd	120.000
 994bdcc1-f71b-4d56-b789-8e2afc3791a7	8cc78a27-19c4-456f-a642-03aebccf6c49	1.000
 58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	71c2dae3-faaa-4956-b545-9a656ce19abd	150.000
@@ -2381,17 +2394,7 @@ df33e36a-51ce-4188-84a1-b78c448958b8	3c142107-8b41-4e33-9b30-380e2073b9b5	40.000
 df33e36a-51ce-4188-84a1-b78c448958b8	ea07a1e3-dd66-4c2f-b9f1-945f7085d7ba	40.000
 df33e36a-51ce-4188-84a1-b78c448958b8	8c9017b1-93b4-4696-b334-d2dc5ac9ede3	1.000
 df33e36a-51ce-4188-84a1-b78c448958b8	74b00c93-0505-4c7a-8207-55aee5f9baf5	1.000
-21ffda7b-de23-4e69-ad45-daff5d44050e	51bcfd37-35db-4111-b763-c990af473ed5	1.000
-21ffda7b-de23-4e69-ad45-daff5d44050e	2bb4fde0-dfc8-4fa3-92b9-d232412642a7	1.000
-21ffda7b-de23-4e69-ad45-daff5d44050e	97907cbe-a9e2-4051-be92-a695d7b91a69	1.000
 a00744fa-6e51-4114-b2a5-0d426ac00d97	b5a686e1-c9d6-4dc2-990e-9004184dce6e	1.000
-21ffda7b-de23-4e69-ad45-daff5d44050e	ae548a63-9f92-49f3-835d-416ff63e3454	50.000
-21ffda7b-de23-4e69-ad45-daff5d44050e	24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	1.000
-21ffda7b-de23-4e69-ad45-daff5d44050e	d03ff8e1-212d-4bd7-be3d-abbe3daaf9b5	80.000
-21ffda7b-de23-4e69-ad45-daff5d44050e	3c142107-8b41-4e33-9b30-380e2073b9b5	30.000
-21ffda7b-de23-4e69-ad45-daff5d44050e	ea07a1e3-dd66-4c2f-b9f1-945f7085d7ba	50.000
-21ffda7b-de23-4e69-ad45-daff5d44050e	80212a72-af92-4cd5-92bd-09165f651f94	1.000
-21ffda7b-de23-4e69-ad45-daff5d44050e	8c9017b1-93b4-4696-b334-d2dc5ac9ede3	1.000
 7d61921c-9b79-4e80-b200-e1952c6d0a7f	a2678b12-1ce0-44dc-bd77-699559b0a6b5	1.000
 7d61921c-9b79-4e80-b200-e1952c6d0a7f	24a2471c-dbfa-4592-bcd4-5a8c02fa40b8	0.200
 fc1ca9da-879c-4e24-bcaf-6beeaa353d52	82d6c32c-5066-4bb5-b27b-9460f4cd7485	21.000
@@ -2528,7 +2531,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 648, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 651, true);
 
 
 --
