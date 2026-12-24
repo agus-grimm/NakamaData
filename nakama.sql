@@ -1092,6 +1092,7 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 761	2026-12-22 23:35:41.044655-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	8dcf6e63-58ed-42dd-b042-d3bd30c816e0	saltear-cocina	{"number": 6, "status": "preparando"}	{"status": "listo"}	\N
 762	2026-12-23 00:14:05.075819-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	aef1942e-dc47-437d-84bf-bed06e2ea6bd	cerrar	\N	{"diff": 4, "status": "tolerancia", "counted": 145100, "salidas": 22000, "expected": 145096, "aEfectivo": 0, "aTransferencia": 0}	\N
 763	2026-12-23 20:06:21.878706-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	70c1f44f-0e52-4a69-9972-d914a15f28d2	abrir	\N	{"businessDay": "2026-12-23", "openingCash": 145100}	\N
+764	2026-12-23 20:26:44.341784-03	3e48deac-9672-4089-8718-47eedb8b61fb	cash_move	19f65ea0-e75a-4f35-ac1b-20a6a45c4b17	salida	\N	{"amount": 6700, "source": "efectivo"}	tomate y aceite
 \.
 
 
@@ -1238,6 +1239,7 @@ baac8f73-8969-4e03-bf8a-82af050016d8	5f7fd083-0ac2-4966-8da4-9a96319c3db2	salida
 2c33519d-4432-4802-a161-337784273c6d	23c5e451-4292-45e7-b8f1-9f7c20d78d20	salida	efectivo	30000	gas	2026-12-17 23:34:40.380008-03	3e48deac-9672-4089-8718-47eedb8b61fb
 900f2e48-68dd-4532-9e11-d6f988737c47	c01ee68d-b20d-4d4f-ac81-f0af9aa7a0c4	salida	efectivo	88000	papa, huevo, pan rayado, levadura	2026-12-18 20:13:36.011354-03	3e48deac-9672-4089-8718-47eedb8b61fb
 8923d49d-918a-4b79-8cec-0a33926dda9f	aef1942e-dc47-437d-84bf-bed06e2ea6bd	salida	efectivo	22000	limpieza	2026-12-22 21:42:11.492696-03	3e48deac-9672-4089-8718-47eedb8b61fb
+19f65ea0-e75a-4f35-ac1b-20a6a45c4b17	70c1f44f-0e52-4a69-9972-d914a15f28d2	salida	efectivo	6700	tomate y aceite	2026-12-23 20:26:44.341784-03	3e48deac-9672-4089-8718-47eedb8b61fb
 \.
 
 
@@ -2732,7 +2734,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 763, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 764, true);
 
 
 --
