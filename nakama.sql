@@ -1165,6 +1165,11 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 898	2026-12-27 22:59:27.761567-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	1fa430d4-564e-464c-a9c9-13fb04f8f605	cobrar	\N	{"amount": 15000, "method": "efectivo"}	\N
 899	2026-12-27 22:59:47.761523-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	1d447fed-a634-4bc1-9700-eeb9e362bced	cobrar	\N	{"amount": 3000, "method": "transferencia"}	\N
 900	2026-12-28 00:34:17.707042-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	32f058bd-795a-48fa-ab68-44f7947ac48e	cerrar	\N	{"diff": 400, "status": "tolerancia", "counted": 90000, "salidas": 0, "expected": 89600, "aEfectivo": 0, "aTransferencia": 0}	\N
+901	2026-12-29 20:01:29.621683-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	3a3d5bb3-2e79-493d-99d9-5cedfe34b104	abrir	\N	{"businessDay": "2026-12-29", "openingCash": 109600}	\N
+902	2026-12-29 20:05:47.019253-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	6172e63f-b189-4004-97d3-25b4e5377961	crear	\N	{"cost": null, "name": "2 sandwich de mila", "price": 15000, "stock": null, "active": true, "recipe": [], "kitchen": true, "prepMin": 10, "categoryId": "218e27c6-21f8-487d-89f5-4428eef531cd", "components": [["87f3696e-0486-491d-a100-2699af30db74", 2]]}	\N
+903	2026-12-29 20:08:01.432523-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	21ffda7b-de23-4e69-ad45-daff5d44050e	editar	{"id": "21ffda7b-de23-4e69-ad45-daff5d44050e", "cost": null, "name": "Lomo completo Pollo", "price": 12000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "07a10911-d1e8-4490-8da7-736ac1d5385a"}	{"cat": "07a10911-d1e8-4490-8da7-736ac1d5385a", "name": "Lomo completo Pollo", "price": 10000, "prepMin": 10}	\N
+904	2026-12-29 20:09:31.137334-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	a47560d1-f194-413a-8594-6189e8592238	crear	\N	{"cost": null, "name": "2 Lomo de Pollo", "price": 15000, "stock": null, "active": true, "recipe": [], "kitchen": true, "prepMin": 10, "categoryId": "11111111-1111-4111-8111-000000000001", "components": [["21ffda7b-de23-4e69-ad45-daff5d44050e", 2]]}	\N
+905	2026-12-29 20:10:04.354533-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	a47560d1-f194-413a-8594-6189e8592238	editar	{"id": "a47560d1-f194-413a-8594-6189e8592238", "cost": null, "name": "2 Lomo de Pollo", "price": 15000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000001"}	{"cat": "218e27c6-21f8-487d-89f5-4428eef531cd", "cost": null, "name": "2 Lomo de Pollo", "price": 15000, "stock": null, "active": true, "kitchen": true, "prepMin": 10, "components": [["21ffda7b-de23-4e69-ad45-daff5d44050e", 2]]}	\N
 \.
 
 
@@ -1437,7 +1442,6 @@ b5a686e1-c9d6-4dc2-990e-9004184dce6e	Blend	u	50.000	20.000	1500	\N
 --
 
 COPY public.menu_items (id, category_id, name, price, prep_min, stock, active, sort, deleted_at, kitchen, cost) FROM stdin;
-21ffda7b-de23-4e69-ad45-daff5d44050e	07a10911-d1e8-4490-8da7-736ac1d5385a	Lomo completo Pollo	12000	10	\N	t	1	\N	t	\N
 c7a2d38d-6501-41e6-a1ed-23da96964462	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Calabresa	12000	10	\N	t	2	\N	t	\N
 caabb037-f997-42b0-806d-1a1164fb1c32	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Fugazeta	10000	10	\N	t	3	\N	t	\N
 c415e7c5-f88c-4134-a009-1572b475597a	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Especial	14000	10	\N	t	4	\N	t	\N
@@ -1465,10 +1469,13 @@ fc1ca9da-879c-4e24-bcaf-6beeaa353d52	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Empana
 1906d2a4-30ec-453a-b296-2c70a32f6a5f	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	docena de pollo	12000	10	\N	t	5	\N	t	\N
 802ebc33-1123-4df5-81cd-42bfb009b28a	11111111-1111-4111-8111-000000000003	Gaseosa Coca Cola	4000	1	\N	t	4	\N	f	\N
 eeaf067b-8bf9-4fc3-937b-2c75f9bb7e0d	11111111-1111-4111-8111-000000000003	Gaseosa Sprite	4000	1	\N	t	5	\N	f	\N
+6172e63f-b189-4004-97d3-25b4e5377961	218e27c6-21f8-487d-89f5-4428eef531cd	2 sandwich de mila	15000	10	\N	t	15	\N	t	\N
 994bdcc1-f71b-4d56-b789-8e2afc3791a7	11111111-1111-4111-8111-000000000002	Papas porcion chica	2500	10	\N	t	2	\N	t	\N
 58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	11111111-1111-4111-8111-000000000002	Papa Porcion Grande	3000	10	\N	t	10	\N	t	\N
 0dd915ee-731a-4501-864c-84e94e349a3f	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Muzza	10000	15	\N	t	1	\N	t	\N
+21ffda7b-de23-4e69-ad45-daff5d44050e	07a10911-d1e8-4490-8da7-736ac1d5385a	Lomo completo Pollo	10000	10	\N	t	1	\N	t	\N
 6f27c336-f43b-4639-a440-5dbfa9434ea9	11111111-1111-4111-8111-000000000003	Cerveza Golden	4500	10	\N	t	2	\N	f	\N
+a47560d1-f194-413a-8594-6189e8592238	218e27c6-21f8-487d-89f5-4428eef531cd	2 Lomo de Pollo	15000	10	\N	t	11	\N	t	\N
 61ae9ff9-37a3-47cb-a87a-2bd8a8306f59	11111111-1111-4111-8111-000000000003	Cerveza Bajo Cero	4000	10	\N	t	3	\N	f	\N
 b7b80e7c-d3d5-4e0b-a480-4daf23bcc39e	11111111-1111-4111-8111-000000000002	Gratinada Extra	1000	3	\N	t	11	\N	t	\N
 a00744fa-6e51-4114-b2a5-0d426ac00d97	11111111-1111-4111-8111-000000000001	Medallon extra	1500	10	\N	t	10	\N	t	\N
@@ -2751,6 +2758,8 @@ f785d326-8e0b-4b3d-b959-0cf9f54a74df	df33e36a-51ce-4188-84a1-b78c448958b8	2
 0543f0cf-f665-44b1-8830-dc8760ed982d	a55c1d5a-b00e-42fd-8789-2c7f1846db5e	12
 f84e1177-8dc1-4fd4-a3d2-c9089c4fe1c3	7d61921c-9b79-4e80-b200-e1952c6d0a7f	12
 1906d2a4-30ec-453a-b296-2c70a32f6a5f	fc1ca9da-879c-4e24-bcaf-6beeaa353d52	12
+6172e63f-b189-4004-97d3-25b4e5377961	87f3696e-0486-491d-a100-2699af30db74	2
+a47560d1-f194-413a-8594-6189e8592238	21ffda7b-de23-4e69-ad45-daff5d44050e	2
 \.
 
 
@@ -3004,6 +3013,7 @@ aef1942e-dc47-437d-84bf-bed06e2ea6bd	2026-12-22	3e48deac-9672-4089-8718-47eedb8b
 fc80103b-0d06-41b5-a645-e54cda633b0d	2026-12-25	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-25 20:12:25.551458-03	181200	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-26 01:20:35.113688-03	200200	200200	0	exacto	\N
 45952646-b53c-4281-97df-de7973ff19b0	2026-12-26	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-26 20:04:15.828091-03	40600	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-27 00:38:36.73713-03	51600	51600	0	exacto	\N
 32f058bd-795a-48fa-ab68-44f7947ac48e	2026-12-27	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-27 20:00:06.613435-03	54600	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-28 00:34:17.707042-03	90000	89600	400	tolerancia	\N
+3a3d5bb3-2e79-493d-99d9-5cedfe34b104	2026-12-29	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-29 20:01:29.621683-03	109600	\N	\N	\N	\N	\N	\N	\N
 \.
 
 
@@ -3023,7 +3033,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 900, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 905, true);
 
 
 --
