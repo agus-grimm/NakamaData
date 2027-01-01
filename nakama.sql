@@ -1195,6 +1195,29 @@ COPY public.audit_log (id, at, user_id, entity, entity_id, action, before, after
 928	2026-12-30 22:47:37.960919-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	c0dfafa1-4434-45f2-b54b-78cb82324d01	crear	\N	{"total": 10000, "number": 5, "payStatus": "pendiente", "skipKitchen": false}	\N
 929	2026-12-30 23:10:16.107724-03	3e48deac-9672-4089-8718-47eedb8b61fb	order	c0dfafa1-4434-45f2-b54b-78cb82324d01	cobrar	\N	{"amount": 10000, "method": "efectivo"}	\N
 930	2026-12-30 23:59:46.659489-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	ba07d015-6ef9-4206-9236-2d0fb834742b	cerrar	\N	{"diff": 0, "status": "exacto", "counted": 101700, "salidas": 0, "expected": 101700, "aEfectivo": 0, "aTransferencia": 0}	\N
+931	2027-01-01 19:53:40.548259-03	3e48deac-9672-4089-8718-47eedb8b61fb	shift	bd2d4f66-01e1-48e7-b6df-6e97edd21a57	abrir	\N	{"businessDay": "2027-01-01", "openingCash": 41500}	\N
+932	2027-01-01 20:01:12.157186-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	7d61921c-9b79-4e80-b200-e1952c6d0a7f	editar	{"id": "7d61921c-9b79-4e80-b200-e1952c6d0a7f", "cost": null, "name": "Empanada Carne", "price": 1200, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	{"cat": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "name": "Empanada Carne", "price": 1300, "prepMin": 10}	\N
+933	2027-01-01 20:01:37.31347-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	7d61921c-9b79-4e80-b200-e1952c6d0a7f	editar	{"id": "7d61921c-9b79-4e80-b200-e1952c6d0a7f", "cost": null, "name": "Empanada Carne", "price": 1300, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	{"cat": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "name": "Empanada Carne", "price": 1250, "prepMin": 10}	\N
+934	2027-01-01 20:01:48.091752-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	fc1ca9da-879c-4e24-bcaf-6beeaa353d52	editar	{"id": "fc1ca9da-879c-4e24-bcaf-6beeaa353d52", "cost": null, "name": "Empanada de Pollo", "price": 1200, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	{"cat": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "name": "Empanada de Pollo", "price": 1250, "prepMin": 10}	\N
+935	2027-01-01 20:01:59.873814-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	editar	{"id": "8bf1b8bb-59e7-4c96-a18d-fb2307594c9e", "cost": null, "name": "Lomo Completo carne", "price": 15000, "stock": null, "active": true, "kitchen": true, "prep_min": 20, "category_id": "07a10911-d1e8-4490-8da7-736ac1d5385a"}	{"cat": "07a10911-d1e8-4490-8da7-736ac1d5385a", "name": "Lomo Completo carne", "price": 18000, "prepMin": 20}	\N
+936	2027-01-01 20:02:09.836172-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	0dd915ee-731a-4501-864c-84e94e349a3f	editar	{"id": "0dd915ee-731a-4501-864c-84e94e349a3f", "cost": null, "name": "Pizza Muzza", "price": 10000, "stock": null, "active": true, "kitchen": true, "prep_min": 15, "category_id": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	{"cat": "6155f897-3a17-4094-b861-bc1b6d4f3e97", "name": "Pizza Muzza", "price": 12000, "prepMin": 15}	\N
+937	2027-01-01 20:02:16.821742-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	c7a2d38d-6501-41e6-a1ed-23da96964462	editar	{"id": "c7a2d38d-6501-41e6-a1ed-23da96964462", "cost": null, "name": "Pizza Calabresa", "price": 12000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	{"cat": "6155f897-3a17-4094-b861-bc1b6d4f3e97", "name": "Pizza Calabresa", "price": 14000, "prepMin": 10}	\N
+938	2027-01-01 20:02:22.91504-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	caabb037-f997-42b0-806d-1a1164fb1c32	editar	{"id": "caabb037-f997-42b0-806d-1a1164fb1c32", "cost": null, "name": "Pizza Fugazeta", "price": 10000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	{"cat": "6155f897-3a17-4094-b861-bc1b6d4f3e97", "name": "Pizza Fugazeta", "price": 13000, "prepMin": 10}	\N
+939	2027-01-01 20:02:29.985976-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	0543f0cf-f665-44b1-8830-dc8760ed982d	editar	{"id": "0543f0cf-f665-44b1-8830-dc8760ed982d", "cost": null, "name": "docena jamon y queso", "price": 14000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	{"cat": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "name": "docena jamon y queso", "price": 16000, "prepMin": 10}	\N
+940	2027-01-01 20:02:37.561443-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	c415e7c5-f88c-4134-a009-1572b475597a	editar	{"id": "c415e7c5-f88c-4134-a009-1572b475597a", "cost": null, "name": "Pizza Especial", "price": 14000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	{"cat": "6155f897-3a17-4094-b861-bc1b6d4f3e97", "name": "Pizza Especial", "price": 16000, "prepMin": 10}	\N
+941	2027-01-01 20:02:46.817636-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	f84e1177-8dc1-4fd4-a3d2-c9089c4fe1c3	editar	{"id": "f84e1177-8dc1-4fd4-a3d2-c9089c4fe1c3", "cost": null, "name": "docena carne", "price": 12000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	{"cat": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "name": "docena carne", "price": 14000, "prepMin": 10}	\N
+942	2027-01-01 20:02:55.93115-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	b351b284-9874-47a9-8805-451b10dc74bb	editar	{"id": "b351b284-9874-47a9-8805-451b10dc74bb", "cost": null, "name": "Pizza Napolitana", "price": 10000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "6155f897-3a17-4094-b861-bc1b6d4f3e97"}	{"cat": "6155f897-3a17-4094-b861-bc1b6d4f3e97", "name": "Pizza Napolitana", "price": 13000, "prepMin": 10}	\N
+943	2027-01-01 20:03:02.83007-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	1906d2a4-30ec-453a-b296-2c70a32f6a5f	editar	{"id": "1906d2a4-30ec-453a-b296-2c70a32f6a5f", "cost": null, "name": "docena de pollo", "price": 12000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b"}	{"cat": "e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b", "name": "docena de pollo", "price": 14000, "prepMin": 10}	\N
+944	2027-01-01 20:03:06.543836-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	43917f96-b967-4c4f-9678-1958394f3757	editar	{"id": "43917f96-b967-4c4f-9678-1958394f3757", "cost": null, "name": "Burger Comun", "price": 4500, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000001"}	{"cat": "11111111-1111-4111-8111-000000000001", "name": "Burger Comun", "price": 5000, "prepMin": 10}	\N
+945	2027-01-01 20:03:11.879587-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	ffe57230-f715-48a8-8ba9-e60892ca79e8	editar	{"id": "ffe57230-f715-48a8-8ba9-e60892ca79e8", "cost": null, "name": "Burger cheddar comun", "price": 5000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000001"}	{"cat": "11111111-1111-4111-8111-000000000001", "name": "Burger cheddar comun", "price": 6000, "prepMin": 10}	\N
+946	2027-01-01 20:03:19.86565-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	df33e36a-51ce-4188-84a1-b78c448958b8	editar	{"id": "df33e36a-51ce-4188-84a1-b78c448958b8", "cost": null, "name": "Burger  Completa", "price": 7500, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000001"}	{"cat": "11111111-1111-4111-8111-000000000001", "name": "Burger  Completa", "price": 8500, "prepMin": 10}	\N
+947	2027-01-01 20:03:26.885041-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	editar	{"id": "ec345cf4-fbe5-4f58-b69c-00b5a2a9692d", "cost": null, "name": "Burger Doble Bacon Cheddar", "price": 9000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000001"}	{"cat": "11111111-1111-4111-8111-000000000001", "name": "Burger Doble Bacon Cheddar", "price": 10000, "prepMin": 10}	\N
+948	2027-01-01 20:04:04.052064-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	b3545d8f-f3f4-4bfa-839a-f1205f17ddac	editar	{"id": "b3545d8f-f3f4-4bfa-839a-f1205f17ddac", "cost": null, "name": "Promo 2 muzza", "price": 15000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "218e27c6-21f8-487d-89f5-4428eef531cd"}	{"cat": "218e27c6-21f8-487d-89f5-4428eef531cd", "name": "Promo 2 muzza", "price": 18000, "prepMin": 10}	\N
+949	2027-01-01 20:04:15.193813-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	f785d326-8e0b-4b3d-b959-0cf9f54a74df	editar	{"id": "f785d326-8e0b-4b3d-b959-0cf9f54a74df", "cost": null, "name": "Promo 2 completas", "price": 12000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "218e27c6-21f8-487d-89f5-4428eef531cd"}	{"cat": "218e27c6-21f8-487d-89f5-4428eef531cd", "name": "Promo 2 completas", "price": 15000, "prepMin": 10}	\N
+950	2027-01-01 20:04:56.871912-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	63b22202-bab9-4fd3-b49d-fd6c77dba6ba	crear	\N	{"cost": null, "name": "2 comun cheddar", "price": 10000, "stock": null, "active": true, "recipe": [], "kitchen": true, "prepMin": 10, "categoryId": "11111111-1111-4111-8111-000000000001", "components": [["ffe57230-f715-48a8-8ba9-e60892ca79e8", 2]]}	\N
+951	2027-01-01 20:05:17.362707-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	63b22202-bab9-4fd3-b49d-fd6c77dba6ba	editar	{"id": "63b22202-bab9-4fd3-b49d-fd6c77dba6ba", "cost": null, "name": "2 comun cheddar", "price": 10000, "stock": null, "active": true, "kitchen": true, "prep_min": 10, "category_id": "11111111-1111-4111-8111-000000000001"}	{"cat": "218e27c6-21f8-487d-89f5-4428eef531cd", "cost": null, "name": "Promo 2 comun cheddar", "price": 10000, "stock": null, "active": true, "kitchen": true, "prepMin": 10, "components": [["ffe57230-f715-48a8-8ba9-e60892ca79e8", 2]]}	\N
+952	2027-01-01 20:08:19.619652-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	b9b2f104-706e-4669-a7fb-2358775e4906	crear	\N	{"cost": null, "name": "Promo 2 doble cheddar", "price": 18000, "stock": null, "active": true, "recipe": [], "kitchen": true, "prepMin": 10, "categoryId": "218e27c6-21f8-487d-89f5-4428eef531cd", "components": [["ec345cf4-fbe5-4f58-b69c-00b5a2a9692d", 2]]}	\N
+953	2027-01-01 20:09:18.72676-03	3e48deac-9672-4089-8718-47eedb8b61fb	menu_item	17b7a9c1-36c2-4d7d-9a26-b24778a41730	crear	\N	{"cost": null, "name": "Promo 1 muzza + 1 Especial", "price": 25000, "stock": null, "active": true, "recipe": [], "kitchen": true, "prepMin": 10, "categoryId": "218e27c6-21f8-487d-89f5-4428eef531cd", "components": [["0dd915ee-731a-4501-864c-84e94e349a3f", 1], ["c415e7c5-f88c-4134-a009-1572b475597a", 1]]}	\N
 \.
 
 
@@ -1476,17 +1499,13 @@ b5a686e1-c9d6-4dc2-990e-9004184dce6e	Blend	u	50.000	20.000	1500	\N
 --
 
 COPY public.menu_items (id, category_id, name, price, prep_min, stock, active, sort, deleted_at, kitchen, cost) FROM stdin;
-c7a2d38d-6501-41e6-a1ed-23da96964462	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Calabresa	12000	10	\N	t	2	\N	t	\N
-caabb037-f997-42b0-806d-1a1164fb1c32	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Fugazeta	10000	10	\N	t	3	\N	t	\N
-c415e7c5-f88c-4134-a009-1572b475597a	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Especial	14000	10	\N	t	4	\N	t	\N
-b351b284-9874-47a9-8805-451b10dc74bb	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Napolitana	10000	10	\N	t	5	\N	t	\N
-43917f96-b967-4c4f-9678-1958394f3757	11111111-1111-4111-8111-000000000001	Burger Comun	4500	10	\N	t	6	\N	t	\N
-0543f0cf-f665-44b1-8830-dc8760ed982d	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	docena jamon y queso	14000	10	\N	t	3	\N	t	\N
+ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	11111111-1111-4111-8111-000000000001	Burger Doble Bacon Cheddar	10000	10	\N	t	9	\N	t	\N
+b3545d8f-f3f4-4bfa-839a-f1205f17ddac	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 2 muzza	18000	10	\N	t	13	\N	t	\N
+f785d326-8e0b-4b3d-b959-0cf9f54a74df	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 2 completas	15000	10	\N	t	14	\N	t	\N
+63b22202-bab9-4fd3-b49d-fd6c77dba6ba	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 2 comun cheddar	10000	10	\N	t	11	\N	t	\N
+b9b2f104-706e-4669-a7fb-2358775e4906	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 2 doble cheddar	18000	10	\N	t	16	\N	t	\N
+17b7a9c1-36c2-4d7d-9a26-b24778a41730	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 1 muzza + 1 Especial	25000	10	\N	t	17	\N	t	\N
 a55c1d5a-b00e-42fd-8789-2c7f1846db5e	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Empanada Jamon y Queso	1500	3	\N	t	1	\N	t	\N
-7d61921c-9b79-4e80-b200-e1952c6d0a7f	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Empanada Carne	1200	10	\N	t	0	\N	t	\N
-df33e36a-51ce-4188-84a1-b78c448958b8	11111111-1111-4111-8111-000000000001	Burger  Completa	7500	10	\N	t	8	\N	t	\N
-ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	11111111-1111-4111-8111-000000000001	Burger Doble Bacon Cheddar	9000	10	\N	t	9	\N	t	\N
-f84e1177-8dc1-4fd4-a3d2-c9089c4fe1c3	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	docena carne	12000	10	\N	t	4	\N	t	\N
 33333333-3333-4333-8333-000000000001	11111111-1111-4111-8111-000000000001	Clásica	1000	12	\N	t	0	2026-11-30 20:54:05.15763-03	t	\N
 33333333-3333-4333-8333-000000000009	11111111-1111-4111-8111-000000000003	Gaseosa	1500	2	\N	t	0	2026-11-30 20:54:06.732563-03	t	\N
 0a096170-b4e6-40cd-9172-39cdb5a1e8c9	6155f897-3a17-4094-b861-bc1b6d4f3e97	Mozzarella	12000	10	\N	t	0	2026-11-30 20:54:09.069385-03	t	\N
@@ -1498,28 +1517,35 @@ f84e1177-8dc1-4fd4-a3d2-c9089c4fe1c3	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	docena
 33333333-3333-4333-8333-000000000004	11111111-1111-4111-8111-000000000001	Vegetariana	4200	12	\N	t	3	2026-11-30 20:54:19.00018-03	t	\N
 33333333-3333-4333-8333-000000000005	11111111-1111-4111-8111-000000000001	BBQ	5900	12	\N	t	4	2026-11-30 20:54:20.38403-03	t	\N
 33333333-3333-4333-8333-000000000006	11111111-1111-4111-8111-000000000001	Especial de la Casa	6800	12	\N	t	5	2026-11-30 20:54:21.872399-03	t	\N
-ffe57230-f715-48a8-8ba9-e60892ca79e8	11111111-1111-4111-8111-000000000001	Burger cheddar comun	5000	10	\N	t	7	\N	t	\N
-fc1ca9da-879c-4e24-bcaf-6beeaa353d52	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Empanada de Pollo	1200	10	\N	t	2	\N	t	\N
-1906d2a4-30ec-453a-b296-2c70a32f6a5f	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	docena de pollo	12000	10	\N	t	5	\N	t	\N
 802ebc33-1123-4df5-81cd-42bfb009b28a	11111111-1111-4111-8111-000000000003	Gaseosa Coca Cola	4000	1	\N	t	4	\N	f	\N
 eeaf067b-8bf9-4fc3-937b-2c75f9bb7e0d	11111111-1111-4111-8111-000000000003	Gaseosa Sprite	4000	1	\N	t	5	\N	f	\N
 6172e63f-b189-4004-97d3-25b4e5377961	218e27c6-21f8-487d-89f5-4428eef531cd	2 sandwich de mila	15000	10	\N	t	15	\N	t	\N
 994bdcc1-f71b-4d56-b789-8e2afc3791a7	11111111-1111-4111-8111-000000000002	Papas porcion chica	2500	10	\N	t	2	\N	t	\N
 58f44e3d-51f9-4ae7-8b7a-ac5b7308929b	11111111-1111-4111-8111-000000000002	Papa Porcion Grande	3000	10	\N	t	10	\N	t	\N
-0dd915ee-731a-4501-864c-84e94e349a3f	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Muzza	10000	15	\N	t	1	\N	t	\N
 21ffda7b-de23-4e69-ad45-daff5d44050e	07a10911-d1e8-4490-8da7-736ac1d5385a	Lomo completo Pollo	10000	10	\N	t	1	\N	t	\N
 6f27c336-f43b-4639-a440-5dbfa9434ea9	11111111-1111-4111-8111-000000000003	Cerveza Golden	4500	10	\N	t	2	\N	f	\N
 a47560d1-f194-413a-8594-6189e8592238	218e27c6-21f8-487d-89f5-4428eef531cd	2 Lomo de Pollo	15000	10	\N	t	11	\N	t	\N
 61ae9ff9-37a3-47cb-a87a-2bd8a8306f59	11111111-1111-4111-8111-000000000003	Cerveza Bajo Cero	4000	10	\N	t	3	\N	f	\N
 b7b80e7c-d3d5-4e0b-a480-4daf23bcc39e	11111111-1111-4111-8111-000000000002	Gratinada Extra	1000	3	\N	t	11	\N	t	\N
+7d61921c-9b79-4e80-b200-e1952c6d0a7f	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Empanada Carne	1250	10	\N	t	0	\N	t	\N
+fc1ca9da-879c-4e24-bcaf-6beeaa353d52	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	Empanada de Pollo	1250	10	\N	t	2	\N	t	\N
 a00744fa-6e51-4114-b2a5-0d426ac00d97	11111111-1111-4111-8111-000000000001	Medallon extra	1500	10	\N	t	10	\N	t	\N
 fae858c3-1b67-4fc0-ac8e-c6fc36f8eb62	218e27c6-21f8-487d-89f5-4428eef531cd	Promo Doble Bacon Chedar	5000	10	\N	t	11	2026-12-05 12:21:57.225047-03	t	\N
 f01c87da-4a28-4367-91eb-af5b47551826	218e27c6-21f8-487d-89f5-4428eef531cd	Promo Muzza	7000	10	\N	t	12	2026-12-05 12:22:03.991183-03	t	\N
 94601575-bf18-4013-8b1b-3d284baf1dbb	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 2 burgers + papas	6000	10	\N	t	0	2026-12-05 12:22:55.548952-03	t	\N
-b3545d8f-f3f4-4bfa-839a-f1205f17ddac	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 2 muzza	15000	10	\N	t	13	\N	t	\N
-f785d326-8e0b-4b3d-b959-0cf9f54a74df	218e27c6-21f8-487d-89f5-4428eef531cd	Promo 2 completas	12000	10	\N	t	14	\N	t	\N
-8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	07a10911-d1e8-4490-8da7-736ac1d5385a	Lomo Completo carne	15000	20	\N	t	0	\N	t	\N
+8bf1b8bb-59e7-4c96-a18d-fb2307594c9e	07a10911-d1e8-4490-8da7-736ac1d5385a	Lomo Completo carne	18000	20	\N	t	0	\N	t	\N
+0dd915ee-731a-4501-864c-84e94e349a3f	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Muzza	12000	15	\N	t	1	\N	t	\N
+c7a2d38d-6501-41e6-a1ed-23da96964462	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Calabresa	14000	10	\N	t	2	\N	t	\N
+caabb037-f997-42b0-806d-1a1164fb1c32	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Fugazeta	13000	10	\N	t	3	\N	t	\N
+0543f0cf-f665-44b1-8830-dc8760ed982d	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	docena jamon y queso	16000	10	\N	t	3	\N	t	\N
+c415e7c5-f88c-4134-a009-1572b475597a	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Especial	16000	10	\N	t	4	\N	t	\N
+f84e1177-8dc1-4fd4-a3d2-c9089c4fe1c3	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	docena carne	14000	10	\N	t	4	\N	t	\N
+b351b284-9874-47a9-8805-451b10dc74bb	6155f897-3a17-4094-b861-bc1b6d4f3e97	Pizza Napolitana	13000	10	\N	t	5	\N	t	\N
 87f3696e-0486-491d-a100-2699af30db74	8d210f7c-894b-45b8-aaaa-aa3f75ca294a	Sandwich de Mila	10000	10	\N	t	11	\N	t	\N
+1906d2a4-30ec-453a-b296-2c70a32f6a5f	e5e5cbf1-17d0-4e4d-905a-b3dfffd8c62b	docena de pollo	14000	10	\N	t	5	\N	t	\N
+43917f96-b967-4c4f-9678-1958394f3757	11111111-1111-4111-8111-000000000001	Burger Comun	5000	10	\N	t	6	\N	t	\N
+ffe57230-f715-48a8-8ba9-e60892ca79e8	11111111-1111-4111-8111-000000000001	Burger cheddar comun	6000	10	\N	t	7	\N	t	\N
+df33e36a-51ce-4188-84a1-b78c448958b8	11111111-1111-4111-8111-000000000001	Burger  Completa	8500	10	\N	t	8	\N	t	\N
 \.
 
 
@@ -2874,6 +2900,10 @@ f84e1177-8dc1-4fd4-a3d2-c9089c4fe1c3	7d61921c-9b79-4e80-b200-e1952c6d0a7f	12
 1906d2a4-30ec-453a-b296-2c70a32f6a5f	fc1ca9da-879c-4e24-bcaf-6beeaa353d52	12
 6172e63f-b189-4004-97d3-25b4e5377961	87f3696e-0486-491d-a100-2699af30db74	2
 a47560d1-f194-413a-8594-6189e8592238	21ffda7b-de23-4e69-ad45-daff5d44050e	2
+63b22202-bab9-4fd3-b49d-fd6c77dba6ba	ffe57230-f715-48a8-8ba9-e60892ca79e8	2
+b9b2f104-706e-4669-a7fb-2358775e4906	ec345cf4-fbe5-4f58-b69c-00b5a2a9692d	2
+17b7a9c1-36c2-4d7d-9a26-b24778a41730	0dd915ee-731a-4501-864c-84e94e349a3f	1
+17b7a9c1-36c2-4d7d-9a26-b24778a41730	c415e7c5-f88c-4134-a009-1572b475597a	1
 \.
 
 
@@ -3131,6 +3161,7 @@ fc80103b-0d06-41b5-a645-e54cda633b0d	2026-12-25	3e48deac-9672-4089-8718-47eedb8b
 32f058bd-795a-48fa-ab68-44f7947ac48e	2026-12-27	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-27 20:00:06.613435-03	54600	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-28 00:34:17.707042-03	90000	89600	400	tolerancia	\N
 3a3d5bb3-2e79-493d-99d9-5cedfe34b104	2026-12-29	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-29 20:01:29.621683-03	109600	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-30 00:13:34.720446-03	156700	156700	0	exacto	\N
 ba07d015-6ef9-4206-9236-2d0fb834742b	2026-12-30	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-30 19:49:56.711375-03	62200	3e48deac-9672-4089-8718-47eedb8b61fb	2026-12-30 23:59:46.659489-03	101700	101700	0	exacto	\N
+bd2d4f66-01e1-48e7-b6df-6e97edd21a57	2027-01-01	3e48deac-9672-4089-8718-47eedb8b61fb	2027-01-01 19:53:40.548259-03	41500	\N	\N	\N	\N	\N	\N	\N
 \.
 
 
@@ -3150,7 +3181,7 @@ dfd21166-4e71-4f61-9129-395e69f772d8	Fede	fede	cocina	\N	$argon2id$v=19$m=19456,
 -- Name: audit_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: nakama
 --
 
-SELECT pg_catalog.setval('public.audit_log_id_seq', 930, true);
+SELECT pg_catalog.setval('public.audit_log_id_seq', 953, true);
 
 
 --
